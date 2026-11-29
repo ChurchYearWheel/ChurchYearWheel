@@ -11,3 +11,5 @@ center_art,syriac_cross,
 "# readings.csv: the Malankara lectionary (Vespers and Matins Gospels, the lessons before the Qurbana and its readings) and the Syriac Orthodox one (Scripture Readings, New Jersey 2000).",,
 reading_labels,ot=Old Testament; acts=Acts; catholic=Catholic Epistle; epistle=Pauline Epistle,malankara
 reading_labels,ot=Old Testament; acts=Acts; catholic=Catholic Epistle; epistle=Pauline Epistle,syriac
+"# In English the Syriac and Malankara Orthodox parishes are reported to read from the Orthodox Study Bible (NKJV); neither church names a version.",,
+bible_version,NKJV,

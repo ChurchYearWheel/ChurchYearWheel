@@ -24,7 +24,7 @@ Each cell shows the statuses of that church's rows for the aspect, best first: �
 | [BCP 1979 (Episcopal Church)](#episcopal) | ✓ | ✓ | ◐ | ✓ | ✓◐≈ | ~ | ✓~ |
 | [BCP 1928 (Episcopal Church)](#anglican-bcp-1928) | ≈ | ✓◐ | ≈~ |  | ✓≈ | ~ | ~ |
 | [BCP 1962 (Anglican Church of Canada)](#anglican-bcp-1962) | ≈ | ✓ | ≈~ |  | ✓≈✗ | ~ | ~ |
-| [ACNA 2019 (Anglican Church in North America)](#anglican-acna-2019) | ≈ | ✓ | ≈~ |  | ✓ | ~ | ~ |
+| [ACNA 2019 (Anglican Church in North America)](#anglican-acna-2019) | ≈ | ✓ | ≈~ |  | ✓ | ~ | ✓~ |
 | [IEAB 2015 (Igreja Episcopal Anglicana do Brasil)](#anglican-ieab-2015) | ≈ | ✓≈ | ✓≈?~ | ✓≈ | ≈ | ~ | ~ |
 | [BCP 1984 (Church in Wales)](#anglican-wales-1984) | ✓≈ | ✓ | ✓≈~ | ✓ | ✓✗ | ~ | ~ |
 | [REC 2005 (Reformed Episcopal Church)](#anglican-rec-2005) | ≈ | ✓◐ | ≈~ |  | ✓ | ~ | ~ |
@@ -34,12 +34,12 @@ Each cell shows the statuses of that church's rows for the aspect, best first: �
 | [IECB 1987 (Igreja Episcopal Carismática do Brasil)](#anglican-iecb-1987) | ≈ | ✓≈ | ≈?~ | ✓≈ | ≈ | ~ | ~ |
 | [IARB 1662 (Igreja Anglicana Reformada do Brasil)](#anglican-iarb-1662) | ≈ | ✓≈ | ≈~ | ✓≈ | ✓≈ | ~ | ~ |
 | [REB 2027 (Rede Episcopal Brasileira)](#anglican-reb-2027) | ≈ | ✓≈ | ≈?~ | ✓≈ | ≈ | ~ | ~ |
-| [Roman Catholic (General Roman Calendar)](#roman) | ✓≈ | ✓◐ | ✓~ | ≈ | ✓◐✗ | ~ | ✓~ |
+| [Roman Catholic (General Roman Calendar)](#roman) | ✓≈ | ✓◐ | ✓~ | ≈ | ✓◐✗ | ~ | ✓ |
 | [Roman Catholic 1962 (Extraordinary Form)](#roman-1962) | ✓≈ | ✓ | ✓~ | ≈ | ✓✗ | ~ | ✓~ |
 | [Ambrosian Rite (Archdiocese of Milan)](#ambrosian) | ✓ | ◐ | ✓ | ✓ | ✓ | ~ | ✓ |
 | [Ukrainian Greek Catholic Church](#eastern-catholic-ugcc) | ◐ | ◐ | ◐ | ◐ | ✓◐≈✗ | ✓ | ✓~ |
 | [Maronite Catholic Church](#maronite) | ✓ | ◐ | ~ | ≈ | ✓ | ✓ | ◐ |
-| [Byzantine Catholic Church (Ruthenian)](#eastern-catholic-ruthenian) | ✓◐ | ◐ | ◐ | ◐ | ✓◐≈✗ | ✓ | ✓~ |
+| [Byzantine Catholic Church (Ruthenian)](#eastern-catholic-ruthenian) | ✓◐ | ◐ | ◐ | ◐ | ✓◐≈✗ | ✓ | ✓ |
 | [Divine Worship 2021 (Personal Ordinariates)](#anglican-divine-worship-2021) | ✓◐≈ | ✓ | ≈~ | ✓ | ✓≈✗ | ~ | ◐~ |
 | [LCMS Three-year (LSB)](#lcms-three-year) | ✓ | ✓ | ✓◐ | ≈ | ✓ | ✓ | ✓~ |
 | [LCMS One-year (LSB)](#lcms-one-year) | ✓ | ✓ | ✓◐ | ≈ | ✓ | ✓ | ✓~ |
@@ -71,19 +71,19 @@ Each cell shows the statuses of that church's rows for the aspect, best first: �
 | [LCC One-year (Lutheran Church–Canada)](#lcc-one-year) | ✓ | ✓ | ✓◐ | ≈ | ✓≈ | ✓ | ✓~ |
 | [IELE (Iglesia Evangélica Luterana en España)](#lutheran-iele) | ✓ | ✓ | ✓ |  | ✓ | ✓ | ≈ |
 | [GKLI (Gereja Kristen Luther Indonesia)](#lutheran-gkli) | ✓ |  | ✓ |  | ✓≈ | ✓ | ✓ |
-| [ELS Three-year (Evangelical Lutheran Synod)](#els-three-year) | ✓ | ✓ | ✓ | ≈ | ✓≈✗ | ✓ | ~ |
-| [ELS One-year (Evangelical Lutheran Synod)](#els-one-year) | ✓≈ | ✓ | ✓ | ≈ | ✓≈✗ | ✓ | ~ |
+| [ELS Three-year (Evangelical Lutheran Synod)](#els-three-year) | ✓ | ✓ | ✓ | ≈ | ✓≈✗ | ✓ | ✓~ |
+| [ELS One-year (Evangelical Lutheran Synod)](#els-one-year) | ✓≈ | ✓ | ✓ | ≈ | ✓≈✗ | ✓ | ✓~ |
 | [Ukrainian Lutheran Church](#ukrainian-lutheran) | ✓≈ | ≈ | ✓~ | ✓ | ✗ | ✓ |  |
-| [United Methodist Church](#methodist) | ✓ | ✓✗ | ✓ |  | ✓◐ | ~ | ~ |
+| [United Methodist Church](#methodist) | ✓ | ✓✗ | ✓ |  | ✓◐ | ~ | ✓~ |
 | [Methodist Church in Britain](#methodist-gb) | ✓ | ◐ | ? |  | ◐ | ~ | ~ |
 | [Moravian Church in America](#moravian) | ✓ | ✓ | ✓ |  | ✓◐ | ~ | ~ |
 | [Eastern Orthodox](#eastern-orthodox) | ◐ | ◐ | ◐ | ◐ | ✓◐≈✗ | ✓ | ~ |
 | [Proposed BCP 2025 (Western Rite Orthodox)](#anglican-proposed-2025) | ≈ | ✓ | ≈~ | ✓ | ✗ | ~ |  |
 | [Ethiopian and Eritrean Orthodox Tewahedo](#oriental-ethiopian) | ◐ | ◐ | ~ | ✓ | ✗ | ~ |  |
 | [Coptic Orthodox Church](#oriental-coptic) | ✓ | ✓ | ◐ | ✓ | ✓ | ~ |  |
-| [Armenian Apostolic Church](#oriental-armenian) | ✓◐ | ✓✗ |  |  | ✓ | ✓ |  |
-| [Malankara Orthodox Syrian Church](#oriental-malankara) | ◐ | ✓◐ | ~ | ◐ | ✓ | ✓ |  |
-| [Syriac Orthodox Church of Antioch](#oriental-syriac) | ✓◐ | ◐ | ~ | ◐ | ✓ | ✓ |  |
+| [Armenian Apostolic Church](#oriental-armenian) | ✓◐ | ✓✗ |  |  | ✓ | ✓ | ✓ |
+| [Malankara Orthodox Syrian Church](#oriental-malankara) | ◐ | ✓◐ | ~ | ◐ | ✓ | ✓ | ≈ |
+| [Syriac Orthodox Church of Antioch](#oriental-syriac) | ✓◐ | ◐ | ~ | ◐ | ✓ | ✓ | ≈ |
 | [Assyrian Church of the East](#assyrian) | ✓ | ◐ | ≈~ | ◐ | ✓ | ≈ |  |
 | [Presbyterian Church (U.S.A.)](#presbyterian) | ✓ | ✓ | ✓ |  | ✓◐ | ~ | ~ |
 | [Reformed (RCA / CRC)](#reformed) | ✓ | ◐≈ | ✓ |  | ✓◐ | ~ | ~ |
@@ -217,10 +217,9 @@ Everything that is missing, guessed, uncited or partial, by aspect.
 |---|---|---|---|
 | BCP 1662 (Church of England), BCP 1928 (Episcopal Church), BCP 1962 (Anglican Church of Canada), IARB 1662 (Igreja Anglicana Reformada do Brasil), Common Worship (Church of England), BCP 1984 (Church in Wales), ACNA 2019 (Anglican Church in North America), REC 2005 (Reformed Episcopal Church), Divine Worship 2021 (Personal Ordinariates) | ~ guess | Bible version for reading links (KJV; NRSVA; ESV; RSVCE) | Set in tradition.csv; a choice, no source |
 | IEAB 2015 (Igreja Episcopal Anglicana do Brasil), Igreja Lusitana 1991 (Portugal), REB 2027 (Rede Episcopal Brasileira), LOCb 2008 (Diocese Anglicana do Recife), IECB 1987 (Igreja Episcopal Carismática do Brasil), IAB 2021 (Igreja Anglicana no Brasil) | ~ guess | Reading links open the Almeida Revista e Corrigida (ARC) | A choice, not sourced |
-| Eastern Orthodox, Ukrainian Greek Catholic Church, Byzantine Catholic Church (Ruthenian) | ~ guess | Bible version for readings: NKJV | setting chosen; no source cited in the repo |
+| Eastern Orthodox, Ukrainian Greek Catholic Church | ~ guess | Bible version for readings: NKJV | The Orthodox Study Bible's text; the UGCC names no English version |
 | LCMS Three-year (LSB), LCMS One-year (LSB), LCC Three-year (Lutheran Church–Canada), LCC One-year (Lutheran Church–Canada), ELS Three-year (Evangelical Lutheran Synod), ELS One-year (Evangelical Lutheran Synod), LCMS (LW), LCMS One-year (TLH), LCMS One-year (ELHB), Evangelical Lutheran Church in America (ELW), United Methodist Church, Presbyterian Church (U.S.A.), Reformed (RCA / CRC), BCP 1979 (Episcopal Church), WELS Three-year (Christian Worship 2021), WELS One-year (Christian Worship 2021), Lutheran Church of Australia and New Zealand, Methodist Church in Britain, Moravian Church in America, Church of Scotland | ~ guess | Default Bible translation | Chosen per church without a cited source: TLH/ELHB KJV, LW NIV (the maintainer's choice), ELCA/PC(USA)/Episcopal/Moravian/LCA NRSVUE, UMC CEB, Reformed NIV, WELS EHV, Methodist GB/Scotland NRSVA; others fall back to ESV. |
 | Kościół Ewangelicko-Augsburski (Poland) | ~ guess | Bible version | Opens readings in English: Bible Gateway has Polish Bibles only for the New Testament |
-| Roman Catholic (General Roman Calendar) | ~ guess | Reading links open the NABRE | A choice |
 | Roman Catholic 1962 (Extraordinary Form) | ~ guess | Bible version DRA for links | A choice |
 | Divine Worship 2021 (Personal Ordinariates) | ◐ partial | Holy days of obligation, fast and abstinence icons | Follows the Chair of St Peter (US and Canada); Walsingham and Southern Cross follow their own conferences. |
 | Maronite Catholic Church | ◐ partial | Holy days of obligation, fast and abstinence icons | No eparchial list of holy days was found. The parish list (Our Lady of Lebanon, Washington, [ololdc.org/…](https://ololdc.org/holy-days-of-obligation), "Holy Days of Obligation in the Maronite Church") has "All Saints (November 1)", now in the calendar with its mark; a parish of the same eparchy kept "Consecration of the Church/All Saints Day" on Sunday 1 November 2020. |
@@ -455,6 +454,7 @@ Where a source misprints a reading or a date, the calendar uses the corrected te
 | art | ~ guess | Center art: Canterbury cross roundel |  | Drawn for this project (tools/make_emblems.py), CC0; chosen as the church's picture |
 | other | ~ guess | Default Bible translation |  | Chosen per church without a cited source: TLH/ELHB KJV, LW NIV (the maintainer's choice), ELCA/PC(USA)/Episcopal/Moravian/LCA NRSVUE, UMC CEB, Reformed NIV, WELS EHV, Methodist GB/Scotland NRSVA; others fall back to ESV. |
 | other | ✓ sourced | Feast links: a page about each commemoration | satucket.com, Calendar of the Church Year according to the Episcopal Church (saved page); Wikipedia, Calendar of saints (Episcopal Church), October 2026 | 163 of 184 rows; satucket.com first, Wikipedia articles otherwise |
+| other | ✓ sourced | Bible version for readings: NRSVUE | General Convention 2022, Resolution A144 (Canon II.2); episcopalchurch.org | The NRSV updated edition is among the translations authorized for the lessons; the NRSV is the one most used (Church Publishing's lectionary inserts) |
 
 <a id="anglican-bcp-1928"></a>
 ### BCP 1928 (Episcopal Church)
@@ -511,6 +511,7 @@ Where a source misprints a reading or a date, the calendar uses the corrected te
 | readings | ✓ sourced | Daily Office Lectionary: Morning and Evening Prayer for each date, with the sixty-day psalter, the shorter readings (†), and the proper lessons of Ash Wednesday, Maundy Thursday to Easter Day, the Ascension and Pentecost | Book of Common Prayer (2019), pp. 735-762, [bcp2019.anglicanchurch.net/…](https://bcp2019.anglicanchurch.net/wp-content/uploads/2022/10/BCP-2019-MASTER-5th-PRINTING-05022022-3.pdf) | Read November 2026 from the PDF text layer; replaces the RCL daily readings the calendar used before. The "v" after some psalms is left out; "to the end" of a later chapter is given its last verse (ESV); one misprint (Luke:23:26-49) corrected |
 | art | ~ guess | Center art: Canterbury cross roundel |  | Drawn for this project (tools/make_emblems.py), CC0; chosen as the church's picture |
 | other | ~ guess | Bible version for reading links (KJV; NRSVA; ESV; RSVCE) |  | Set in tradition.csv; a choice, no source |
+| other | ✓ sourced | Bible version for readings: ESV | Anglican Compass, "The Bible in the Book of Common Prayer" | The 2019 Prayer Book's biblical texts follow the ESV |
 
 <a id="anglican-ieab-2015"></a>
 ### IEAB 2015 (Igreja Episcopal Anglicana do Brasil)
@@ -707,7 +708,7 @@ Where a source misprints a reading or a date, the calendar uses the corrected te
 | readings | ✓ sourced | Weekday readings (Monday to Saturday): Advent with 17-24 December, Christmas Time (29-31 December, 2-7 January, the weekdays after the Epiphany), the days after Ash Wednesday and the weeks of Lent, Easter weeks 2-7, Ordinary Time Weeks 1-34 (first reading and psalm in Year I and Year II) | Felix Just, [catholic-resources.org/…](https://catholic-resources.org/Lectionary/2002USL-Weekdays-AdventChristmas.htm), 2002USL-Weekdays-Lent.htm, 2002USL-Weekdays-Easter.htm, 2002USL-Weekdays-OT-I.htm, 2002USL-Weekdays-OT-II.htm (Lectionary for Mass, USA, 2002) | Read October 2026. data/readings/roman-weekday.csv; Year I in odd years, Year II in even (reading_cycle abc; I II 2024). Weeks after Pentecost counted back from Christ the King. Thirteen citations as read corrected to the Lectionary's verses (listed in the file's header). |
 | readings | ✓ sourced | Proper of Saints: the feasts not in roman.csv (Conversion of St. Paul to the Holy Innocents, 26-28 December), the memorials with proper readings, and Our Lady of Guadalupe (United States) | Felix Just, Lectionary: Proper of Saints, [catholic-resources.org/…](https://catholic-resources.org/Lectionary/2002USL-Sanctoral.htm) (the US Lectionary, 2002), saved by the maintainer October 2026; checked against [bible.usccb.org/…](https://bible.usccb.org/bible/readings) | 21 days checked against the USCCB, two citations taken from it (docs/source-errors.csv); memorials wholly from the Commons, and Joachim and Anne (chosen, not proper), left out |
 | art | ~ guess | Center art: the chalice and host |  | Drawn for this project (tools/make_emblems.py), CC0; emblem chosen |
-| other | ~ guess | Reading links open the NABRE |  | A choice |
+| other | ✓ sourced | Reading links open the NABRE | USCCB, Questions about the Lectionary | The revised Lectionary based on the New American Bible is the only English Lectionary for Mass in the US; the NABRE is its current edition |
 | other | ✓ sourced | Feast links: a page about each celebration | Loyola Press, Calendar of Saints Stories for All Ages (loyolapress.com, read October 2026); Franciscan Media, Saint of the Day (franciscanmedia.org) | 219 of 222 General Roman Calendar rows linked (Loyola Press, else Franciscan Media); 1962, national, religious-order and ordinariate rows linked where Loyola Press has the same saint (matched by name, on its date or uniquely); St. Pancras, Our Lady of Loreto and the Immaculate Heart have no page at either, and keep the Wikipedia search |
 
 <a id="roman-1962"></a>
@@ -769,7 +770,7 @@ Where a source misprints a reading or a date, the calendar uses the corrected te
 | readings | ✓ sourced | Matins Gospels: the eleven Resurrection Gospels of the Sundays (rule from All Saints' Sunday to the fifth Sunday of Lent), the Pentecostarion's, Palm Sunday, Holy Week (the Twelve Passion Gospels), the Ascension, Pentecost and the Twelve Great Feasts (in place of the Sunday's when on a Sunday) | OCA daily readings, [oca.org/…](https://www.oca.org/readings/daily) (the Sundays of 2025-26 and the great feasts on Sundays 2022-30) | read October 2026; checked against every Sunday 2024-25 to 2029-30 |
 | readings | ✓ sourced | Vespers lessons of the great feasts (fixed and movable) and of 56 saints and feasts of the Menaion; the Royal Hours, Vespers and Great Blessing of Water of the Nativity and Theophany eves; Great Thursday's Sixth Hour and Washing of the Feet, Great Friday's Royal Hours, Great Saturday's Vespers | OCA daily readings, [oca.org/…](https://www.oca.org/readings/daily) | read October 2026; the OCA's composite lessons given by chapter (selected verses); the eves' services kept on 24 December and 5 January, not moved when the eve is a weekend |
 | art | ✓ sourced | Center art: Orthodox (three-bar) cross by Ariane Schmidt, public domain | [commons.wikimedia.org/…](https://commons.wikimedia.org/wiki/File:OrthodoxCross.svg) | modified: metadata removed, coordinates rounded, foot ends cut upright |
-| other | ~ guess | Bible version for readings: NKJV |  | setting chosen; no source cited in the repo |
+| other | ~ guess | Bible version for readings: NKJV |  | The Orthodox Study Bible's text; the UGCC names no English version |
 | other | ✓ sourced | Holy days of obligation, fast and abstinence icons | UGCC Particular Law cans. 114-115 (archeparchy.ca, Particular_Law_Canons_Ukr.pdf; Ivano-Frankivsk Archeparchy, ugccif.org.ua, 2022) | Outside Ukraine local custom applies; the US eparchies keep the same strict days. Whether a strict day falling on a weekend is relaxed is not settled. |
 
 <a id="maronite"></a>
@@ -811,7 +812,7 @@ Where a source misprints a reading or a date, the calendar uses the corrected te
 | readings | ✓ sourced | Vespers lessons of the great feasts (fixed and movable) and of 56 saints and feasts of the Menaion; the Royal Hours, Vespers and Great Blessing of Water of the Nativity and Theophany eves; Great Thursday's Sixth Hour and Washing of the Feet, Great Friday's Royal Hours, Great Saturday's Vespers | OCA daily readings, [oca.org/…](https://www.oca.org/readings/daily) | read October 2026; the OCA's composite lessons given by chapter (selected verses); the eves' services kept on 24 December and 5 January, not moved when the eve is a weekend |
 | readings | ✓ sourced | Sundays between Theophany and Zacchaeus | ByzCath, Lectionary of the Byzantine Church (note 3 and the table of Sundays after Pentecost), [byzcath.org/…](https://byzcath.org/index.php/bible/10-byzantine-lectionary) | Read November 2026. Counted back from Zacchaeus (the 32nd): the Sundays before it are the 31st, 30th and 29th (at most three with the Gregorian Pascha), with the table's Slavic Gospels; the 29th's Epistle as the OCA reads it (docs/source-errors.csv). Not checked against a Ruthenian parish's own year. |
 | art | ✓ sourced | Center art: Orthodox (three-bar) cross by Ariane Schmidt, public domain | [commons.wikimedia.org/…](https://commons.wikimedia.org/wiki/File:OrthodoxCross.svg) | modified: metadata removed, coordinates rounded, foot ends cut upright |
-| other | ~ guess | Bible version for readings: NKJV |  | setting chosen; no source cited in the repo |
+| other | ✓ sourced | Bible version for readings: NABRE | Metropolitan Cantor Institute, Archeparchy of Pittsburgh, "The Divine Liturgy: Readings" (mci.archpitt.org) | The Metropolia's Readings for the Liturgical Year (Byzantine Seminary Press) use the New American Bible; the NABRE is its current edition |
 | other | ✓ sourced | Holy days of obligation, fast and abstinence icons | Norms of Particular Law of the Byzantine Metropolitan Church sui iuris of Pittsburgh (1999), ewtn.com |  |
 
 <a id="anglican-divine-worship-2021"></a>
@@ -862,6 +863,7 @@ Where a source misprints a reading or a date, the calendar uses the corrected te
 | art | ✓ sourced | Center art: Luther rose | Drawn for this project (tools/make_emblems.py), CC0 1.0 | Same picture for all these Lutheran calendars. |
 | other | ~ guess | Default Bible translation |  | Chosen per church without a cited source: TLH/ELHB KJV, LW NIV (the maintainer's choice), ELCA/PC(USA)/Episcopal/Moravian/LCA NRSVUE, UMC CEB, Reformed NIV, WELS EHV, Methodist GB/Scotland NRSVA; others fall back to ESV. |
 | other | ✓ sourced | Feast links: CPH first, then Wikipedia articles, then a search | Concordia Publishing House, Feasts and Festivals index, [blog.cph.org/…](https://blog.cph.org/read/church-year/feasts-festivals), and its commemoration pages | All 116 LSB rows link CPH (35 feasts and festivals added to the 81 commemorations); ELS and LCC, whose lists are LSB's, the same; Lutheran Worship, TLH and the Evangelical Lutheran Hymn-Book link CPH for every day LSB keeps, Wikipedia's article otherwise (Lutheran Worship's Faithful Departed), never satucket.com |
+| other | ✓ sourced | Bible version for readings: ESV | Lutheran Service Book (2006); LCMS 2004 Resolution 2-03A | LSB uses the ESV as its primary text (the LCC uses LSB too) |
 
 <a id="lcms-one-year"></a>
 ### LCMS One-year (LSB)
@@ -887,6 +889,7 @@ Where a source misprints a reading or a date, the calendar uses the corrected te
 | art | ✓ sourced | Center art: Luther rose | Drawn for this project (tools/make_emblems.py), CC0 1.0 | Same picture for all these Lutheran calendars. |
 | other | ~ guess | Default Bible translation |  | Chosen per church without a cited source: TLH/ELHB KJV, LW NIV (the maintainer's choice), ELCA/PC(USA)/Episcopal/Moravian/LCA NRSVUE, UMC CEB, Reformed NIV, WELS EHV, Methodist GB/Scotland NRSVA; others fall back to ESV. |
 | other | ✓ sourced | Feast links: CPH first, then Wikipedia articles, then a search | Concordia Publishing House, Feasts and Festivals index, [blog.cph.org/…](https://blog.cph.org/read/church-year/feasts-festivals), and its commemoration pages | All 116 LSB rows link CPH (35 feasts and festivals added to the 81 commemorations); ELS and LCC, whose lists are LSB's, the same; Lutheran Worship, TLH and the Evangelical Lutheran Hymn-Book link CPH for every day LSB keeps, Wikipedia's article otherwise (Lutheran Worship's Faithful Departed), never satucket.com |
+| other | ✓ sourced | Bible version for readings: ESV | Lutheran Service Book (2006); LCMS 2004 Resolution 2-03A | LSB uses the ESV as its primary text (the LCC uses LSB too) |
 
 <a id="lcms-lw"></a>
 ### LCMS (LW)
@@ -1114,6 +1117,7 @@ Where a source misprints a reading or a date, the calendar uses the corrected te
 | art | ✓ sourced | Center art: Luther rose | Drawn for this project (tools/make_emblems.py), CC0 1.0 | Same picture for all these Lutheran calendars. |
 | other | ~ guess | Default Bible translation |  | Chosen per church without a cited source: TLH/ELHB KJV, LW NIV (the maintainer's choice), ELCA/PC(USA)/Episcopal/Moravian/LCA NRSVUE, UMC CEB, Reformed NIV, WELS EHV, Methodist GB/Scotland NRSVA; others fall back to ESV. |
 | other | ✓ sourced | Feast links: CPH first, then Wikipedia articles, then a search | Concordia Publishing House, Feasts and Festivals index, [blog.cph.org/…](https://blog.cph.org/read/church-year/feasts-festivals), and its commemoration pages | Every WELS feast and festival links CPH's post for the day, as LSB's do; Thanksgiving Day links its Wikipedia article |
+| other | ✓ sourced | Bible version for readings: EHV | Wartburg Project lectionary texts for Christian Worship: Hymnal (2021); WELS Congregational Services survey (2025) | The CW21 lectionary is published in the EHV; WELS has no official version, and in 2025 more congregations used the NIV 2011 (57%) than the EHV (41%) |
 
 <a id="wels-one-year"></a>
 ### WELS One-year (Christian Worship 2021)
@@ -1130,6 +1134,7 @@ Where a source misprints a reading or a date, the calendar uses the corrected te
 | art | ✓ sourced | Center art: Luther rose | Drawn for this project (tools/make_emblems.py), CC0 1.0 | Same picture for all these Lutheran calendars. |
 | other | ~ guess | Default Bible translation |  | Chosen per church without a cited source: TLH/ELHB KJV, LW NIV (the maintainer's choice), ELCA/PC(USA)/Episcopal/Moravian/LCA NRSVUE, UMC CEB, Reformed NIV, WELS EHV, Methodist GB/Scotland NRSVA; others fall back to ESV. |
 | other | ✓ sourced | Feast links: CPH first, then Wikipedia articles, then a search | Concordia Publishing House, Feasts and Festivals index, [blog.cph.org/…](https://blog.cph.org/read/church-year/feasts-festivals), and its commemoration pages | Every WELS feast and festival links CPH's post for the day, as LSB's do; Thanksgiving Day links its Wikipedia article |
+| other | ✓ sourced | Bible version for readings: EHV | Wartburg Project lectionary texts for Christian Worship: Hymnal (2021); WELS Congregational Services survey (2025) | The CW21 lectionary is published in the EHV; WELS has no official version, and in 2025 more congregations used the NIV 2011 (57%) than the EHV (41%) |
 
 <a id="lutheran-slovakia"></a>
 ### Evanjelická cirkev a. v. na Slovensku (Slovakia)
@@ -1275,6 +1280,7 @@ Where a source misprints a reading or a date, the calendar uses the corrected te
 | art | ✓ sourced | Center art: Luther rose | Drawn for this project (tools/make_emblems.py), CC0 1.0 | Same picture for all these Lutheran calendars. |
 | other | ~ guess | Default Bible translation |  | Chosen per church without a cited source: TLH/ELHB KJV, LW NIV (the maintainer's choice), ELCA/PC(USA)/Episcopal/Moravian/LCA NRSVUE, UMC CEB, Reformed NIV, WELS EHV, Methodist GB/Scotland NRSVA; others fall back to ESV. |
 | other | ✓ sourced | Feast links: CPH first, then Wikipedia articles, then a search | Concordia Publishing House, Feasts and Festivals index, [blog.cph.org/…](https://blog.cph.org/read/church-year/feasts-festivals), and its commemoration pages | All 116 LSB rows link CPH (35 feasts and festivals added to the 81 commemorations); ELS and LCC, whose lists are LSB's, the same; Lutheran Worship, TLH and the Evangelical Lutheran Hymn-Book link CPH for every day LSB keeps, Wikipedia's article otherwise (Lutheran Worship's Faithful Departed), never satucket.com |
+| other | ✓ sourced | Bible version for readings: ESV | Lutheran Service Book (2006); LCMS 2004 Resolution 2-03A | LSB uses the ESV as its primary text (the LCC uses LSB too) |
 
 <a id="lcc-one-year"></a>
 ### LCC One-year (Lutheran Church–Canada)
@@ -1302,6 +1308,7 @@ Where a source misprints a reading or a date, the calendar uses the corrected te
 | art | ✓ sourced | Center art: Luther rose | Drawn for this project (tools/make_emblems.py), CC0 1.0 | Same picture for all these Lutheran calendars. |
 | other | ~ guess | Default Bible translation |  | Chosen per church without a cited source: TLH/ELHB KJV, LW NIV (the maintainer's choice), ELCA/PC(USA)/Episcopal/Moravian/LCA NRSVUE, UMC CEB, Reformed NIV, WELS EHV, Methodist GB/Scotland NRSVA; others fall back to ESV. |
 | other | ✓ sourced | Feast links: CPH first, then Wikipedia articles, then a search | Concordia Publishing House, Feasts and Festivals index, [blog.cph.org/…](https://blog.cph.org/read/church-year/feasts-festivals), and its commemoration pages | All 116 LSB rows link CPH (35 feasts and festivals added to the 81 commemorations); ELS and LCC, whose lists are LSB's, the same; Lutheran Worship, TLH and the Evangelical Lutheran Hymn-Book link CPH for every day LSB keeps, Wikipedia's article otherwise (Lutheran Worship's Faithful Departed), never satucket.com |
+| other | ✓ sourced | Bible version for readings: ESV | Lutheran Service Book (2006); LCMS 2004 Resolution 2-03A | LSB uses the ESV as its primary text (the LCC uses LSB too) |
 
 <a id="lutheran-iele"></a>
 ### IELE (Iglesia Evangélica Luterana en España)
@@ -1349,6 +1356,7 @@ Where a source misprints a reading or a date, the calendar uses the corrected te
 | readings | ✓ sourced | Three-year, one-year and saints' day readings | ELS Google calendars "ELS 3-year", "ELS Historic", "ELS Saint Days" (exported October 2026; dated 2015-2029) | Most frequent version used where calendars differ; three misprints corrected. One-year Easter 2027 anomaly ignored (uncertain). |
 | art | ✓ sourced | Center art: Luther rose | Drawn for this project (tools/make_emblems.py), CC0 1.0 | Same picture for all these Lutheran calendars. |
 | other | ~ guess | Default Bible translation |  | Chosen per church without a cited source: TLH/ELHB KJV, LW NIV (the maintainer's choice), ELCA/PC(USA)/Episcopal/Moravian/LCA NRSVUE, UMC CEB, Reformed NIV, WELS EHV, Methodist GB/Scotland NRSVA; others fall back to ESV. |
+| other | ✓ sourced | Bible version for readings: ESV | ELS Doctrine Committee | Recommends the NKJV, ESV, Beck (AAT), NASB 1995 and EHV; no single version |
 
 <a id="els-one-year"></a>
 ### ELS One-year (Evangelical Lutheran Synod)
@@ -1369,6 +1377,7 @@ Where a source misprints a reading or a date, the calendar uses the corrected te
 | readings | ✓ sourced | Three-year, one-year and saints' day readings | ELS Google calendars "ELS 3-year", "ELS Historic", "ELS Saint Days" (exported October 2026; dated 2015-2029) | Most frequent version used where calendars differ; three misprints corrected. One-year Easter 2027 anomaly ignored (uncertain). |
 | art | ✓ sourced | Center art: Luther rose | Drawn for this project (tools/make_emblems.py), CC0 1.0 | Same picture for all these Lutheran calendars. |
 | other | ~ guess | Default Bible translation |  | Chosen per church without a cited source: TLH/ELHB KJV, LW NIV (the maintainer's choice), ELCA/PC(USA)/Episcopal/Moravian/LCA NRSVUE, UMC CEB, Reformed NIV, WELS EHV, Methodist GB/Scotland NRSVA; others fall back to ESV. |
+| other | ✓ sourced | Bible version for readings: ESV | ELS Doctrine Committee | Recommends the NKJV, ESV, Beck (AAT), NASB 1995 and EHV; no single version |
 
 <a id="ukrainian-lutheran"></a>
 ### Ukrainian Lutheran Church
@@ -1404,6 +1413,7 @@ Where a source misprints a reading or a date, the calendar uses the corrected te
 | readings | ✓ sourced | Alternative readings of 2025 (Good Friday, the Easter season, Acts after Pentecost), from Easter 2025 | Consultation on Common Texts, "Addressing Anti-Judaism during Lent and Eastertide", April 8, 2025, updated April 21, 2026 (data/readings/rcl-cct2025.csv) | Listed as a set of their own beside the RCL's. The UMC's 2026 Sundays and Special Days calendar uses them (its Sixth Sunday of Easter prints Ezekiel 34:1-7 for the update's 43:1-7a); the ELCA offers them as provisional alternatives in 2026. |
 | art | ~ guess | Center art: Chi-Rho roundel |  | Drawn for this project (tools/make_emblems.py), CC0; a symbol of the whole church |
 | other | ~ guess | Default Bible translation |  | Chosen per church without a cited source: TLH/ELHB KJV, LW NIV (the maintainer's choice), ELCA/PC(USA)/Episcopal/Moravian/LCA NRSVUE, UMC CEB, Reformed NIV, WELS EHV, Methodist GB/Scotland NRSVA; others fall back to ESV. |
+| other | ✓ sourced | Bible version for readings: CEB | umc.org, "Does The UMC have an official Bible translation?"; The United Methodist Music & Worship Planner | No official version; the CEB and the NRSV(ue) are the two Discipleship Ministries prefers and the planner prints |
 
 <a id="methodist-gb"></a>
 ### Methodist Church in Britain
@@ -1461,7 +1471,7 @@ Where a source misprints a reading or a date, the calendar uses the corrected te
 | readings | ✓ sourced | Matins Gospels: the eleven Resurrection Gospels of the Sundays (rule from All Saints' Sunday to the fifth Sunday of Lent), the Pentecostarion's, Palm Sunday, Holy Week (the Twelve Passion Gospels), the Ascension, Pentecost and the Twelve Great Feasts (in place of the Sunday's when on a Sunday) | OCA daily readings, [oca.org/…](https://www.oca.org/readings/daily) (the Sundays of 2025-26 and the great feasts on Sundays 2022-30) | read October 2026; checked against every Sunday 2024-25 to 2029-30 |
 | readings | ✓ sourced | Vespers lessons of the great feasts (fixed and movable) and of 56 saints and feasts of the Menaion; the Royal Hours, Vespers and Great Blessing of Water of the Nativity and Theophany eves; Great Thursday's Sixth Hour and Washing of the Feet, Great Friday's Royal Hours, Great Saturday's Vespers | OCA daily readings, [oca.org/…](https://www.oca.org/readings/daily) | read October 2026; the OCA's composite lessons given by chapter (selected verses); the eves' services kept on 24 December and 5 January, not moved when the eve is a weekend |
 | art | ✓ sourced | Center art: Orthodox (three-bar) cross by Ariane Schmidt, public domain | [commons.wikimedia.org/…](https://commons.wikimedia.org/wiki/File:OrthodoxCross.svg) | modified: metadata removed, coordinates rounded, foot ends cut upright |
-| other | ~ guess | Bible version for readings: NKJV |  | setting chosen; no source cited in the repo |
+| other | ~ guess | Bible version for readings: NKJV |  | The Orthodox Study Bible's text; the UGCC names no English version |
 
 <a id="anglican-proposed-2025"></a>
 ### Proposed BCP 2025 (Western Rite Orthodox)
@@ -1520,6 +1530,7 @@ Where a source misprints a reading or a date, the calendar uses the corrected te
 | feasts | ✓ sourced | Fixed-date feasts (6 rows) | Armenian Prelacy (Eastern USA), Armenian Church lectionary/calendar 2025, monthly PDFs: [armenianprelacy.org/…](https://armenianprelacy.org/wp-content/uploads/2025/01/01-January-2025.pdf); [armenianprelacy.org/…](https://armenianprelacy.org/wp-content/uploads/2025/01/02-February-2025.pdf); [armenianprelacy.org/…](https://armenianprelacy.org/wp-content/uploads/2025/01/03-March-2025.pdf); [armenianprelacy.org/…](https://armenianprelacy.org/wp-content/uploads/2025/01/04-April-2025.pdf); [armenianprelacy.org/…](https://armenianprelacy.org/wp-content/uploads/2025/01/05-May-2025.pdf); [armenianprelacy.org/…](https://armenianprelacy.org/wp-content/uploads/2025/01/06-June-2025.pdf); [armenianprelacy.org/…](https://armenianprelacy.org/wp-content/uploads/2025/01/07-July-2025.pdf); [armenianprelacy.org/…](https://armenianprelacy.org/wp-content/uploads/2025/01/08-August-2025.pdf); [armenianprelacy.org/…](https://armenianprelacy.org/wp-content/uploads/2025/01/09-September-2025.pdf); [armenianprelacy.org/…](https://armenianprelacy.org/wp-content/uploads/2025/01/10-October-2025.pdf); [armenianprelacy.org/…](https://armenianprelacy.org/wp-content/uploads/2025/01/11-November-2025.pdf) ; Eastern Diocese, [armenianchurch.us/…](https://armenianchurch.us/?p=2427) | Prelacy 2025 has Presentation of the Lord 14 Feb, Annunciation 7 Apr, 'Commemoration of the Holy Martyrs of 1915' 24 Apr, Nativity of the Holy Mother of God 8 Sep and Presentation of the Holy Mother of God 21 Nov. The Eastern Diocese Advent page gives the Presentation of the Holy Virgin on 21 November and the Conception of the Holy Virgin by St Anna on 9 December. All six dates are confirmed. |
 | readings | ✓ sourced | Daily Bible readings, Advent 2025 to 6 January 2027 (by date, for those years only) | Armenian Prelacy (Eastern USA), Daily Bible Readings According to the Lectionary of the Armenian Apostolic Church, monthly PDFs, [armenianprelacy.org/…](https://armenianprelacy.org/wp-content/uploads/2026/01/01-January-2026.pdf) ... 12-December-2026.pdf and 11-12 2025 | Read October 2026 from the PDFs' text. Six misprints corrected (docs/source-errors.csv); later years not yet published. |
 | art | ✓ sourced | Center art: Armenian cross (U.S. VA headstone emblem), public domain | [commons.wikimedia.org/…](https://commons.wikimedia.org/wiki/File:USVA_headstone_emblem_Armenian_Cross.svg) | editor metadata removed |
+| other | ✓ sourced | Bible version for readings: NKJV | Eastern Diocese of the Armenian Church of America, Lectionary of the Armenian Apostolic Orthodox Church (2021) | The English lectionary reproduces the NKJV |
 
 <a id="oriental-malankara"></a>
 ### Malankara Orthodox Syrian Church
@@ -1536,6 +1547,7 @@ Where a source misprints a reading or a date, the calendar uses the corrected te
 | names | ◐ partial | Syriac names: ma`alto (Presentation), soboro (Annunciation), shunoyo, qoodosh `idto, denho, qotne (Cana) | Joseph, Thomas and Simon Skaria, "Automating the Liturgical Calendar of the Syrian Orthodox Church," IVth Syriac Computing Forum, Princeton Theological Seminary, 11 July 2003, [syriacorthodoxresources.org/…](https://syriacorthodoxresources.org/Calendar); "Liturgical Calendar of the Syriac Orthodox Church," Syriac Orthodox Church (Western US) site, [soc-wus.org/…](https://soc-wus.org/ourchurch/syriac%20calendar.htm); Northeast American Diocese of the Malankara Orthodox Syrian Church, "Feasts & Memorials," [neamericandiocese.org/…](https://www.neamericandiocese.org/feasts) (and [neamericandiocese.org/…](https://www.neamericandiocese.org/feasts/feasts_details/67)) | All six terms are in the sources. SOR uses ma`alto, soboro, shunoyo, qoodosh `idto, denho and qotne da-gleeylo. The Malankara NEA diocese uses Ma`altho, Suboro, Shunoyo, Koodhosh Eetho, Denho, Yeldo, Slibo and Qyomto. "Suboro" is exactly the NEA spelling. No fetched source spells it "Mayaltho" (NEA: Ma`altho), and "Kothne" was seen only as SOR's "qotne". Neither is an error. |
 | readings | ✓ sourced | Sundays, feasts, the Fast of Nineveh, the Great Fast's weekdays, Holy Week and Easter week: Vespers and Matins Gospels, the lessons before the Qurbana and its Acts or Catholic Epistle, Pauline Epistle and Gospel | St. George Indian Orthodox Church, Melbourne, Lectionary Guide, [sgiocmelbourne.org.au/…](https://sgiocmelbourne.org.au/lectionary-koodosh) (with lectionary-great-lent, lectionary-kyomtho, lectionary-special-occasions) | Read October 2026; one source, not cross-checked except the Gospels against [malankara.com/…](https://malankara.com/lectionary) (2025-26). Occasional services and commons not entered. |
 | art | ✓ sourced | Center art: Western Syriac cross by Rafy, public domain | [commons.wikimedia.org/…](https://commons.wikimedia.org/wiki/File:Western_Syriac_Cross.svg) | path made absolute and rounded |
+| other | ≈ inferred | Bible version for readings: NKJV | Byzantine Forum (byzcath.org), survey of liturgical translations | Reported to have moved from the KJV or NIV to the Orthodox Study Bible (NKJV); neither church names one |
 
 <a id="oriental-syriac"></a>
 ### Syriac Orthodox Church of Antioch
@@ -1551,6 +1563,7 @@ Where a source misprints a reading or a date, the calendar uses the corrected te
 | names | ◐ partial | Syriac names: ma`alto (Presentation), soboro (Annunciation), shunoyo, qoodosh `idto, denho, qotne (Cana) | Joseph, Thomas and Simon Skaria, "Automating the Liturgical Calendar of the Syrian Orthodox Church," IVth Syriac Computing Forum, Princeton Theological Seminary, 11 July 2003, [syriacorthodoxresources.org/…](https://syriacorthodoxresources.org/Calendar); "Liturgical Calendar of the Syriac Orthodox Church," Syriac Orthodox Church (Western US) site, [soc-wus.org/…](https://soc-wus.org/ourchurch/syriac%20calendar.htm); Northeast American Diocese of the Malankara Orthodox Syrian Church, "Feasts & Memorials," [neamericandiocese.org/…](https://www.neamericandiocese.org/feasts) (and [neamericandiocese.org/…](https://www.neamericandiocese.org/feasts/feasts_details/67)) | All six terms are in the sources. SOR uses ma`alto, soboro, shunoyo, qoodosh `idto, denho and qotne da-gleeylo. The Malankara NEA diocese uses Ma`altho, Suboro, Shunoyo, Koodhosh Eetho, Denho, Yeldo, Slibo and Qyomto. "Suboro" is exactly the NEA spelling. No fetched source spells it "Mayaltho" (NEA: Ma`altho), and "Kothne" was seen only as SOR's "qotne". Neither is an error. |
 | readings | ✓ sourced | Sundays, feasts, the Fast of Nineveh, the Great Fast's weekdays, Holy Week and Easter week: Old Testament lessons, Acts or Catholic Epistle, Pauline Epistle and Gospels | Scripture Readings: Qeryone men kthobo qadisho, New Jersey Edition (Archdiocese of the Syriac Orthodox Church in the Eastern USA, 2000), scanned PDF on the Patriarchate's Google Drive | Read from page images October 2026. Four misprinted citations settled from the Archdiocese's Lectionary of the Epistle Readings (Gorgias Press, 2011) and the Patriarchate's Old Testament Readings (Monastery of the Cross, Saidnaya, 2018), both from [dss-syriacpatriarchate.org/…](https://dss-syriacpatriarchate.org/rites/lectionaries/); otherwise not cross-checked. The book gives no service for each reading, so they are listed in its order. St Stephen dated 8 January from his place after John the Baptist (7 January). Commons, occasional services and unassigned weekday readings not entered. |
 | art | ✓ sourced | Center art: Western Syriac cross by Rafy, public domain | [commons.wikimedia.org/…](https://commons.wikimedia.org/wiki/File:Western_Syriac_Cross.svg) | path made absolute and rounded |
+| other | ≈ inferred | Bible version for readings: NKJV | Byzantine Forum (byzcath.org), survey of liturgical translations | Reported to have moved from the KJV or NIV to the Orthodox Study Bible (NKJV); neither church names one |
 
 <a id="assyrian"></a>
 ### Assyrian Church of the East

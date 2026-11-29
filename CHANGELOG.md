@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-11 (151) — Bible versions checked
+
+### Changed
+
+- **Reading links open in the version each church uses**, checked against the
+  churches' own sources: the Byzantine Catholic (Ruthenian) Church now opens
+  the NABRE (its Epistle and Gospel books use the New American Bible), the
+  Armenian Apostolic Church the NKJV (its English lectionary reproduces it),
+  and the Syriac and Malankara Orthodox the NKJV (the Orthodox Study Bible,
+  which their English-speaking parishes are reported to use). The others were
+  confirmed and their sources recorded in docs/provenance.md.
+
 ## 2026-11 (150) — the Moravian prayer days
 
 ### Added

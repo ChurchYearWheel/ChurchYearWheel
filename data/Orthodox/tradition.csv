@@ -13,6 +13,8 @@ calendar,gregorian,ruthenian
 paschalion_default,gregorian,ruthenian
 # The Bible version the page opens readings in (bible_version).,,
 bible_version,NKJV,
+"# The Byzantine Catholic (Ruthenian) Metropolia's Epistle and Gospel books (Byzantine Seminary Press, Pittsburgh) use the New American Bible.",,
+bible_version,NABRE,ruthenian
 # readings.csv: the cycle of the Sundays between Theophany and Zacchaeus is the year the church year begins.,,
 reading_cycle,year,
 # A weekday without a name of its own is named for the week its Sunday begins: Tuesday of the Sixth Week of Easter.,,
