@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-11 (152) — PC(USA) and Reformed Bible versions checked
+
+### Changed
+
+- **PC(USA) and Reformed Bible versions confirmed**, with their sources now in
+  docs/provenance.md: the PC(USA) stays on the NRSVue (the 2018 Book of Common
+  Worship prints the NRSV it updates), and the Reformed churches stay on the
+  NIV (the version Lift Up Your Hearts quotes, and the one most CRC
+  congregations use).
+
 ## 2026-11 (151) — Bible versions checked
 
 ### Changed
