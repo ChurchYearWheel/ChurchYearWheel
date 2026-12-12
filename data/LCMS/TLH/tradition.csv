@@ -17,3 +17,6 @@ reading_labels,epistle2=Epistle (Second Series); gospel2=Gospel (Second Series);
 reading_rotate,after_epiphany|transfiguration 6 Morning and Evening Lessons,
 # The daily Bible reading plan of the LCMS, LCC and NALC (data/readings/plan-rwg.csv).,,
 readings,plan-rwg,
+"# The Introit, Gradual and (Septuagesima to Holy Week) Tract are parts of the service, sung or said, not readings: the page lists them apart, after each set's readings, in this order.",,
+reading_order,introit | gradual | tract,
+reading_propers,introit gradual tract,

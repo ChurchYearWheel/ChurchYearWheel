@@ -1,5 +1,21 @@
 # Changelog
 
+## 2026-12 (157) — The Lutheran Hymnal propers
+
+### Added
+
+- **The Lutheran Hymnal (1941): the Introit, Gradual and Tract of every Sunday
+  and festival** (206 rows), with TLH's alternative Introits (Christmas, the
+  Sunday after Christmas, Easter, Trinity, the Annunciation) and the Apostles'
+  and Evangelists' forms of the common for the minor festivals. TLH prints
+  these as texts with no references, so the verses were identified from the
+  text (KJV) and are marked in the data and the provenance as identified, not
+  printed. TLH's rubrics are followed: the Fourth and Fifth Sundays after the
+  Epiphany repeat the Third, the Sunday after New Year takes the Introit of the
+  Sunday after Christmas, and the last Sunday after Trinity takes the
+  Twenty-third's Introit and the Twenty-seventh's Gradual.
+- TLH now lists the propers apart from the readings, as LSB and LW do.
+
 ## 2026-12 (156) — Lutheran Worship propers
 
 ### Added
