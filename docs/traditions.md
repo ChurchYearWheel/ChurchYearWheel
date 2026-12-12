@@ -1066,7 +1066,7 @@ A few settings exist only here:
 | `reading_labels` | the page's names for kinds of reading, as `kind=Name; kind=Name` (ELHB: `ot=Old Testament (Historical Books); ot2=Old Testament (Poetical Books)`) |
 | `reading_hymns` | the kinds that are hymns sung with a set rather than readings (LCMS, LCC: `hymn_lsb hymn_entrance hymn_day hymn_distribution hymn_closing ...`, from `data/readings/lsb-hymns.csv`): kept apart from the readings, out of the lists and the links, and shown by the page under *Hymns*, after each set, while Hymn search is on |
 | `hymn_credits` | who prepared each list of those hymns, by its `source`: `source=who`, separated by `\|` (the page's *Hymns* heading names them) |
-| `reading_propers` | the kinds that are parts of the service, sung or said, rather than readings (LCMS, LCC: `introit gradual verse`): the page and `lectionary.py` list them apart, as *Propers*, after each set's readings, and a set's heading opens only its readings |
+| `reading_propers` | the kinds that are parts of the service, sung or said, rather than readings (LCMS, LCC: `introit psalmody gradual tract verse`): the page and `lectionary.py` list them apart, as *Propers*, after each set's readings, and a set's heading opens only its readings |
 
 ### readings.csv
 

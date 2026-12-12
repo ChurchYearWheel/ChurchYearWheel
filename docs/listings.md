@@ -255,7 +255,7 @@ ones to keep (`--readings day,feasts`) or the ones to leave out (`--readings
 -daily,-office`). `--no-daily` is `--readings -daily,-additional,-psalms,-plan,-office`.
 
 A church whose sets hold parts of the service besides readings
-(`reading_propers`: the LCMS's and LCC's Introit, Gradual and Verse) has them
+(`reading_propers`: the LCMS's and LCC's Introit, Gradual, Tract and Verse) has them
 listed apart, under *Propers*, after each set's readings, and with `--links` a
 set's heading opens only its readings. `--no-propers` leaves them out: a
 lector's list, which `--format html --links` makes printable, each heading

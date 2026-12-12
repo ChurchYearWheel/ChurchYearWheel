@@ -771,6 +771,9 @@ thanksgiving,,,,,,ot,Deuteronomy 8:1–10
 thanksgiving,,,,,,psalm,Psalm 67
 thanksgiving,,,,,,epistle,Philippians 4:6–20 or 1 Timothy 2:1–4
 thanksgiving,,,,,,gospel,Luke 17:11–19
+thanksgiving,,,,,,introit,"Psalm 104:24, 27–28, 30 (antiphon: Psalm 104:33)"
+thanksgiving,,,,,,gradual,Psalm 145:15–16; 118:1
+thanksgiving,,,,,,verse,Psalm 136:1
 palm_sunday,,,,three-year,,procession,John 12:12–19
 easter,,,A,three-year,Easter Sunrise,ot,Exodus 14:10–15:1
 easter,,,A,three-year,Easter Sunrise,psalm,Psalm 118:15–29 or The Song of Moses and Israel
@@ -788,154 +791,268 @@ reformation,,,,,,ot,Revelation 14:6–7
 reformation,,,,,,psalm,Psalm 46
 reformation,,,,,,epistle,Romans 3:19–28
 reformation,,,,,,gospel,John 8:31–36 or Matthew 11:12–19
+reformation,,,,,,introit,"Psalm 34:1–2, 11, 22 (antiphon: Psalm 119:46)"
+reformation,,,,,,gradual,"Psalm 48:1a, 12–14a"
+reformation,,,,,,verse,Luke 12:32
 reformation_day,,,,,,ot,Revelation 14:6–7
 reformation_day,,,,,,psalm,Psalm 46
 reformation_day,,,,,,epistle,Romans 3:19–28
 reformation_day,,,,,,gospel,John 8:31–36 or Matthew 11:12–19
+reformation_day,,,,,,introit,"Psalm 34:1–2, 11, 22 (antiphon: Psalm 119:46)"
+reformation_day,,,,,,gradual,"Psalm 48:1a, 12–14a"
+reformation_day,,,,,,verse,Luke 12:32
 10-31,,date nwd sun,,,Reformation Day,ot,Revelation 14:6–7
 10-31,,date nwd sun,,,Reformation Day,psalm,Psalm 46
 10-31,,date nwd sun,,,Reformation Day,epistle,Romans 3:19–28
 10-31,,date nwd sun,,,Reformation Day,gospel,John 8:31–36 or Matthew 11:12–19
+10-31,,date nwd sun,,,Reformation Day,introit,"Psalm 34:1–2, 11, 22 (antiphon: Psalm 119:46)"
+10-31,,date nwd sun,,,Reformation Day,gradual,"Psalm 48:1a, 12–14a"
+10-31,,date nwd sun,,,Reformation Day,verse,Luke 12:32
 all_saints,,,,,,ot,Revelation 7:(2–8) 9–17
 all_saints,,,,,,psalm,Psalm 149
 all_saints,,,,,,epistle,1 John 3:1–3
 all_saints,,,,,,gospel,Matthew 5:1–12
+all_saints,,,,,,introit,"Psalm 31:1, 3, 5 (antiphon: Revelation 7:14b)"
+all_saints,,,,,,gradual,Revelation 7:14b; Psalm 84:5
+all_saints,,,,,,verse,"Hebrews 12:1a, 2a"
 all_saints_day,,,,,,ot,Revelation 7:(2–8) 9–17
 all_saints_day,,,,,,psalm,Psalm 149
 all_saints_day,,,,,,epistle,1 John 3:1–3
 all_saints_day,,,,,,gospel,Matthew 5:1–12
+all_saints_day,,,,,,introit,"Psalm 31:1, 3, 5 (antiphon: Revelation 7:14b)"
+all_saints_day,,,,,,gradual,Revelation 7:14b; Psalm 84:5
+all_saints_day,,,,,,verse,"Hebrews 12:1a, 2a"
 11-01,,date nwd sun,,,All Saints' Day,ot,Revelation 7:(2–8) 9–17
 11-01,,date nwd sun,,,All Saints' Day,psalm,Psalm 149
 11-01,,date nwd sun,,,All Saints' Day,epistle,1 John 3:1–3
 11-01,,date nwd sun,,,All Saints' Day,gospel,Matthew 5:1–12
+11-01,,date nwd sun,,,All Saints' Day,introit,"Psalm 31:1, 3, 5 (antiphon: Revelation 7:14b)"
+11-01,,date nwd sun,,,All Saints' Day,gradual,Revelation 7:14b; Psalm 84:5
+11-01,,date nwd sun,,,All Saints' Day,verse,"Hebrews 12:1a, 2a"
 11-30,,,,,"St. Andrew, Apostle",ot,Ezekiel 3:16–21
 11-30,,,,,"St. Andrew, Apostle",psalm,Psalm 139:1–12
 11-30,,,,,"St. Andrew, Apostle",epistle,Romans 10:8b–18
 11-30,,,,,"St. Andrew, Apostle",gospel,John 1:35–42a
+11-30,,,,,"St. Andrew, Apostle",introit,"Psalm 89:1, 5, 15–16 (antiphon: John 15:27)"
+11-30,,,,,"St. Andrew, Apostle",gradual,"Romans 10:15b, 18b; Isaiah 52:7b"
+11-30,,,,,"St. Andrew, Apostle",verse,John 1:39a
 12-21,,,,,"St. Thomas, Apostle",ot,Judges 6:36–40
 12-21,,,,,"St. Thomas, Apostle",psalm,Psalm 136:1–4
 12-21,,,,,"St. Thomas, Apostle",epistle,"Ephesians 4:7, 11–16"
 12-21,,,,,"St. Thomas, Apostle",gospel,John 20:24–29
+12-21,,,,,"St. Thomas, Apostle",introit,"Psalm 89:1, 5, 15–16 (antiphon: Psalm 31:14)"
+12-21,,,,,"St. Thomas, Apostle",gradual,"Romans 10:15b, 18b; Isaiah 52:7b"
+12-21,,,,,"St. Thomas, Apostle",verse,John 20:29b
 12-26,,,,,"St. Stephen, Martyr",ot,2 Chronicles 24:17–22
 12-26,,,,,"St. Stephen, Martyr",psalm,Psalm 119:137–144
 12-26,,,,,"St. Stephen, Martyr",epistle,"Acts 6:8–7:2a, 51–60"
 12-26,,,,,"St. Stephen, Martyr",gospel,Matthew 23:34–39
+12-26,,,,,"St. Stephen, Martyr",introit,"Psalm 31:1, 3, 5 (antiphon: Revelation 7:14b)"
+12-26,,,,,"St. Stephen, Martyr",gradual,"Psalm 34:9, 19"
+12-26,,,,,"St. Stephen, Martyr",verse,Psalm 116:15
 12-27,,,,,"St. John, Apostle and Evangelist",ot,Revelation 1:1–6
 12-27,,,,,"St. John, Apostle and Evangelist",psalm,Psalm 11
 12-27,,,,,"St. John, Apostle and Evangelist",epistle,1 John 1:1–2:2
 12-27,,,,,"St. John, Apostle and Evangelist",gospel,John 21:20–25
+12-27,,,,,"St. John, Apostle and Evangelist",introit,Psalm 92:1–5 (antiphon: John 20:31)
+12-27,,,,,"St. John, Apostle and Evangelist",gradual,"Psalm 119:105, 103; 45:1a, c"
+12-27,,,,,"St. John, Apostle and Evangelist",verse,"John 21:24a, c"
 12-28,,,,,"The Holy Innocents, Martyrs",ot,Jeremiah 31:15–17
 12-28,,,,,"The Holy Innocents, Martyrs",psalm,Psalm 54
 12-28,,,,,"The Holy Innocents, Martyrs",epistle,Revelation 14:1–5
 12-28,,,,,"The Holy Innocents, Martyrs",gospel,Matthew 2:13–18
+12-28,,,,,"The Holy Innocents, Martyrs",introit,"Psalm 31:1, 3, 5 (antiphon: Revelation 7:14b)"
+12-28,,,,,"The Holy Innocents, Martyrs",gradual,"Psalm 71:4a, 5a, 6a, b, 8"
+12-28,,,,,"The Holy Innocents, Martyrs",verse,Psalm 116:15
 12-31,,,,,Eve of the Circumcision and Name of Jesus (New Year's Eve),ot,Isaiah 30:(8–14) 15–17
 12-31,,,,,Eve of the Circumcision and Name of Jesus (New Year's Eve),psalm,Psalm 90:1–12
 12-31,,,,,Eve of the Circumcision and Name of Jesus (New Year's Eve),epistle,Romans 8:31b–39
 12-31,,,,,Eve of the Circumcision and Name of Jesus (New Year's Eve),gospel,Luke 12:35–40
+12-31,,,,,Eve of the Circumcision and Name of Jesus (New Year's Eve),introit,Psalm 98:1–3 (antiphon: Psalm 124:8)
+12-31,,,,,Eve of the Circumcision and Name of Jesus (New Year's Eve),gradual,"Psalm 90:12, 14"
+12-31,,,,,Eve of the Circumcision and Name of Jesus (New Year's Eve),verse,Psalm 103:17a
 01-01,,,,,Circumcision and Name of Jesus,ot,Numbers 6:22–27
 01-01,,,,,Circumcision and Name of Jesus,psalm,Psalm 8
 01-01,,,,,Circumcision and Name of Jesus,epistle,Galatians 3:23–29
 01-01,,,,,Circumcision and Name of Jesus,gospel,Luke 2:21
+01-01,,,,,Circumcision and Name of Jesus,introit,Psalm 40:6–8 (antiphon: Psalm 40:16)
+01-01,,,,,Circumcision and Name of Jesus,gradual,Hebrews 8:10; 10:17
+01-01,,,,,Circumcision and Name of Jesus,verse,Matthew 1:21
 01-18,,,,,The Confession of St. Peter,ot,Acts 4:8–13
 01-18,,,,,The Confession of St. Peter,psalm,Psalm 118:19–29
 01-18,,,,,The Confession of St. Peter,epistle,2 Peter 1:1–15
 01-18,,,,,The Confession of St. Peter,gospel,Mark 8:27–35 (36–9:1)
+01-18,,,,,The Confession of St. Peter,introit,"Psalm 89:1, 5, 15–16 (antiphon: Psalm 119:46)"
+01-18,,,,,The Confession of St. Peter,gradual,"2 Corinthians 4:5a, 13c; 1 Peter 4:11b; Psalm 113:3"
+01-18,,,,,The Confession of St. Peter,verse,Mark 8:35
 01-24,,,,,"St. Timothy, Pastor and Confessor",psalm,Psalm 71:15–24
 01-24,,,,,"St. Timothy, Pastor and Confessor",ot,Acts 16:1–5
 01-24,,,,,"St. Timothy, Pastor and Confessor",epistle,1 Timothy 6:11–16
 01-24,,,,,"St. Timothy, Pastor and Confessor",gospel,Matthew 24:42–47
+01-24,,,,,"St. Timothy, Pastor and Confessor",introit,"Psalm 89:1, 5, 15–16 (antiphon: 1 Timothy 6:12a, b)"
+01-24,,,,,"St. Timothy, Pastor and Confessor",gradual,"Ezekiel 34:11, 12b; Jeremiah 23:4a, b"
+01-24,,,,,"St. Timothy, Pastor and Confessor",verse,"1 Timothy 1:15a, b"
 01-25,,,,,The Conversion of St. Paul,ot,Acts 9:1–22
 01-25,,,,,The Conversion of St. Paul,psalm,Psalm 67
 01-25,,,,,The Conversion of St. Paul,epistle,Galatians 1:11–24
 01-25,,,,,The Conversion of St. Paul,gospel,Matthew 19:27–30
+01-25,,,,,The Conversion of St. Paul,introit,"Psalm 89:1, 5, 15–16 (antiphon: Psalm 119:46)"
+01-25,,,,,The Conversion of St. Paul,gradual,"Ephesians 4:8b, 11, 12b; 2:19a, c"
+01-25,,,,,The Conversion of St. Paul,verse,Acts 9:15b
 01-26,,,,,"St. Titus, Pastor and Confessor",ot,Acts 20:28–35
 01-26,,,,,"St. Titus, Pastor and Confessor",psalm,Psalm 71:1–14
 01-26,,,,,"St. Titus, Pastor and Confessor",epistle,Titus 1:1–9
 01-26,,,,,"St. Titus, Pastor and Confessor",gospel,Luke 10:1–9
+01-26,,,,,"St. Titus, Pastor and Confessor",introit,"Psalm 89:1, 5, 15–16 (antiphon: Titus 3:4–5a)"
+01-26,,,,,"St. Titus, Pastor and Confessor",gradual,"Ezekiel 34:11, 12b; Jeremiah 23:4a, b"
+01-26,,,,,"St. Titus, Pastor and Confessor",verse,Titus 2:11
 02-02,,,,,The Purification of Mary and the Presentation of Our Lord,ot,1 Samuel 1:21–28
 02-02,,,,,The Purification of Mary and the Presentation of Our Lord,psalm,Psalm 84
 02-02,,,,,The Purification of Mary and the Presentation of Our Lord,epistle,Hebrews 2:14–18
 02-02,,,,,The Purification of Mary and the Presentation of Our Lord,gospel,Luke 2:22–32 (33–40)
+02-02,,,,,The Purification of Mary and the Presentation of Our Lord,introit,"Psalm 48:1–3, 8 (antiphon: Psalm 48:9)"
+02-02,,,,,The Purification of Mary and the Presentation of Our Lord,gradual,"Psalm 48:1, 8a, 9"
+02-02,,,,,The Purification of Mary and the Presentation of Our Lord,verse,Luke 2:34b
 02-24,,,,,"St. Matthias, Apostle",ot,Isaiah 66:1–2
 02-24,,,,,"St. Matthias, Apostle",psalm,Psalm 134
 02-24,,,,,"St. Matthias, Apostle",epistle,Acts 1:15–26
 02-24,,,,,"St. Matthias, Apostle",gospel,Matthew 11:25–30
+02-24,,,,,"St. Matthias, Apostle",introit,"Psalm 89:1, 5, 15–16 (antiphon: Psalm 119:46)"
+02-24,,,,,"St. Matthias, Apostle",gradual,"Ephesians 4:8b, 11, 12b; 2:19a, c"
+02-24,,,,,"St. Matthias, Apostle",verse,Matthew 11:28
 03-19,,,,,"St. Joseph, Guardian of Jesus",ot,2 Samuel 7:4–16
 03-19,,,,,"St. Joseph, Guardian of Jesus",psalm,Psalm 127
 03-19,,,,,"St. Joseph, Guardian of Jesus",epistle,Romans 4:13–18
 03-19,,,,,"St. Joseph, Guardian of Jesus",gospel,"Matthew 2:13–15, 19–23"
+03-19,,,,,"St. Joseph, Guardian of Jesus",introit,"Psalm 89:1, 5, 15–16 (antiphon: Psalm 128:1)"
+03-19,,,,,"St. Joseph, Guardian of Jesus",gradual,Psalm 45:6–7b
+03-19,,,,,"St. Joseph, Guardian of Jesus",verse,Matthew 1:24a
 03-25,,,,,The Annunciation of Our Lord,ot,Isaiah 7:10–14
 03-25,,,,,The Annunciation of Our Lord,psalm,Psalm 45:7–17
 03-25,,,,,The Annunciation of Our Lord,epistle,Hebrews 10:4–10
 03-25,,,,,The Annunciation of Our Lord,gospel,Luke 1:26–38
+03-25,,,,,The Annunciation of Our Lord,introit,Psalm 34:1–3 (antiphon: Isaiah 62:11b)
+03-25,,,,,The Annunciation of Our Lord,gradual,Psalm 45:6–7b
+03-25,,,,,The Annunciation of Our Lord,verse,"Luke 1:38a (in Lent: Luke 1:46b, 47a; 2:30–31)"
 04-25,,,,,"St. Mark, Evangelist",ot,Isaiah 52:7–10
 04-25,,,,,"St. Mark, Evangelist",psalm,Psalm 146
 04-25,,,,,"St. Mark, Evangelist",epistle,2 Timothy 4:5–18
 04-25,,,,,"St. Mark, Evangelist",gospel,Mark 16:14–20
+04-25,,,,,"St. Mark, Evangelist",introit,Psalm 92:1–5 (antiphon: Mark 16:15)
+04-25,,,,,"St. Mark, Evangelist",gradual,"Psalm 119:105, 103; 45:1a, c"
+04-25,,,,,"St. Mark, Evangelist",verse,Mark 1:15
 05-01,,,,,"St. Philip and St. James, Apostles",ot,Isaiah 30:18–21
 05-01,,,,,"St. Philip and St. James, Apostles",psalm,Psalm 36:5–12
 05-01,,,,,"St. Philip and St. James, Apostles",epistle,Ephesians 2:19–22
 05-01,,,,,"St. Philip and St. James, Apostles",gospel,John 14:1–14
+05-01,,,,,"St. Philip and St. James, Apostles",introit,"Psalm 89:1, 5, 15–16 (antiphon: Psalm 119:46)"
+05-01,,,,,"St. Philip and St. James, Apostles",gradual,"Romans 10:15b, 18b; Isaiah 52:7b"
+05-01,,,,,"St. Philip and St. James, Apostles",verse,John 14:6
 05-31,,,,three-year,The Visitation,ot,Isaiah 11:1–5
 05-31,,,,three-year,The Visitation,psalm,Psalm 138
 05-31,,,,three-year,The Visitation,epistle,Romans 12:9–16
 05-31,,,,three-year,The Visitation,gospel,Luke 1:39–45 (46–56)
+05-31,,,,three-year,The Visitation,introit,"1 Samuel 2:1–2, 7–8 (antiphon: Luke 1:46b–47)"
+05-31,,,,three-year,The Visitation,gradual,Psalm 103:2; 105:5; 100:4
+05-31,,,,three-year,The Visitation,verse,Luke 1:45
 06-11,,,,,"St. Barnabas, Apostle",ot,Isaiah 42:5–12
 06-11,,,,,"St. Barnabas, Apostle",psalm,Psalm 112
 06-11,,,,,"St. Barnabas, Apostle",epistle,Acts 11:19–30; 13:1–3
 06-11,,,,,"St. Barnabas, Apostle",gospel,Mark 6:7–13
+06-11,,,,,"St. Barnabas, Apostle",introit,Psalm 135:1–3 (antiphon: Psalm 135:13)
+06-11,,,,,"St. Barnabas, Apostle",gradual,"Ephesians 4:8b, 11, 12b; 2:19a, c"
+06-11,,,,,"St. Barnabas, Apostle",verse,Mark 6:12
 06-24,,,,,The Nativity of St. John the Baptist,ot,Isaiah 40:1–5
 06-24,,,,,The Nativity of St. John the Baptist,psalm,Psalm 85:(1–6) 7–13
 06-24,,,,,The Nativity of St. John the Baptist,epistle,Acts 13:13–26
 06-24,,,,,The Nativity of St. John the Baptist,gospel,Luke 1:57–80
+06-24,,,,,The Nativity of St. John the Baptist,introit,"Luke 1:68, 76–79 (antiphon: Malachi 3:1)"
+06-24,,,,,The Nativity of St. John the Baptist,gradual,"Jeremiah 1:5, 9b"
+06-24,,,,,The Nativity of St. John the Baptist,verse,"Luke 1:17a, d"
 06-29,,,,,"St. Peter and St. Paul, Apostles",ot,Acts 15:1–12 (13–21)
 06-29,,,,,"St. Peter and St. Paul, Apostles",psalm,Psalm 46
 06-29,,,,,"St. Peter and St. Paul, Apostles",epistle,Galatians 2:1–10
 06-29,,,,,"St. Peter and St. Paul, Apostles",gospel,Matthew 16:13–19
+06-29,,,,,"St. Peter and St. Paul, Apostles",introit,"Psalm 89:1, 5, 15–16 (antiphon: Psalm 119:46)"
+06-29,,,,,"St. Peter and St. Paul, Apostles",gradual,"Romans 10:15b, 18b; Isaiah 52:7b"
+06-29,,,,,"St. Peter and St. Paul, Apostles",verse,Matthew 16:18b
 07-22,,,,,St. Mary Magdalene,ot,Proverbs 31:10–31
 07-22,,,,,St. Mary Magdalene,psalm,Psalm 73:23–28
 07-22,,,,,St. Mary Magdalene,epistle,Acts 13:26–31
 07-22,,,,,St. Mary Magdalene,gospel,"John 20:1–2, 10–18"
+07-22,,,,,St. Mary Magdalene,introit,"Psalm 30:1a, 2–3, 12b (antiphon: Psalm 31:1a)"
+07-22,,,,,St. Mary Magdalene,gradual,"Psalm 45:10; John 10:11b, 10b, 3b, 16c"
+07-22,,,,,St. Mary Magdalene,verse,John 20:18a
 07-25,,,,,"St. James the Elder, Apostle",ot,Acts 11:27–12:5
 07-25,,,,,"St. James the Elder, Apostle",psalm,Psalm 56
 07-25,,,,,"St. James the Elder, Apostle",epistle,Romans 8:28–39
 07-25,,,,,"St. James the Elder, Apostle",gospel,Mark 10:35–45
+07-25,,,,,"St. James the Elder, Apostle",introit,"Psalm 89:1, 5, 15–16 (antiphon: Psalm 119:46)"
+07-25,,,,,"St. James the Elder, Apostle",gradual,"Romans 10:15b, 18b; Isaiah 52:7b"
+07-25,,,,,"St. James the Elder, Apostle",verse,Mark 10:45
 08-15,,,,,"St. Mary, Mother of Our Lord",psalm,Psalm 45:10–17
 08-15,,,,,"St. Mary, Mother of Our Lord",ot,Isaiah 61:7–11
 08-15,,,,,"St. Mary, Mother of Our Lord",epistle,Galatians 4:4–7
 08-15,,,,,"St. Mary, Mother of Our Lord",gospel,Luke 1:(39–45) 46–55
+08-15,,,,,"St. Mary, Mother of Our Lord",introit,Psalm 34:2–5 (antiphon: Psalm 34:1)
+08-15,,,,,"St. Mary, Mother of Our Lord",gradual,Psalm 45:13–14
+08-15,,,,,"St. Mary, Mother of Our Lord",verse,Luke 1:46b–47
 08-24,,,,,"St. Bartholomew, Apostle",ot,Proverbs 3:1–8
 08-24,,,,,"St. Bartholomew, Apostle",psalm,Psalm 121
 08-24,,,,,"St. Bartholomew, Apostle",epistle,2 Corinthians 4:7–10
 08-24,,,,,"St. Bartholomew, Apostle",gospel,Luke 22:24–30 or John 1:43–51
+08-24,,,,,"St. Bartholomew, Apostle",introit,"Psalm 89:1, 5, 15–16 (antiphon: Psalm 119:46)"
+08-24,,,,,"St. Bartholomew, Apostle",gradual,"Romans 10:15b, 18b; Isaiah 52:7b"
+08-24,,,,,"St. Bartholomew, Apostle",verse,"Luke 22:26b, 27d"
 08-29,,,,,The Martyrdom of St. John the Baptist,ot,Revelation 6:9–11
 08-29,,,,,The Martyrdom of St. John the Baptist,psalm,Psalm 71:1–8
 08-29,,,,,The Martyrdom of St. John the Baptist,epistle,Romans 6:1–5
 08-29,,,,,The Martyrdom of St. John the Baptist,gospel,Mark 6:14–29
+08-29,,,,,The Martyrdom of St. John the Baptist,introit,"Psalm 31:1, 3, 5 (antiphon: Revelation 7:14b)"
+08-29,,,,,The Martyrdom of St. John the Baptist,gradual,"Psalm 34:9, 19"
+08-29,,,,,The Martyrdom of St. John the Baptist,verse,Psalm 116:15
 09-14,,,,,Holy Cross Day,ot,Numbers 21:4–9
 09-14,,,,,Holy Cross Day,psalm,Psalm 40:1–11
 09-14,,,,,Holy Cross Day,epistle,1 Corinthians 1:18–25
 09-14,,,,,Holy Cross Day,gospel,John 12:20–33
+09-14,,,,,Holy Cross Day,introit,"Psalm 98:1, 4, 6 (antiphon: Psalm 98:2)"
+09-14,,,,,Holy Cross Day,gradual,Isaiah 49:22a; John 3:14b–15
+09-14,,,,,Holy Cross Day,verse,Galatians 6:14
 09-21,,,,,"St. Matthew, Apostle and Evangelist",ot,Ezekiel 2:8–3:11
 09-21,,,,,"St. Matthew, Apostle and Evangelist",psalm,Psalm 119:33–40
 09-21,,,,,"St. Matthew, Apostle and Evangelist",epistle,Ephesians 4:7–16
 09-21,,,,,"St. Matthew, Apostle and Evangelist",gospel,Matthew 9:9–13
+09-21,,,,,"St. Matthew, Apostle and Evangelist",introit,"Psalm 92:1–5 (antiphon: Matthew 9:13b, c)"
+09-21,,,,,"St. Matthew, Apostle and Evangelist",gradual,"Psalm 119:105, 103; 45:1a, c"
+09-21,,,,,"St. Matthew, Apostle and Evangelist",verse,"Matthew 28:19a, 20b"
 09-29,,,,,St. Michael and All Angels,ot,Daniel 10:10–14; 12:1–3
 09-29,,,,,St. Michael and All Angels,psalm,Psalm 91
 09-29,,,,,St. Michael and All Angels,epistle,Revelation 12:7–12
 09-29,,,,,St. Michael and All Angels,gospel,Matthew 18:1–11 or Luke 10:17–20
+09-29,,,,,St. Michael and All Angels,introit,Psalm 103:20–22 (antiphon: Psalm 103:1)
+09-29,,,,,St. Michael and All Angels,gradual,Psalm 91:11; 103:1
+09-29,,,,,St. Michael and All Angels,verse,Revelation 12:11
 10-18,,,,,"St. Luke, Evangelist",psalm,Psalm 147:1–11
 10-18,,,,,"St. Luke, Evangelist",ot,Isaiah 35:5–8
 10-18,,,,,"St. Luke, Evangelist",epistle,2 Timothy 4:5–18
 10-18,,,,,"St. Luke, Evangelist",gospel,Luke 10:1–9
+10-18,,,,,"St. Luke, Evangelist",introit,Psalm 92:1–5 (antiphon: Luke 24:46–47)
+10-18,,,,,"St. Luke, Evangelist",gradual,"Psalm 119:105, 103; 45:1a, c"
+10-18,,,,,"St. Luke, Evangelist",verse,"Luke 19:9b, 10"
 10-23,,,,,"St. James of Jerusalem, Brother of Jesus and Martyr",ot,Acts 15:12–22a
 10-23,,,,,"St. James of Jerusalem, Brother of Jesus and Martyr",psalm,Psalm 133
 10-23,,,,,"St. James of Jerusalem, Brother of Jesus and Martyr",epistle,James 1:1–12
 10-23,,,,,"St. James of Jerusalem, Brother of Jesus and Martyr",gospel,Matthew 13:54–58
+10-23,,,,,"St. James of Jerusalem, Brother of Jesus and Martyr",introit,"Psalm 31:1, 3, 5 (antiphon: Revelation 7:14b)"
+10-23,,,,,"St. James of Jerusalem, Brother of Jesus and Martyr",gradual,Psalm 48:10–11
+10-23,,,,,"St. James of Jerusalem, Brother of Jesus and Martyr",verse,Psalm 116:15
 10-28,,,,,"St. Simon and St. Jude, Apostles",ot,Jeremiah 26:1–16
 10-28,,,,,"St. Simon and St. Jude, Apostles",psalm,Psalm 43
 10-28,,,,,"St. Simon and St. Jude, Apostles",epistle,1 Peter 1:3–9
 10-28,,,,,"St. Simon and St. Jude, Apostles",gospel,John 15:(12–16) 17–21
+10-28,,,,,"St. Simon and St. Jude, Apostles",introit,"Psalm 89:1, 5, 15–16 (antiphon: Psalm 119:46)"
+10-28,,,,,"St. Simon and St. Jude, Apostles",gradual,"Romans 10:15b, 18b; Isaiah 52:7b"
+10-28,,,,,"St. Simon and St. Jude, Apostles",verse,John 15:16a
 #
 "# From Lutheran Service Book itself (pp. xiv-xxii, photographed by the maintainer, October 2026): the services of Holy Week",
 "# Holy Saturday, Easter Monday to Wednesday and Pentecost Eve to Tuesday that the online sources left out, and the"
@@ -1022,6 +1139,9 @@ pentecost,2,,,,Pentecost Tuesday,gospel,John 10:1–10
 07-02,,,,one-year,The Visitation,ot,Isaiah 11:1–5
 07-02,,,,one-year,The Visitation,epistle,Romans 12:9–16
 07-02,,,,one-year,The Visitation,gospel,Luke 1:39–45 (46–56)
+07-02,,,,one-year,The Visitation,introit,"1 Samuel 2:1–2, 7–8 (antiphon: Luke 1:46b–47)"
+07-02,,,,one-year,The Visitation,gradual,Psalm 103:2; 105:5; 100:4
+07-02,,,,one-year,The Visitation,verse,Luke 1:45
 #
 "# Lutheran Service Book (Concordia Publishing House / LCMS, 2006), ONE-YEAR (historic) lectionary",
 "# Sundays and principal festivals (fixed-date saints' days, Reformation, All Saints, Thanksgiving omitted)."
@@ -3419,6 +3539,17 @@ easter+55,,,,,Psalms for Daily Prayer,psalm_evening,Psalm 23; Psalm 114
 "# as the book prints their citations: an introit's psalm verses with its antiphon's source, ""Liturgical"
 "# Text"" where the book names no Scripture, and ""(adapted)"" where it says ""adapt. from"". Its ""alt."" (wording altered) is"
 "# left out. Days whose citations the photographs did not show clearly are left without them for now."
+"# The One-Year Lectionary's were read again in December 2026 from the maintainer's fuller set of photographs (LSB Altar Book/additional pages),"
+"# and every Sunday and festival of pp. 839-941 now has its propers. As the book has them: from Septuagesima to Holy Saturday a Tract"
+"# (kind tract) takes the place of the Verse; from Easter to Pentecost Tuesday the Gradual is omitted and the Verse expanded; Holy Saturday"
+"# has a Psalmody (kind psalmody) in place of the Introit. Where a citation was blurred it was checked against the text printed under it;"
+"# two are partly inferred so: Easter Monday's antiphon (Exodus 13:5a, 9b) and Lent 4's Tract (Psalm 125:1-2, 5b). The Last Sunday's Verse"
+"# (p. 942) was photographed later. Corrected: the Transfiguration's antiphon is Psalm 77:18b, and Pentecost's Psalm 104:30 is the Verse."
+"# The three-year series and the Feasts and Festivals (pp. 943-985, with the Day of Thanksgiving, p. 991) were read again in December 2026:"
+"# every Sunday, festival and feast now has its propers (Series B Proper 15's Verse from a later photograph of p. 726). As the book has them, Holy Saturday has a Psalmody (Ps. 88; Series B prints '9' for the 8c-9 the others print) and the"
+"# Annunciation's Verse a Lenten alternative. Every citation first read from a blurred photograph"
+"# was checked against a sharper one (December 2026); Series A Epiphany 5's Verse is Matthew 5:16b. Corrected (each had the"
+"# next Sunday's): Series A Proper 4's Verse is Matthew 7:24, Series B Proper 8's Lamentations 3:25 and Proper 23's Galatians 6:2."
 # ===========================================================================
 christmas_eve,,,,three-year,,introit,"Psalm 24:1, 3–5 (antiphon: Psalm 2:7)"
 christmas_eve,,,,three-year,,verse,Matthew 1:21
@@ -3473,7 +3604,7 @@ maundy_thursday,,,C,three-year,,verse,John 13:1b
 good_friday,,,,three-year,,introit,"Psalm 38:1–4, 18, 22 (antiphon: Isaiah 53:5)"
 good_friday,,,,three-year,,gradual,"Hebrews 9:12a, c, 15a; Psalm 111:9a"
 good_friday,,,,three-year,,verse,Isaiah 53:4
-holy_saturday,,,,three-year,,introit,"Psalm 88:1, 6–7, 8c–9 (antiphon: Psalm 88:3)"
+holy_saturday,,,,three-year,,psalmody,"Psalm 88:1, 6–7, 8c–9 (antiphon: Psalm 88:3)"
 easter,,,A,three-year,,introit,"Exodus 15:2a, 6, 13, 17–18 (antiphon: Exodus 15:1b)"
 easter,,,A,three-year,,gradual,Matthew 28:7; Hebrews 2:7; Psalm 8:6 (adapted)
 easter,,,B,three-year,,introit,"Exodus 15:2a, 6, 13, 17–18 (antiphon: Exodus 15:1b)"
@@ -3582,7 +3713,7 @@ trinity,,,A,three-year,,verse,Isaiah 6:3b
 sun>=05-24,,date le 05-28 & date gt @trinity & date lt @last_sunday,A,three-year,,introit,"Psalm 62:1–2, 11–12 (antiphon: Psalm 62:8)"
 sun>=05-29,,date le 06-04 & date gt @trinity & date lt @last_sunday,A,three-year,,introit,Psalm 92:12–15 (antiphon: Psalm 92:5)
 sun>=05-29,,date le 06-04 & date gt @trinity & date lt @last_sunday,A,three-year,,gradual,"Psalm 145:3, 5b, 6b"
-sun>=05-29,,date le 06-04 & date gt @trinity & date lt @last_sunday,A,three-year,,verse,Matthew 9:13b
+sun>=05-29,,date le 06-04 & date gt @trinity & date lt @last_sunday,A,three-year,,verse,Matthew 7:24
 sun>=06-12,,date le 06-18 & date gt @trinity & date lt @last_sunday,A,three-year,,introit,Psalm 67:4–7 (antiphon: Psalm 67:3)
 sun>=07-03,,date le 07-09 & date gt @trinity & date lt @last_sunday,A,three-year,,introit,"Psalm 91:2, 9–10 (antiphon: Psalm 91:1)"
 sun>=07-03,,date le 07-09 & date gt @trinity & date lt @last_sunday,A,three-year,,gradual,"Romans 11:33, 36"
@@ -3671,7 +3802,7 @@ sun>=06-19,,date le 06-25 & date gt @trinity & date lt @last_sunday,B,three-year
 sun>=06-19,,date le 06-25 & date gt @trinity & date lt @last_sunday,B,three-year,,verse,Mark 4:41b
 sun>=06-26,,date le 07-02 & date gt @trinity & date lt @last_sunday,B,three-year,,introit,Psalm 121:5–8 (antiphon: Psalm 121:1–2)
 sun>=06-26,,date le 07-02 & date gt @trinity & date lt @last_sunday,B,three-year,,gradual,"Romans 11:33, 36"
-sun>=06-26,,date le 07-02 & date gt @trinity & date lt @last_sunday,B,three-year,,verse,Mark 6:13
+sun>=06-26,,date le 07-02 & date gt @trinity & date lt @last_sunday,B,three-year,,verse,Lamentations 3:25
 sun>=07-10,,date le 07-16 & date gt @trinity & date lt @last_sunday,B,three-year,,introit,"Psalm 143:1–2, 8a (antiphon: Psalm 143:11)"
 sun>=07-17,,date le 07-23 & date gt @trinity & date lt @last_sunday,B,three-year,,introit,Psalm 147:7–11 (antiphon: Psalm 145:16)
 sun>=07-24,,date le 07-30 & date gt @trinity & date lt @last_sunday,B,three-year,,introit,"Psalm 145:1–3, 6–7 (antiphon: Psalm 145:5)"
@@ -3689,7 +3820,7 @@ sun>=09-11,,date le 09-17 & date gt @trinity & date lt @last_sunday,B,three-year
 sun>=09-11,,date le 09-17 & date gt @trinity & date lt @last_sunday,B,three-year,,verse,Mark 9:23b
 sun>=09-18,,date le 09-24 & date gt @trinity & date lt @last_sunday,B,three-year,,introit,Psalm 37:5–7 (antiphon: Psalm 37:4)
 sun>=10-09,,date le 10-15 & date gt @trinity & date lt @last_sunday,B,three-year,,gradual,Psalm 91:11; 103:1
-sun>=10-09,,date le 10-15 & date gt @trinity & date lt @last_sunday,B,three-year,,verse,Mark 10:27b
+sun>=10-09,,date le 10-15 & date gt @trinity & date lt @last_sunday,B,three-year,,verse,Galatians 6:2
 sun>=10-23,,date le 10-29 & date gt @trinity & date lt @last_sunday,B,three-year,,introit,Psalm 131 (antiphon: Psalm 130:1–2)
 sun>=10-30,,date le 11-05 & date gt @trinity & date lt @last_sunday,B,three-year,,gradual,Revelation 7:14b; Psalm 84:5
 sun>=10-30,,date le 11-05 & date gt @trinity & date lt @last_sunday,B,three-year,,verse,Mark 12:29b
@@ -3751,6 +3882,252 @@ sun>=11-06,,date le 11-12 & date gt @trinity & date lt @last_sunday,C,three-year
 sun>=11-13,,date le 11-19 & date gt @trinity & date lt @last_sunday,C,three-year,,gradual,Revelation 7:14b; Psalm 84:5
 sun>=11-13,,date le 11-19 & date gt @trinity & date lt @last_sunday,C,three-year,,verse,Luke 21:28b
 last_sunday,,,C,three-year,,introit,Psalm 134 (antiphon: Psalm 33:8)
+christmas_eve,,,,three-year,,gradual,Isaiah 9:6; Psalm 98:1a
+ash_wednesday,,,,three-year,,introit,"Psalm 51:1–3, 10–12 (antiphon: Psalm 51:17)"
+palm_sunday,2,,,three-year,Tuesday in Holy Week,verse,John 12:23b
+palm_sunday,3,,,three-year,Wednesday in Holy Week,verse,John 12:23b
+easter,,,A,three-year,Easter Sunrise,introit,"Exodus 15:2a, 6, 13, 17–18 (antiphon: Exodus 15:1b)"
+easter,,,A,three-year,Easter Sunrise,gradual,Matthew 28:7; Hebrews 2:7; Psalm 8:6 (adapted)
+easter,,,A,three-year,Easter Sunrise,verse,2 Timothy 1:10b
+easter,,,A,three-year,,verse,2 Timothy 1:10b
+after_epiphany:2,,,A,three-year,,introit,"Psalm 19:1–4a, b (antiphon: Psalm 19:14)"
+after_epiphany:6,,,A,three-year,,verse,Ephesians 5:2
+pentecost,2,,,three-year,Pentecost Tuesday,verse,Liturgical Text
+after_easter:2,,,A,three-year,,verse,Romans 6:9; John 20:29b
+after_easter:3,,,A,three-year,,introit,Psalm 133 (antiphon: Psalm 133:1)
+after_easter:6,,,A,three-year,,verse,Romans 6:9; John 16:33b
+sun>=05-24,,date le 05-28 & date gt @trinity & date lt @last_sunday,A,three-year,,gradual,"Psalm 145:3, 5b, 6b"
+sun>=05-24,,date le 05-28 & date gt @trinity & date lt @last_sunday,A,three-year,,verse,Matthew 6:33
+sun>=06-05,,date le 06-11 & date gt @trinity & date lt @last_sunday,A,three-year,,introit,Psalm 50:7–10 (antiphon: Psalm 50:1)
+sun>=06-05,,date le 06-11 & date gt @trinity & date lt @last_sunday,A,three-year,,gradual,"Psalm 145:3, 5b, 6b"
+sun>=06-05,,date le 06-11 & date gt @trinity & date lt @last_sunday,A,three-year,,verse,Matthew 9:13b
+sun>=06-12,,date le 06-18 & date gt @trinity & date lt @last_sunday,A,three-year,,gradual,"Psalm 145:3, 5b, 6b"
+sun>=06-12,,date le 06-18 & date gt @trinity & date lt @last_sunday,A,three-year,,verse,Matthew 9:37b–38
+sun>=06-19,,date le 06-25 & date gt @trinity & date lt @last_sunday,A,three-year,,introit,"Psalm 56:3–4, 10–11 (antiphon: Psalm 56:13)"
+sun>=06-19,,date le 06-25 & date gt @trinity & date lt @last_sunday,A,three-year,,gradual,"Psalm 145:3, 5b, 6b"
+sun>=06-19,,date le 06-25 & date gt @trinity & date lt @last_sunday,A,three-year,,verse,Matthew 10:32
+sun>=06-26,,date le 07-02 & date gt @trinity & date lt @last_sunday,A,three-year,,introit,Psalm 89:15–18 (antiphon: Psalm 89:1)
+sun>=06-26,,date le 07-02 & date gt @trinity & date lt @last_sunday,A,three-year,,gradual,"Romans 11:33, 36"
+sun>=06-26,,date le 07-02 & date gt @trinity & date lt @last_sunday,A,three-year,,verse,Matthew 10:39
+sun>=07-10,,date le 07-16 & date gt @trinity & date lt @last_sunday,A,three-year,,introit,Psalm 103:15–19 (antiphon: Psalm 103:8)
+sun>=07-24,,date le 07-30 & date gt @trinity & date lt @last_sunday,A,three-year,,introit,Psalm 105:2–6 (antiphon: Psalm 105:1)
+sun>=07-24,,date le 07-30 & date gt @trinity & date lt @last_sunday,A,three-year,,gradual,"Romans 11:33, 36"
+sun>=07-24,,date le 07-30 & date gt @trinity & date lt @last_sunday,A,three-year,,verse,Matthew 13:35b
+sun>=07-31,,date le 08-06 & date gt @trinity & date lt @last_sunday,A,three-year,,introit,Psalm 105:39–43 (antiphon: Psalm 105:1)
+sun>=08-07,,date le 08-13 & date gt @trinity & date lt @last_sunday,A,three-year,,gradual,"Psalm 34:9, 19"
+sun>=08-07,,date le 08-13 & date gt @trinity & date lt @last_sunday,A,three-year,,verse,Matthew 14:27
+sun>=08-21,,date le 08-27 & date gt @trinity & date lt @last_sunday,A,three-year,,gradual,"Psalm 34:9, 19"
+sun>=08-21,,date le 08-27 & date gt @trinity & date lt @last_sunday,A,three-year,,verse,Ephesians 2:19b–20
+sun>=08-28,,date le 09-03 & date gt @trinity & date lt @last_sunday,A,three-year,,verse,Matthew 16:25
+sun>=09-04,,date le 09-10 & date gt @trinity & date lt @last_sunday,A,three-year,,introit,Psalm 92:1–4 (antiphon: Psalm 92:5)
+sun>=09-04,,date le 09-10 & date gt @trinity & date lt @last_sunday,A,three-year,,gradual,"Psalm 34:9, 19"
+sun>=09-04,,date le 09-10 & date gt @trinity & date lt @last_sunday,A,three-year,,verse,Matthew 5:3
+sun>=09-11,,date le 09-17 & date gt @trinity & date lt @last_sunday,A,three-year,,gradual,"Psalm 34:9, 19"
+sun>=09-11,,date le 09-17 & date gt @trinity & date lt @last_sunday,A,three-year,,verse,Matthew 6:14
+sun>=09-25,,date le 10-01 & date gt @trinity & date lt @last_sunday,A,three-year,,gradual,Psalm 91:11; 103:1
+sun>=09-25,,date le 10-01 & date gt @trinity & date lt @last_sunday,A,three-year,,verse,Matthew 28:18b
+sun>=10-09,,date le 10-15 & date gt @trinity & date lt @last_sunday,A,three-year,,introit,Isaiah 61:10 (antiphon: Psalm 146:2)
+sun>=10-16,,date le 10-22 & date gt @trinity & date lt @last_sunday,A,three-year,,gradual,Psalm 91:11; 103:1
+sun>=10-16,,date le 10-22 & date gt @trinity & date lt @last_sunday,A,three-year,,verse,Colossians 2:10
+sun>=10-30,,date le 11-05 & date gt @trinity & date lt @last_sunday,A,three-year,,gradual,Revelation 7:14b; Psalm 84:5
+sun>=10-30,,date le 11-05 & date gt @trinity & date lt @last_sunday,A,three-year,,verse,Matthew 23:12
+sun>=11-06,,date le 11-12 & date gt @trinity & date lt @last_sunday,A,three-year,,gradual,Revelation 7:14b; Psalm 84:5
+sun>=11-06,,date le 11-12 & date gt @trinity & date lt @last_sunday,A,three-year,,verse,Matthew 25:13
+last_sunday,,,A,three-year,,gradual,Revelation 7:14b; Psalm 84:5
+last_sunday,,,A,three-year,,verse,Revelation 22:13
+advent:1,,,B,three-year,,gradual,Zechariah 9:9; Psalm 118:26
+advent:1,,,B,three-year,,verse,Psalm 24:7
+advent:2,,,B,three-year,,introit,"Psalm 80:1, 8a, 9b, 7 (antiphon: Psalm 80:3)"
+advent:3,,,B,three-year,,introit,"Psalm 85:8–9, 12–13 (antiphon: Psalm 85:7)"
+advent:3,,,B,three-year,,gradual,Zechariah 9:9; Psalm 118:26
+advent:3,,,B,three-year,,verse,Matthew 11:10b
+after_christmas:1,,,B,three-year,,introit,Psalm 98:1–4 (antiphon: Isaiah 52:10)
+after_epiphany:2,,,B,three-year,,gradual,Psalm 117:1–2a; 96:8
+after_epiphany:2,,,B,three-year,,verse,Isaiah 49:3
+after_epiphany:3,,,B,three-year,,introit,"Psalm 113:1–2, 4, 7–8 (antiphon: Psalm 113:3)"
+after_epiphany:4,,,B,three-year,,introit,"Psalm 32:1–2, 5–7 (antiphon: Psalm 32:10)"
+after_epiphany:4,,,B,three-year,,gradual,Psalm 117:1–2a; 96:8
+after_epiphany:5,,,B,three-year,,gradual,Psalm 117:1–2a; 96:8
+after_epiphany:5,,,B,three-year,,verse,Mark 1:39
+after_epiphany:7,,,B,three-year,,gradual,Psalm 117:1–2a; 96:8
+after_epiphany:7,,,B,three-year,,verse,Mark 2:12b
+after_epiphany:8,,,B,three-year,,gradual,Psalm 117:1–2a; 96:8
+after_epiphany:8,,,B,three-year,,verse,Mark 2:19
+transfiguration,,,B,three-year,,introit,Psalm 99:1–5 (antiphon: Psalm 99:9)
+lent:1,,,B,three-year,,verse,Ephesians 6:11
+lent:3,,,B,three-year,,gradual,Hebrews 12:2
+lent:3,,,B,three-year,,verse,John 2:19
+lent:4,,,B,three-year,,gradual,Hebrews 12:2
+lent:4,,,B,three-year,,verse,John 3:16
+lent:5,,,B,three-year,,introit,"Psalm 116:1–4, 8 (antiphon: Psalm 43:1)"
+palm_sunday,,,B,three-year,,gradual,"Hebrews 9:12a, c, 15a; Psalm 111:9a"
+palm_sunday,,,B,three-year,,verse,Philippians 2:8b
+easter,,,B,three-year,Easter Sunrise,introit,"Exodus 15:2a, 6, 13, 17–18 (antiphon: Exodus 15:1b)"
+easter,,,B,three-year,Easter Sunrise,gradual,Matthew 28:7; Hebrews 2:7; Psalm 8:6 (adapted)
+easter,,,B,three-year,Easter Sunrise,verse,2 Timothy 1:10b
+easter,,,B,three-year,,verse,2 Timothy 1:10b
+after_easter:2,,,B,three-year,,introit,"Psalm 105:1–5, 8 (antiphon: 1 Peter 2:2–3)"
+after_easter:3,,,B,three-year,,introit,Psalm 30:1–5 (antiphon: Psalm 16:11b)
+after_easter:4,,,B,three-year,,verse,Romans 6:9; John 10:14
+after_easter:5,,,B,three-year,,introit,"Psalm 145:1–2, 8, 10, 21 (antiphon: John 16:16)"
+after_easter:5,,,B,three-year,,gradual,Matthew 28:7; Hebrews 2:7; Psalm 8:6 (adapted)
+after_easter:5,,,B,three-year,,verse,Romans 6:9; John 14:23
+after_easter:6,,,B,three-year,,verse,Romans 6:9; John 16:33b
+trinity,,,B,three-year,,introit,Psalm 16:8–11 (antiphon: Liturgical Text)
+sun>=05-24,,date le 05-28 & date gt @trinity & date lt @last_sunday,B,three-year,,gradual,"Psalm 145:3, 5b, 6b"
+sun>=05-24,,date le 05-28 & date gt @trinity & date lt @last_sunday,B,three-year,,verse,Mark 2:19
+sun>=06-05,,date le 06-11 & date gt @trinity & date lt @last_sunday,B,three-year,,introit,Psalm 28:7–9 (antiphon: Psalm 28:6)
+sun>=06-05,,date le 06-11 & date gt @trinity & date lt @last_sunday,B,three-year,,gradual,"Psalm 145:3, 5b, 6b"
+sun>=06-05,,date le 06-11 & date gt @trinity & date lt @last_sunday,B,three-year,,verse,Psalm 127:1a
+sun>=06-12,,date le 06-18 & date gt @trinity & date lt @last_sunday,B,three-year,,gradual,"Psalm 145:3, 5b, 6b"
+sun>=06-12,,date le 06-18 & date gt @trinity & date lt @last_sunday,B,three-year,,verse,2 Peter 3:18a
+sun>=06-19,,date le 06-25 & date gt @trinity & date lt @last_sunday,B,three-year,,introit,Psalm 107:29–32 (antiphon: Psalm 107:28)
+sun>=07-03,,date le 07-09 & date gt @trinity & date lt @last_sunday,B,three-year,,introit,Psalm 132:13–16 (antiphon: Psalm 34:8)
+sun>=07-03,,date le 07-09 & date gt @trinity & date lt @last_sunday,B,three-year,,gradual,"Romans 11:33, 36"
+sun>=07-03,,date le 07-09 & date gt @trinity & date lt @last_sunday,B,three-year,,verse,Mark 6:13
+sun>=07-10,,date le 07-16 & date gt @trinity & date lt @last_sunday,B,three-year,,gradual,"Romans 11:33, 36"
+sun>=07-10,,date le 07-16 & date gt @trinity & date lt @last_sunday,B,three-year,,verse,Matthew 5:10
+sun>=07-17,,date le 07-23 & date gt @trinity & date lt @last_sunday,B,three-year,,gradual,"Romans 11:33, 36"
+sun>=07-17,,date le 07-23 & date gt @trinity & date lt @last_sunday,B,three-year,,verse,Psalm 78:25
+sun>=07-31,,date le 08-06 & date gt @trinity & date lt @last_sunday,B,three-year,,gradual,"Romans 11:33, 36"
+sun>=07-31,,date le 08-06 & date gt @trinity & date lt @last_sunday,B,three-year,,verse,John 6:35b
+sun>=08-14,,date le 08-20 & date gt @trinity & date lt @last_sunday,B,three-year,,gradual,"Psalm 34:9, 19"
+sun>=08-14,,date le 08-20 & date gt @trinity & date lt @last_sunday,B,three-year,,verse,John 6:68
+sun>=08-21,,date le 08-27 & date gt @trinity & date lt @last_sunday,B,three-year,,verse,Jeremiah 15:16a
+sun>=08-28,,date le 09-03 & date gt @trinity & date lt @last_sunday,B,three-year,,introit,"Psalm 51:7, 10–12 (antiphon: Psalm 51:2)"
+sun>=08-28,,date le 09-03 & date gt @trinity & date lt @last_sunday,B,three-year,,gradual,"Psalm 34:9, 19"
+sun>=08-28,,date le 09-03 & date gt @trinity & date lt @last_sunday,B,three-year,,verse,Matthew 5:8
+sun>=09-04,,date le 09-10 & date gt @trinity & date lt @last_sunday,B,three-year,,gradual,"Psalm 34:9, 19"
+sun>=09-04,,date le 09-10 & date gt @trinity & date lt @last_sunday,B,three-year,,verse,Psalm 147:2–3
+sun>=09-11,,date le 09-17 & date gt @trinity & date lt @last_sunday,B,three-year,,introit,Psalm 31:14–16 (antiphon: Psalm 31:24)
+sun>=09-18,,date le 09-24 & date gt @trinity & date lt @last_sunday,B,three-year,,gradual,"Psalm 34:9, 19"
+sun>=09-18,,date le 09-24 & date gt @trinity & date lt @last_sunday,B,three-year,,verse,Mark 9:35b
+sun>=09-25,,date le 10-01 & date gt @trinity & date lt @last_sunday,B,three-year,,introit,"Psalm 135:1–3, 13–14 (antiphon: Psalm 135:13)"
+sun>=09-25,,date le 10-01 & date gt @trinity & date lt @last_sunday,B,three-year,,gradual,Psalm 91:11; 103:1
+sun>=09-25,,date le 10-01 & date gt @trinity & date lt @last_sunday,B,three-year,,verse,Mark 9:50b
+sun>=10-02,,date le 10-08 & date gt @trinity & date lt @last_sunday,B,three-year,,introit,Psalm 127:3–5 (antiphon: Psalm 127:1a)
+sun>=10-02,,date le 10-08 & date gt @trinity & date lt @last_sunday,B,three-year,,gradual,Psalm 91:11; 103:1
+sun>=10-02,,date le 10-08 & date gt @trinity & date lt @last_sunday,B,three-year,,verse,Mark 10:14b
+sun>=10-09,,date le 10-15 & date gt @trinity & date lt @last_sunday,B,three-year,,introit,Psalm 112:3–6 (antiphon: Psalm 112:1)
+sun>=10-16,,date le 10-22 & date gt @trinity & date lt @last_sunday,B,three-year,,introit,"Psalm 34:1–4, 17 (antiphon: Psalm 34:18)"
+sun>=10-16,,date le 10-22 & date gt @trinity & date lt @last_sunday,B,three-year,,gradual,Psalm 91:11; 103:1
+sun>=10-16,,date le 10-22 & date gt @trinity & date lt @last_sunday,B,three-year,,verse,Mark 10:27b
+sun>=10-23,,date le 10-29 & date gt @trinity & date lt @last_sunday,B,three-year,,gradual,Psalm 91:11; 103:1
+sun>=10-23,,date le 10-29 & date gt @trinity & date lt @last_sunday,B,three-year,,verse,Hebrews 12:2a
+sun>=10-30,,date le 11-05 & date gt @trinity & date lt @last_sunday,B,three-year,,introit,Psalm 89:1–4 (antiphon: Psalm 9:1)
+sun>=11-06,,date le 11-12 & date gt @trinity & date lt @last_sunday,B,three-year,,gradual,Revelation 7:14b; Psalm 84:5
+sun>=11-06,,date le 11-12 & date gt @trinity & date lt @last_sunday,B,three-year,,verse,2 Corinthians 8:9
+sun>=11-13,,date le 11-19 & date gt @trinity & date lt @last_sunday,B,three-year,,introit,Psalm 48:11–14 (antiphon: Mark 13:13b)
+last_sunday,,,B,three-year,,gradual,Revelation 7:14b; Psalm 84:5
+last_sunday,,,B,three-year,,verse,Revelation 22:13
+advent:1,,,C,three-year,,gradual,Zechariah 9:9; Psalm 118:26
+advent:1,,,C,three-year,,verse,Psalm 24:7
+advent:2,,,C,three-year,,introit,"Psalm 81:8, 10–11, 13 (antiphon: Luke 3:4b)"
+advent:4,,,C,three-year,,gradual,Zechariah 9:9; Psalm 118:26
+advent:4,,,C,three-year,,verse,Matthew 1:23a
+after_christmas:1,,,C,three-year,,gradual,Isaiah 9:6; Psalm 98:1a
+after_christmas:1,,,C,three-year,,verse,"Luke 2:30, 32"
+after_epiphany:2,,,C,three-year,,introit,Psalm 36:5–9 (antiphon: Song of Solomon 2:4)
+after_epiphany:2,,,C,three-year,,gradual,Psalm 117:1–2a; 96:8
+after_epiphany:2,,,C,three-year,,verse,John 2:11
+after_epiphany:3,,,C,three-year,,introit,Psalm 102:18–22 (antiphon: Psalm 102:13)
+after_epiphany:3,,,C,three-year,,gradual,Psalm 117:1–2a; 96:8
+after_epiphany:3,,,C,three-year,,verse,Luke 4:18a
+after_epiphany:4,,,C,three-year,,introit,Psalm 10:16–18 (antiphon: Psalm 10:12)
+after_epiphany:4,,,C,three-year,,gradual,Psalm 117:1–2a; 96:8
+after_epiphany:4,,,C,three-year,,verse,Luke 4:43b
+after_epiphany:5,,,C,three-year,,gradual,Psalm 117:1–2a; 96:8
+after_epiphany:5,,,C,three-year,,verse,Luke 5:10b
+after_epiphany:6,,,C,three-year,,introit,"Psalm 119:1–2, 4–5 (antiphon: Psalm 119:7)"
+after_epiphany:6,,,C,three-year,,gradual,Psalm 117:1–2a; 96:8
+after_epiphany:6,,,C,three-year,,verse,Luke 6:23a
+after_epiphany:7,,,C,three-year,,introit,"Psalm 37:1–5 (antiphon: Psalm 37:7a, b)"
+after_epiphany:7,,,C,three-year,,gradual,Psalm 117:1–2a; 96:8
+after_epiphany:7,,,C,three-year,,verse,Luke 6:36
+after_epiphany:8,,,C,three-year,,gradual,Psalm 117:1–2a; 96:8
+after_epiphany:8,,,C,three-year,,verse,Luke 6:47
+transfiguration,,,C,three-year,,gradual,Psalm 117:1–2a; 96:8
+transfiguration,,,C,three-year,,verse,Psalm 45:2a
+lent:1,,,C,three-year,,verse,Ephesians 6:11
+lent:2,,,C,three-year,,introit,Psalm 74:1–3 (antiphon: Psalm 69:9)
+lent:2,,,C,three-year,,gradual,Hebrews 12:2
+lent:2,,,C,three-year,,verse,Luke 13:35
+lent:3,,,C,three-year,,introit,Psalm 5:4–8 (antiphon: Psalm 1:6)
+lent:3,,,C,three-year,,gradual,Hebrews 12:2
+lent:4,,,C,three-year,,gradual,Hebrews 12:2
+lent:4,,,C,three-year,,verse,"Luke 15:22a, 24a"
+lent:5,,,C,three-year,,introit,Psalm 3:3–6 (antiphon: Psalm 3:8)
+lent:5,,,C,three-year,,gradual,Hebrews 12:2
+lent:5,,,C,three-year,,verse,Luke 20:17b
+palm_sunday,,,C,three-year,,introit,Psalm 24:7–10 (antiphon: Psalm 118:26)
+palm_sunday,,,C,three-year,,gradual,"Hebrews 9:12a, c, 15a; Psalm 111:9a"
+palm_sunday,,,C,three-year,,verse,Philippians 2:8b
+easter,,,C,three-year,Easter Sunrise,introit,"Exodus 15:2a, 6, 13, 17–18 (antiphon: Exodus 15:1b)"
+easter,,,C,three-year,Easter Sunrise,gradual,Matthew 28:7; Hebrews 2:7; Psalm 8:6 (adapted)
+easter,,,C,three-year,Easter Sunrise,verse,2 Timothy 1:10b
+easter,,,C,three-year,,verse,2 Timothy 1:10b
+after_easter:2,,,C,three-year,,introit,"Psalm 105:1–5, 8 (antiphon: 1 Peter 2:2–3)"
+after_easter:2,,,C,three-year,,gradual,Matthew 28:7; Hebrews 2:7; Psalm 8:6 (adapted)
+after_easter:2,,,C,three-year,,verse,Romans 6:9; John 20:29b
+after_easter:3,,,C,three-year,,introit,"Psalm 145:4–7, 9 (antiphon: Psalm 145:10)"
+after_easter:3,,,C,three-year,,gradual,Matthew 28:7; Hebrews 2:7; Psalm 8:6 (adapted)
+after_easter:3,,,C,three-year,,verse,Romans 6:9; Luke 24:32
+after_easter:4,,,C,three-year,,gradual,Matthew 28:7; Hebrews 2:7; Psalm 8:6 (adapted)
+after_easter:4,,,C,three-year,,verse,Romans 6:9; John 10:14
+after_easter:5,,,C,three-year,,introit,Psalm 98:2–6 (antiphon: Psalm 98:1)
+after_easter:6,,,C,three-year,,gradual,Matthew 28:7; Hebrews 2:7; Psalm 8:6 (adapted)
+after_easter:6,,,C,three-year,,verse,Romans 6:9; John 16:33b
+after_easter:7,,,C,three-year,,introit,"Psalm 61:3, 5–8 (antiphon: Psalm 61:1)"
+sun>=05-24,,date le 05-28 & date gt @trinity & date lt @last_sunday,C,three-year,,gradual,"Romans 10:8b, 10"
+sun>=05-24,,date le 05-28 & date gt @trinity & date lt @last_sunday,C,three-year,,verse,"Luke 6:36, 35c"
+sun>=05-29,,date le 06-04 & date gt @trinity & date lt @last_sunday,C,three-year,,introit,"Psalm 86:1–4, 13 (antiphon: Psalm 86:11)"
+sun>=06-05,,date le 06-11 & date gt @trinity & date lt @last_sunday,C,three-year,,introit,"Psalm 138:3, 7–8 (antiphon: Psalm 86:16)"
+sun>=06-05,,date le 06-11 & date gt @trinity & date lt @last_sunday,C,three-year,,gradual,"Romans 10:8b, 10"
+sun>=06-05,,date le 06-11 & date gt @trinity & date lt @last_sunday,C,three-year,,verse,Luke 7:16b
+sun>=06-12,,date le 06-18 & date gt @trinity & date lt @last_sunday,C,three-year,,gradual,"Romans 10:8b, 10"
+sun>=06-12,,date le 06-18 & date gt @trinity & date lt @last_sunday,C,three-year,,verse,2 Samuel 12:13b; Luke 7:50b
+sun>=06-19,,date le 06-25 & date gt @trinity & date lt @last_sunday,C,three-year,,introit,Psalm 71:20–24 (antiphon: Psalm 71:3)
+sun>=06-26,,date le 07-02 & date gt @trinity & date lt @last_sunday,C,three-year,,introit,"Psalm 85:8–10, 13 (antiphon: Psalm 85:7)"
+sun>=06-26,,date le 07-02 & date gt @trinity & date lt @last_sunday,C,three-year,,gradual,"Romans 10:15b, 18b; Isaiah 52:7b"
+sun>=06-26,,date le 07-02 & date gt @trinity & date lt @last_sunday,C,three-year,,verse,Luke 9:51
+sun>=07-03,,date le 07-09 & date gt @trinity & date lt @last_sunday,C,three-year,,gradual,"Romans 10:15b, 18b; Isaiah 52:7b"
+sun>=07-03,,date le 07-09 & date gt @trinity & date lt @last_sunday,C,three-year,,verse,"Luke 10:5b, 9b"
+sun>=07-10,,date le 07-16 & date gt @trinity & date lt @last_sunday,C,three-year,,introit,Psalm 136:23–26 (antiphon: Psalm 136:1)
+sun>=07-10,,date le 07-16 & date gt @trinity & date lt @last_sunday,C,three-year,,gradual,"Romans 10:15b, 18b; Isaiah 52:7b"
+sun>=07-10,,date le 07-16 & date gt @trinity & date lt @last_sunday,C,three-year,,verse,Luke 10:27
+sun>=07-17,,date le 07-23 & date gt @trinity & date lt @last_sunday,C,three-year,,introit,"Psalm 119:57–60, 64 (antiphon: Psalm 119:105)"
+sun>=07-17,,date le 07-23 & date gt @trinity & date lt @last_sunday,C,three-year,,gradual,"Romans 10:15b, 18b; Isaiah 52:7b"
+sun>=07-17,,date le 07-23 & date gt @trinity & date lt @last_sunday,C,three-year,,verse,Colossians 2:6b–7a
+sun>=07-24,,date le 07-30 & date gt @trinity & date lt @last_sunday,C,three-year,,introit,Psalm 119:145–149 (antiphon: Psalm 50:15)
+sun>=07-24,,date le 07-30 & date gt @trinity & date lt @last_sunday,C,three-year,,gradual,"Romans 10:15b, 18b; Isaiah 52:7b"
+sun>=07-24,,date le 07-30 & date gt @trinity & date lt @last_sunday,C,three-year,,verse,Luke 11:9
+sun>=07-31,,date le 08-06 & date gt @trinity & date lt @last_sunday,C,three-year,,introit,"Psalm 49:7–8, 13–14a, 15 (antiphon: Psalm 49:1–2)"
+sun>=07-31,,date le 08-06 & date gt @trinity & date lt @last_sunday,C,three-year,,gradual,"Romans 10:15b, 18b; Isaiah 52:7b"
+sun>=07-31,,date le 08-06 & date gt @trinity & date lt @last_sunday,C,three-year,,verse,Colossians 3:23–24a
+sun>=08-07,,date le 08-13 & date gt @trinity & date lt @last_sunday,C,three-year,,gradual,"Psalm 34:9, 19"
+sun>=08-07,,date le 08-13 & date gt @trinity & date lt @last_sunday,C,three-year,,verse,Luke 12:32
+sun>=08-21,,date le 08-27 & date gt @trinity & date lt @last_sunday,C,three-year,,gradual,"Psalm 34:9, 19"
+sun>=08-21,,date le 08-27 & date gt @trinity & date lt @last_sunday,C,three-year,,verse,Luke 13:29
+sun>=08-28,,date le 09-03 & date gt @trinity & date lt @last_sunday,C,three-year,,introit,"Psalm 75:1–2, 6, 9 (antiphon: Psalm 75:7)"
+sun>=09-04,,date le 09-10 & date gt @trinity & date lt @last_sunday,C,three-year,,gradual,"Psalm 34:9, 19"
+sun>=09-04,,date le 09-10 & date gt @trinity & date lt @last_sunday,C,three-year,,verse,Galatians 6:14
+sun>=09-11,,date le 09-17 & date gt @trinity & date lt @last_sunday,C,three-year,,verse,Luke 15:10
+sun>=09-18,,date le 09-24 & date gt @trinity & date lt @last_sunday,C,three-year,,introit,"Psalm 119:137–140, 142 (antiphon: Psalm 119:144)"
+sun>=10-09,,date le 10-15 & date gt @trinity & date lt @last_sunday,C,three-year,,introit,"Psalm 34:2–4, 17 (antiphon: Psalm 48:1)"
+sun>=10-09,,date le 10-15 & date gt @trinity & date lt @last_sunday,C,three-year,,gradual,Psalm 91:11; 103:1
+sun>=09-25,,date le 10-01 & date gt @trinity & date lt @last_sunday,C,three-year,,gradual,Psalm 91:11; 103:1
+sun>=10-09,,date le 10-15 & date gt @trinity & date lt @last_sunday,C,three-year,,verse,Luke 5:15
+sun>=10-16,,date le 10-22 & date gt @trinity & date lt @last_sunday,C,three-year,,gradual,Psalm 91:11; 103:1
+sun>=10-16,,date le 10-22 & date gt @trinity & date lt @last_sunday,C,three-year,,verse,Luke 18:8
+sun>=10-23,,date le 10-29 & date gt @trinity & date lt @last_sunday,C,three-year,,introit,Psalm 56:10–13 (antiphon: Psalm 56:3)
+sun>=10-23,,date le 10-29 & date gt @trinity & date lt @last_sunday,C,three-year,,gradual,Psalm 91:11; 103:1
+sun>=10-30,,date le 11-05 & date gt @trinity & date lt @last_sunday,C,three-year,,gradual,Revelation 7:14b; Psalm 84:5
+sun>=10-30,,date le 11-05 & date gt @trinity & date lt @last_sunday,C,three-year,,verse,"Luke 19:9b, 10"
+sun>=11-06,,date le 11-12 & date gt @trinity & date lt @last_sunday,C,three-year,,introit,"Psalm 115:2–4, 8, 17–18 (antiphon: Psalm 115:11)"
+sun>=11-13,,date le 11-19 & date gt @trinity & date lt @last_sunday,C,three-year,,introit,"Psalm 121:1–2, 5, 7–8 (antiphon: Luke 21:33)"
+last_sunday,,,C,three-year,,gradual,Revelation 7:14b; Psalm 84:5
+last_sunday,,,C,three-year,,verse,Luke 23:43
+after_epiphany:5,,,A,three-year,,verse,Matthew 5:16b
 advent:1,,,,one-year,,introit,"Psalm 25:4–5, 21–22 (antiphon: Psalm 25:1–3a)"
 advent:4,,,,one-year,,introit,"Psalm 19:1, 4–6 (antiphon: Isaiah 45:8a)"
 christmas,,,,one-year,Christmas Dawn,introit,"Psalm 93:1–2, 5 (antiphon: Isaiah 9:2a, 6a, c)"
@@ -3767,7 +4144,7 @@ epiphany,,,,one-year,,verse,Matthew 2:2b
 baptism,,,,one-year,First Sunday after the Epiphany,introit,Psalm 100 (antiphon: Isaiah 6:1; Revelation 19:6)
 after_epiphany:2,,,,one-year,,gradual,Psalm 107:20–21
 after_epiphany:2,,,,one-year,,verse,Psalm 148:2
-transfiguration,,,,one-year,,introit,"Psalm 84:1–2a, 4, 10–11 (antiphon: Psalm 77:18)"
+transfiguration,,,,one-year,,introit,"Psalm 84:1–2a, 4, 10–11 (antiphon: Psalm 77:18b)"
 sexagesima,,,,one-year,,gradual,"Psalm 83:18, 13"
 quinquagesima,,,,one-year,,introit,"Psalm 31:1, 5, 9, 16 (antiphon: Psalm 31:2b–3)"
 lent:2,,,,one-year,,introit,"Psalm 25:1–2a, 7–8, 11 (antiphon: Psalm 25:6, 2b, 22)"
@@ -3785,7 +4162,7 @@ after_easter:4,,,,one-year,,introit,"Psalm 66:3, 5, 8–9 (antiphon: Psalm 66:1�
 after_easter:6,,,,one-year,,introit,"Psalm 66:1–2a, 17, 19–20 (antiphon: Isaiah 48:20b)"
 pentecost,-1,,,one-year,Pentecost Eve,introit,Psalm 68:32–35 (antiphon: Psalm 68:19)
 pentecost,,,,one-year,,introit,"Psalm 68:1, 4a, c, 11a, 33b, 35a (antiphon: Liturgical Text; Psalm 68:3)"
-pentecost,,,,one-year,,gradual,Psalm 104:30; Liturgical Text
+pentecost,,,,one-year,,verse,Psalm 104:30; Liturgical Text
 pentecost,1,,,one-year,Pentecost Evening/Pentecost Monday,introit,"Psalm 81:1, 7a, 10a, 14 (antiphon: Psalm 81:16)"
 pentecost,2,,,one-year,Pentecost Tuesday,introit,"Psalm 78:1, 70, 71b–72 (antiphon: Liturgical Text)"
 after_trinity:3,,,,one-year,,gradual,"Psalm 55:22a, 16, 18a"
@@ -3807,3 +4184,168 @@ after_trinity:19,,,,one-year,,gradual,Psalm 141:1–2
 after_trinity:20,,,,one-year,,introit,"Psalm 48:1a, 9–11 (antiphon: Liturgical Text)"
 after_trinity:20,,,,one-year,,gradual,Psalm 145:15–16
 after_trinity:21,,,,one-year,,introit,"Psalm 119:1, 38–40 (antiphon: Liturgical Text)"
+advent:1,,,,one-year,,gradual,Psalm 25:3–4
+advent:1,,,,one-year,,verse,Psalm 85:7
+advent:2,,,,one-year,,introit,"Psalm 80:1, 3, 14, 17 (antiphon: Isaiah 62:11b; 30:30, 29)"
+advent:2,,,,one-year,,gradual,"Psalm 50:2–3a, 5"
+advent:2,,,,one-year,,verse,Luke 21:26b–27
+advent:3,,,,one-year,,introit,"Psalm 85:1–2, 6, 8 (antiphon: Philippians 4:4–5)"
+advent:3,,,,one-year,,gradual,Psalm 80:1–2
+advent:3,,,,one-year,,verse,Psalm 80:2b
+advent:4,,,,one-year,,gradual,"Psalm 145:18, 21"
+advent:4,,,,one-year,,verse,Psalm 40:17b
+christmas_eve,,,,one-year,,introit,"Psalm 24:1, 3–5 (antiphon: Psalm 2:6–7)"
+christmas_eve,,,,one-year,,gradual,"Psalm 98:3b–4a, 2"
+christmas_eve,,,,one-year,,verse,Psalm 2:7
+christmas_eve,,,,one-year,Christmas Midnight,introit,"Psalm 2:1–2, 4–6 (antiphon: Liturgical Text)"
+christmas_eve,,,,one-year,Christmas Midnight,gradual,"Psalm 98:3b–4a, 2"
+christmas_eve,,,,one-year,Christmas Midnight,verse,"Psalm 95:1a, 6b"
+christmas,,,,one-year,Christmas Dawn,gradual,"Psalm 118:26a, 27a, 23"
+christmas,,,,one-year,Christmas Dawn,verse,Psalm 93:1
+after_christmas:1,,,,one-year,,verse,Psalm 93:1
+after_christmas:2,,,,one-year,,verse,Psalm 145:21
+baptism,,,,one-year,First Sunday after the Epiphany,gradual,"Psalm 72:18, 3"
+baptism,,,,one-year,First Sunday after the Epiphany,verse,Psalm 100:1–2a
+baptism,,,,one-year,,introit,"Psalm 89:1, 26–28 (antiphon: Liturgical Text; Psalm 89:20)"
+baptism,,,,one-year,,gradual,Psalm 72:18–19
+baptism,,,,one-year,,verse,Psalm 143:10
+after_epiphany:2,,,,one-year,,introit,"Psalm 66:1–5, 20 (antiphon: Psalm 66:4; 92:1)"
+after_epiphany:3,,,,one-year,,introit,"Psalm 97:1, 10–12 (antiphon: Psalm 97:6, 9)"
+after_epiphany:3,,,,one-year,,gradual,Psalm 102:15–16
+after_epiphany:3,,,,one-year,,verse,Psalm 97:1
+after_epiphany:4,,,,one-year,,introit,"Psalm 107:1, 8, 24–25 (antiphon: Psalm 107:28–29)"
+after_epiphany:4,,,,one-year,,gradual,Psalm 102:15–16
+after_epiphany:4,,,,one-year,,verse,Psalm 97:1
+after_epiphany:5,,,,one-year,,introit,"Psalm 37:1–2, 9, 39 (antiphon: Psalm 37:6, 18)"
+after_epiphany:5,,,,one-year,,gradual,Psalm 102:15–16
+after_epiphany:5,,,,one-year,,verse,Psalm 97:1
+transfiguration,,,,one-year,,gradual,Psalm 45:2a; 110:1
+transfiguration,,,,one-year,,verse,Psalm 96:2–3
+septuagesima,,,,one-year,,introit,"Psalm 18:1–2a, 27, 32, 49 (antiphon: Psalm 18:5–6a)"
+septuagesima,,,,one-year,,gradual,"Psalm 9:9–10, 18–19a"
+septuagesima,,,,one-year,,tract,Psalm 130:1–4
+sexagesima,,,,one-year,,introit,"Psalm 44:1–2, 7–8 (antiphon: Psalm 44:23, 25a, 26a)"
+sexagesima,,,,one-year,,tract,"Psalm 60:1–2, 5"
+quinquagesima,,,,one-year,,gradual,Psalm 77:14–15
+quinquagesima,,,,one-year,,tract,Psalm 100:1–3
+ash_wednesday,,,,one-year,,introit,"Psalm 57:1–3a, c (antiphon: Liturgical Text)"
+ash_wednesday,,,,one-year,,gradual,"Psalm 57:1a, 3a"
+ash_wednesday,,,,one-year,,tract,"Psalm 103:10; 79:8a, 9a"
+lent:1,,,,one-year,,introit,"Psalm 91:1–2, 9–10, 13 (antiphon: Psalm 91:15a, c, 16)"
+lent:1,,,,one-year,,gradual,Psalm 91:11–12
+lent:1,,,,one-year,,tract,"Psalm 91:1, 4a, 15a, 16"
+lent:2,,,,one-year,,tract,Psalm 106:1–4
+lent:3,,,,one-year,,introit,"Psalm 25:1–2, 17–18, 20 (antiphon: Psalm 25:15–16)"
+lent:3,,,,one-year,,gradual,"Psalm 9:19, 3"
+lent:3,,,,one-year,,tract,Psalm 123:1–3a
+lent:4,,,,one-year,,introit,"Psalm 122:1–2, 6, 8 (antiphon: Isaiah 66:10a, 11a)"
+lent:4,,,,one-year,,gradual,"Psalm 122:1, 7"
+lent:4,,,,one-year,,tract,"Psalm 125:1–2, 5b"
+lent:5,,,,one-year,,tract,Psalm 129:1–4
+palm_sunday,,,,one-year,,introit,"Psalm 22:1, 7–8, 11 (antiphon: Psalm 22:19, 21)"
+palm_sunday,,,,one-year,,tract,"Psalm 22:1, 4–5"
+palm_sunday,1,,,one-year,Monday in Holy Week,introit,"Psalm 35:3, 11–12, 22 (antiphon: Psalm 35:1–2)"
+palm_sunday,1,,,one-year,Monday in Holy Week,gradual,"Psalm 35:23, 3"
+palm_sunday,1,,,one-year,Monday in Holy Week,tract,Psalm 103:10; 79:8–9
+palm_sunday,2,,,one-year,Tuesday in Holy Week,gradual,"Psalm 35:13a, 1a, 2b"
+palm_sunday,2,,,one-year,Tuesday in Holy Week,tract,Psalm 103:10; 79:8–9
+palm_sunday,3,,,one-year,Wednesday in Holy Week,introit,"Psalm 102:1, 3–4, 12 (antiphon: Philippians 2:10, 8b, 11b)"
+palm_sunday,3,,,one-year,Wednesday in Holy Week,tract,"Psalm 102:1–2, 13"
+maundy_thursday,,,,one-year,,gradual,Psalm 111:4–5
+maundy_thursday,,,,one-year,,tract,Psalm 111:4–5; John 6:55–56
+good_friday,,,,one-year,,gradual,"Isaiah 53:1, 11b"
+good_friday,,,,one-year,,tract,"Psalm 140:1–7, 12–13"
+holy_saturday,,,,one-year,,psalmody,"Psalm 88:1, 6–7, 9b (antiphon: Psalm 88:3)"
+easter,,,,one-year,Easter Sunrise,introit,"Psalm 139:1–2a, 8, 10 (antiphon: Psalm 139:18b, 5b, 6)"
+easter,,,,one-year,Easter Sunrise,gradual,"Psalm 118:24, 1"
+easter,,,,one-year,Easter Sunrise,verse,"1 Corinthians 5:7b–8a, c"
+easter,,,,one-year,,introit,"Psalm 8:1, 5–6, 9 (antiphon: Luke 24:5b–6b)"
+easter,,,,one-year,,gradual,"Psalm 118:24, 1"
+easter,,,,one-year,,verse,"1 Corinthians 5:7b–8a, c"
+easter,1,,,one-year,Easter Evening/Easter Monday,introit,"Psalm 105:1–2, 7a, 8a, 42a, 43a (antiphon: Exodus 13:5a, 9b)"
+easter,1,,,one-year,Easter Evening/Easter Monday,gradual,"Psalm 118:24, 2"
+easter,1,,,one-year,Easter Evening/Easter Monday,verse,Luke 24:32
+easter,2,,,one-year,Easter Tuesday,introit,"Psalm 105:1–2, 7a, 8a, 42a, 43a (antiphon: Liturgical Text)"
+easter,2,,,one-year,Easter Tuesday,gradual,"Psalm 118:24, 2"
+easter,2,,,one-year,Easter Tuesday,verse,Matthew 28:2b
+easter,3,,,one-year,Easter Wednesday,gradual,"Psalm 118:24, 2"
+easter,3,,,one-year,Easter Wednesday,verse,John 21:14
+after_easter:2,,,,one-year,,introit,"Psalm 81:1, 7a, 10, 16b (antiphon: 1 Peter 2:2a)"
+after_easter:2,,,,one-year,,verse,"Matthew 28:7b; John 20:26a, c"
+after_easter:3,,,,one-year,,verse,Luke 24:35b; John 10:14
+after_easter:4,,,,one-year,,verse,Psalm 111:9a; Luke 24:26
+after_easter:5,,,,one-year,,introit,"Psalm 98:1b, 3–4 (antiphon: Psalm 98:1a, 2b)"
+after_easter:5,,,,one-year,,verse,Psalm 118:16; Romans 6:9
+after_easter:6,,,,one-year,,verse,Liturgical Text; John 16:28
+ascension,,,,one-year,,introit,"Psalm 47:1–2, 5, 8 (antiphon: Acts 1:11)"
+ascension,,,,one-year,,verse,Psalm 47:5; 68:18a
+after_easter:7,,,,one-year,,introit,"Psalm 27:1, 11a, 12 (antiphon: Psalm 27:7a, 8b, 9a)"
+after_easter:7,,,,one-year,,verse,"Psalm 47:8; John 14:18a, 28; 16:22b"
+pentecost,-1,,,one-year,Pentecost Eve,verse,John 14:26; Liturgical Text
+pentecost,1,,,one-year,Pentecost Evening/Pentecost Monday,verse,Acts 2:4; Liturgical Text
+pentecost,2,,,one-year,Pentecost Tuesday,verse,John 14:26; Liturgical Text
+trinity,,,,one-year,,introit,"Psalm 8:1–2a, 3, 5 (antiphon: Liturgical Text)"
+trinity,,,,one-year,,gradual,Liturgical Text
+trinity,,,,one-year,,verse,Liturgical Text
+after_trinity:1,,,,one-year,,introit,Psalm 13:1–4 (antiphon: Psalm 13:5–6)
+after_trinity:1,,,,one-year,,gradual,"Psalm 41:4, 1"
+after_trinity:1,,,,one-year,,verse,Psalm 7:1
+after_trinity:2,,,,one-year,,introit,"Psalm 18:1–2a, 27, 30a, 49 (antiphon: Psalm 18:18b–19)"
+after_trinity:2,,,,one-year,,gradual,Psalm 120:1–2
+after_trinity:2,,,,one-year,,verse,Psalm 7:17
+after_trinity:3,,,,one-year,,introit,"Psalm 25:1–2a, 5b, 15, 20 (antiphon: Psalm 25:16, 18)"
+after_trinity:6,,,,one-year,,gradual,"Psalm 90:13, 1, 2b"
+after_trinity:6,,,,one-year,,verse,Psalm 31:1
+after_trinity:7,,,,one-year,,gradual,"Psalm 34:11, 5"
+after_trinity:7,,,,one-year,,verse,Psalm 47:1
+after_trinity:8,,,,one-year,,introit,"Psalm 48:1a, 3, 11, 14 (antiphon: Psalm 48:9–10)"
+after_trinity:8,,,,one-year,,gradual,"Psalm 31:2b, 1a"
+after_trinity:8,,,,one-year,,verse,Psalm 78:1
+after_trinity:9,,,,one-year,,introit,"Psalm 54:1–3, 7 (antiphon: Psalm 54:4–5)"
+after_trinity:9,,,,one-year,,gradual,Psalm 8:1
+after_trinity:9,,,,one-year,,verse,Psalm 112:1
+after_trinity:10,,,,one-year,,introit,"Psalm 55:1, 4–5, 16 (antiphon: Psalm 55:16a, 17b, 18a, 22a)"
+after_trinity:10,,,,one-year,,gradual,"Psalm 17:8, 2"
+after_trinity:10,,,,one-year,,verse,Psalm 88:1
+after_trinity:11,,,,one-year,,introit,"Psalm 68:1, 3, 7a, 10b, 19 (antiphon: Psalm 68:5b, 6a, 35b)"
+after_trinity:11,,,,one-year,,gradual,"Psalm 28:7b, 1a, 2a"
+after_trinity:11,,,,one-year,,verse,Psalm 90:1
+after_trinity:12,,,,one-year,,gradual,Psalm 34:1–2
+after_trinity:12,,,,one-year,,verse,Psalm 81:1
+after_trinity:13,,,,one-year,,gradual,Psalm 77:14–15
+after_trinity:13,,,,one-year,,verse,Psalm 88:1
+after_trinity:14,,,,one-year,,gradual,Psalm 92:1–2
+after_trinity:14,,,,one-year,,verse,Psalm 65:1
+after_trinity:15,,,,one-year,,gradual,Psalm 118:8–9
+after_trinity:15,,,,one-year,,verse,Psalm 95:1
+after_trinity:16,,,,one-year,,introit,"Psalm 86:1, 7, 12–13 (antiphon: Psalm 86:3, 5)"
+after_trinity:16,,,,one-year,,gradual,Psalm 102:15–16
+after_trinity:16,,,,one-year,,verse,Psalm 115:11
+after_trinity:17,,,,one-year,,introit,"Psalm 119:1–2, 5–6 (antiphon: Psalm 119:137, 124)"
+after_trinity:17,,,,one-year,,gradual,"Psalm 33:12, 6"
+after_trinity:17,,,,one-year,,verse,Psalm 116:1
+after_trinity:18,,,,one-year,,introit,"Psalm 122:1, 6, 8–9 (antiphon: Liturgical Text)"
+after_trinity:18,,,,one-year,,gradual,"Psalm 122:1, 7"
+after_trinity:18,,,,one-year,,verse,Psalm 117:1
+after_trinity:19,,,,one-year,,verse,Psalm 98:1a
+after_trinity:20,,,,one-year,,verse,Psalm 130:1–2a
+after_trinity:21,,,,one-year,,gradual,Psalm 90:1–2
+after_trinity:21,,,,one-year,,verse,Psalm 125:1
+after_trinity:22,,,,one-year,,introit,"Psalm 130:1–2, 7–8 (antiphon: Psalm 130:3–4)"
+after_trinity:22,,,,one-year,,gradual,"Psalm 133:1, 3b"
+after_trinity:22,,,,one-year,,verse,Psalm 147:3
+after_trinity:23,,,,one-year,,introit,"Psalm 85:1, 7, 9, 11 (antiphon: Jeremiah 29:11a, 12)"
+after_trinity:23,,,,one-year,,gradual,Psalm 44:7–8
+after_trinity:23,,,,one-year,,verse,Psalm 115:11
+after_trinity:24,,,,one-year,,introit,Psalm 95:1–4 (antiphon: Psalm 95:6–7a)
+after_trinity:24,,,,one-year,,gradual,"Psalm 116:8, 1"
+after_trinity:24,,,,one-year,,verse,Psalm 36:9
+after_trinity:25,,,,one-year,,introit,"Psalm 31:1–2a, 5, 24 (antiphon: Psalm 31:9a, 15b, 17a)"
+after_trinity:25,,,,one-year,,gradual,"Psalm 74:4, 2a"
+after_trinity:25,,,,one-year,,verse,Psalm 46:4
+after_trinity:26,,,,one-year,,introit,"Psalm 54:3–5, 7 (antiphon: Psalm 54:1–2)"
+after_trinity:26,,,,one-year,,gradual,"Psalm 50:4, 6"
+after_trinity:26,,,,one-year,,verse,Isaiah 35:10a
+last_sunday,,,,one-year,,introit,"Psalm 39:4–5, 7–8 (antiphon: Isaiah 35:10)"
+last_sunday,,,,one-year,,gradual,Psalm 45:14–15
+last_sunday,,,,one-year,,verse,Revelation 21:2

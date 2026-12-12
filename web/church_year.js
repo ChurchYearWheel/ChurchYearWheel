@@ -3681,6 +3681,7 @@ const READING_LABELS = {
   psalm: 'Psalm', psalm_morning: 'Psalm (morning)', psalm_evening: 'Psalm (evening)',
   epistle: 'Epistle', gospel: 'Gospel', nt: 'New Testament',
   nt_opt: 'New Testament (additional)', introit: 'Introit', gradual: 'Gradual', verse: 'Verse',
+  tract: 'Tract', psalmody: 'Psalmody',
   procession: 'Procession', morning: 'Morning', evening: 'Evening',
   first: 'First Lesson', second: 'Second Lesson',
   ot_s: 'Old Testament (semicontinuous)', psalm_s: 'Psalm (semicontinuous)',

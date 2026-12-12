@@ -1,5 +1,56 @@
 # Changelog
 
+## 2026-12 (155) — LSB propers checked against new photographs
+
+### Added
+
+- **The last two missing LSB Verses:** Series B Proper 15 (John 6:68) and the
+  one-year Last Sunday of the Church Year (Revelation 21:2), from new
+  photographs of Altar Book pp. 726 and 942. Every Sunday, festival and feast
+  in both series now has its Introit, Gradual and Verse.
+
+### Fixed
+
+- **LSB Series A Epiphany 5:** the Verse is Matthew 5:16b. The other
+  citations read from blurred photographs were confirmed by sharper ones.
+
+## 2026-12 (154) — LSB three-year and feast propers completed
+
+### Added
+
+- **LSB three-year series: the Introit, Gradual and Verse of every Sunday and
+  festival**, read again from the Altar Book photographs (245 that were
+  missing, Easter Sunrise among them), and **the propers of every feast and
+  festival** (St. Andrew to All Saints' Day, Reformation Day and the Day of
+  Thanksgiving; 120 rows). The 2 July Visitation of the one-year series has the
+  same propers as the 31 May one. One Verse is still missing: Series B
+  Proper 15 (Altar Book p. 726), whose citation the photograph does not show.
+
+### Fixed
+
+- **LSB three-year Verses that had the next Sunday's:** Series A Proper 4 is
+  Matthew 7:24, Series B Proper 8 Lamentations 3:25 and Proper 23
+  Galatians 6:2.
+- **Holy Saturday (three-year)** shows its Psalm 88 as the Psalmody, as the
+  book has it, not as an Introit.
+
+## 2026-12 (153) — LSB one-year propers completed
+
+### Added
+
+- **LSB one-year series: the Introit, Gradual and Verse of every Sunday and
+  festival**, read again from the Altar Book photographs. 164 were missing
+  where the first photographs had been unclear. The pre-Lenten and Lenten
+  Tracts (from Septuagesima to Holy Saturday the Tract replaces the Verse) and
+  Holy Saturday's Psalmody are added as their own parts of the service. From
+  Easter to Pentecost Tuesday the book has no Gradual (the Verse is expanded),
+  so those days show only an Introit and Verse.
+
+### Fixed
+
+- **LSB one-year:** the Transfiguration's antiphon is Psalm 77:18b, and
+  Pentecost's Psalm 104:30 is its Verse, not a Gradual.
+
 ## 2026-11 (152) — PC(USA) and Reformed Bible versions checked
 
 ### Changed

@@ -14,10 +14,10 @@ festival_half_end_auto,trinity-week,
 weekday_titles,none,
 "# Lutheran Service Book's readings (data/readings/lsb.csv), with the sets named in Spanish (readings.csv)."
 readings,lsb,
-reading_order,introit | ot | psalm | epistle | gradual | verse | gospel,
-reading_propers,introit gradual verse,
+reading_order,introit | psalmody | ot | psalm | epistle | gradual | tract | verse | gospel,
+reading_propers,introit psalmody gradual tract verse,
 "# The calendar's own names for the readings and propers."
-reading_labels,introit=Introito; ot=Primera lectura; psalm=Salmo; epistle=Epístola; gradual=Gradual; verse=Versículo del día; gospel=Evangelio,
+reading_labels,introit=Introito; ot=Primera lectura; psalm=Salmo; epistle=Epístola; gradual=Gradual; tract=Tracto; psalmody=Salmodia; verse=Versículo del día; gospel=Evangelio,
 "# The Bible the IELE reads: Reina-Valera 1995."
 bible_version,RVR1995,
 "# The language the wheel writes its months and dates in, and the page its date line and Bible book names (data/languages).",,
