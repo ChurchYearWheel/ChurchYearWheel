@@ -24,12 +24,23 @@ day,offset,when,cycle,variant,title,kind,reading
 #   is the thanksgiving day.
 "# CHECKED against the printed book by the maintainer: 7th Sunday after Pentecost C, psalm (damaged in the scan):"
 "#   Psalm 19; the Annunciation's Gospel: Luke 1:26-38 (the scan reads ""1:25-38"")."
+"# PROPERS: the Introit, Gradual and Verse (kinds introit, gradual, verse) and Evening Prayer's Psalmody (psalmody)"
+"#   read from the same pages (December 2026).  LW prints one set for both series, so each set is given to the"
+"#   one-year and the three-year group alike; where LW prints a One-Year and a Three-Year Introit, each group has"
+"#   its own.  Minor festivals take the propers of the common printed before their group (Commemoration of the"
+"#   Apostles, of the Evangelists, of Pastors and Confessors, of the Doctors of the Church, All Saints' Day and"
+"#   Commemoration of Martyrs, and the one set of the Presentation, the Annunciation and the Visitation).  The"
+"#   Antiphons to the Magnificat of the evening services are not kept.  An antiphon from the liturgy is"
+"#   ""Liturgical Text""."
 "# This replaces the earlier reading of the three-year series from the LCMS chart, which often gave LSB's"
 #   verses for LW's and left many slots empty.
 advent:1,,,,,One-Year Series,ot,Isaiah 62:10–12
 advent:1,,,,,One-Year Series,psalm,Psalm 25:1–7
 advent:1,,,,,One-Year Series,epistle,Romans 13:10–14a
 advent:1,,,,,One-Year Series,gospel,Luke 19:29–38
+advent:1,,,,,One-Year Series,introit,Psalm 25:1–3 (antiphon: Zechariah 9:9b)
+advent:1,,,,,One-Year Series,gradual,Zechariah 9:9; Psalm 118:26
+advent:1,,,,,One-Year Series,verse,Psalm 24:9
 advent:1,,,A,,,ot,Isaiah 2:1–5
 advent:1,,,A,,,psalm,Psalm 50:1–15
 advent:1,,,A,,,epistle,Romans 13:11–14
@@ -42,10 +53,16 @@ advent:1,,,C,,,ot,Jeremiah 33:14–16
 advent:1,,,C,,,psalm,Psalm 25:1–9
 advent:1,,,C,,,epistle,1 Thessalonians 3:9–13
 advent:1,,,C,,,gospel,Luke 21:25–36 or Luke 19:28–40
+advent:1,,,,,,introit,Psalm 25:1–3 (antiphon: Zechariah 9:9b)
+advent:1,,,,,,gradual,Zechariah 9:9; Psalm 118:26
+advent:1,,,,,,verse,Psalm 24:9
 advent:2,,,,,One-Year Series,ot,Malachi 4:1–6
 advent:2,,,,,One-Year Series,psalm,Psalm 105:1–7
 advent:2,,,,,One-Year Series,epistle,Hebrews 12:25–29
 advent:2,,,,,One-Year Series,gospel,Mark 13:19–27
+advent:2,,,,,One-Year Series,introit,"Psalm 80:1, 8a, 9b, 7 (antiphon: Psalm 80:3)"
+advent:2,,,,,One-Year Series,gradual,Zechariah 9:9; Psalm 118:26
+advent:2,,,,,One-Year Series,verse,"Luke 3:4, 6"
 advent:2,,,A,,,ot,Isaiah 11:1–10
 advent:2,,,A,,,psalm,Psalm 72:1–14 (15–19)
 advent:2,,,A,,,epistle,Romans 15:4–13
@@ -58,10 +75,16 @@ advent:2,,,C,,,ot,Malachi 3:1–4
 advent:2,,,C,,,psalm,Psalm 126
 advent:2,,,C,,,epistle,Philippians 1:3–11
 advent:2,,,C,,,gospel,Luke 3:1–6
+advent:2,,,,,,introit,"Psalm 80:1, 8a, 9b, 7 (antiphon: Psalm 80:3)"
+advent:2,,,,,,gradual,Zechariah 9:9; Psalm 118:26
+advent:2,,,,,,verse,"Luke 3:4, 6"
 advent:3,,,,,One-Year Series,ot,Isaiah 40:1–8
 advent:3,,,,,One-Year Series,psalm,Psalm 50:1–6
 advent:3,,,,,One-Year Series,epistle,Romans 15:4–13
 advent:3,,,,,One-Year Series,gospel,Matthew 3:1–12
+advent:3,,,,,One-Year Series,introit,"Psalm 85:8–9, 12–13 (antiphon: Psalm 85:7)"
+advent:3,,,,,One-Year Series,gradual,Zechariah 9:9; Psalm 118:26
+advent:3,,,,,One-Year Series,verse,Matthew 11:10
 advent:3,,,A,,,ot,Isaiah 35:1–10
 advent:3,,,A,,,psalm,Psalm 146
 advent:3,,,A,,,epistle,James 5:7–10
@@ -74,10 +97,16 @@ advent:3,,,C,,,ot,Zephaniah 3:14–18a
 advent:3,,,C,,,psalm,Isaiah 12:2–6
 advent:3,,,C,,,epistle,Philippians 4:4–7 (8–9)
 advent:3,,,C,,,gospel,Luke 3:7–18
+advent:3,,,,,,introit,"Psalm 85:8–9, 12–13 (antiphon: Psalm 85:7)"
+advent:3,,,,,,gradual,Zechariah 9:9; Psalm 118:26
+advent:3,,,,,,verse,Matthew 11:10
 advent:4,,,,,One-Year Series,ot,Jeremiah 23:5–6
 advent:4,,,,,One-Year Series,psalm,Psalm 19:1–6
 advent:4,,,,,One-Year Series,epistle,Philippians 4:4–7
 advent:4,,,,,One-Year Series,gospel,Luke 1:26–38 or Luke 1:46–55
+advent:4,,,,,One-Year Series,introit,"Psalm 19:1, 4c, 5–6 (antiphon: Isaiah 45:8a, b)"
+advent:4,,,,,One-Year Series,gradual,Zechariah 9:9; Psalm 118:26
+advent:4,,,,,One-Year Series,verse,Matthew 1:23
 advent:4,,,A,,,ot,Isaiah 7:10–14 (15–17)
 advent:4,,,A,,,psalm,Psalm 24
 advent:4,,,A,,,epistle,Romans 1:1–7
@@ -90,10 +119,16 @@ advent:4,,,C,,,ot,Micah 5:2–4
 advent:4,,,C,,,psalm,Psalm 96
 advent:4,,,C,,,epistle,Hebrews 10:5–10
 advent:4,,,C,,,gospel,Luke 1:39–45 (46–55)
+advent:4,,,,,,introit,"Psalm 19:1, 4c, 5–6 (antiphon: Isaiah 45:8a, b)"
+advent:4,,,,,,gradual,Zechariah 9:9; Psalm 118:26
+advent:4,,,,,,verse,Matthew 1:23
 christmas,,,,,Christmas Eve (One-Year Series),ot,Isaiah 9:2 (3–5) 6–7
 christmas,,,,,Christmas Eve (One-Year Series),psalm,Psalm 96:1–10
 christmas,,,,,Christmas Eve (One-Year Series),epistle,Titus 2:11–14
 christmas,,,,,Christmas Eve (One-Year Series),gospel,Luke 2:1–20
+christmas,,,,,Christmas Eve (One-Year Series),introit,"Psalm 96:1–4, 11–12 (antiphon: Liturgical Text)"
+christmas,,,,,Christmas Eve (One-Year Series),gradual,Isaiah 9:6; Psalm 98:1
+christmas,,,,,Christmas Eve (One-Year Series),verse,Luke 2:11
 christmas,,,A,,Christmas Eve,ot,Isaiah 9:2–7
 christmas,,,A,,Christmas Eve,psalm,Psalm 96
 christmas,,,A,,Christmas Eve,epistle,Titus 2:11–14
@@ -106,10 +141,16 @@ christmas,,,C,,Christmas Eve,ot,Isaiah 9:2–7
 christmas,,,C,,Christmas Eve,psalm,Psalm 96
 christmas,,,C,,Christmas Eve,epistle,Titus 2:11–14
 christmas,,,C,,Christmas Eve,gospel,Luke 2:1–20
+christmas,,,,,Christmas Eve,introit,"Psalm 96:1–4, 11–12 (antiphon: Liturgical Text)"
+christmas,,,,,Christmas Eve,gradual,Isaiah 9:6; Psalm 98:1
+christmas,,,,,Christmas Eve,verse,Luke 2:11
 christmas,,,,,Christmas Dawn (One-Year Series),ot,Ezekiel 37:24–28
 christmas,,,,,Christmas Dawn (One-Year Series),psalm,Psalm 98:1–7
 christmas,,,,,Christmas Dawn (One-Year Series),epistle,Titus 3:4–8a
 christmas,,,,,Christmas Dawn (One-Year Series),gospel,John 1:1–14
+christmas,,,,,Christmas Dawn (One-Year Series),introit,"Psalm 97:1–2, 6, 10–12 (antiphon: Psalm 93:1a)"
+christmas,,,,,Christmas Dawn (One-Year Series),gradual,Isaiah 9:6; Psalm 98:1
+christmas,,,,,Christmas Dawn (One-Year Series),verse,Psalm 2:7b
 christmas,,,A,,Christmas Dawn,ot,Isaiah 52:7–10
 christmas,,,A,,Christmas Dawn,psalm,Psalm 2
 christmas,,,A,,Christmas Dawn,epistle,Hebrews 1:1–9
@@ -122,10 +163,16 @@ christmas,,,C,,Christmas Dawn,ot,Isaiah 52:7–10
 christmas,,,C,,Christmas Dawn,psalm,Psalm 2
 christmas,,,C,,Christmas Dawn,epistle,Hebrews 1:1–9
 christmas,,,C,,Christmas Dawn,gospel,John 1:1–14
+christmas,,,,,Christmas Dawn,introit,"Psalm 97:1–2, 6, 10–12 (antiphon: Psalm 93:1a)"
+christmas,,,,,Christmas Dawn,gradual,Isaiah 9:6; Psalm 98:1
+christmas,,,,,Christmas Dawn,verse,Psalm 2:7b
 christmas,,,,,One-Year Series,ot,Micah 5:2–4
 christmas,,,,,One-Year Series,psalm,Psalm 98:1–7
 christmas,,,,,One-Year Series,epistle,Hebrews 1:1–6
 christmas,,,,,One-Year Series,gospel,Luke 2:1–20
+christmas,,,,,One-Year Series,introit,"Psalm 98:1a, 3–4, 6 (antiphon: Psalm 98:2)"
+christmas,,,,,One-Year Series,gradual,Isaiah 9:6; Psalm 98:1
+christmas,,,,,One-Year Series,verse,Colossians 3:15a
 christmas,,,A,,,ot,Isaiah 62:10–12
 christmas,,,A,,,psalm,Psalm 98
 christmas,,,A,,,epistle,Titus 3:4–7
@@ -138,10 +185,16 @@ christmas,,,C,,,ot,Isaiah 62:10–12
 christmas,,,C,,,psalm,Psalm 98
 christmas,,,C,,,epistle,Titus 3:4–7
 christmas,,,C,,,gospel,Luke 2:1–20
+christmas,,,,,,introit,"Psalm 98:1a, 3–4, 6 (antiphon: Psalm 98:2)"
+christmas,,,,,,gradual,Isaiah 9:6; Psalm 98:1
+christmas,,,,,,verse,Colossians 3:15a
 after_christmas:1,,,,,One-Year Series,ot,Isaiah 63:7–9
 after_christmas:1,,,,,One-Year Series,psalm,Psalm 111
 after_christmas:1,,,,,One-Year Series,epistle,1 Corinthians 1:(18–20) 21–25
 after_christmas:1,,,,,One-Year Series,gospel,Luke 2:25–38
+after_christmas:1,,,,,One-Year Series,introit,"Psalm 98:1, 3–4a, 6b (antiphon: Isaiah 9:6)"
+after_christmas:1,,,,,One-Year Series,gradual,Isaiah 9:6; Psalm 98:1
+after_christmas:1,,,,,One-Year Series,verse,Colossians 3:15a
 after_christmas:1,,,A,,,ot,Isaiah 63:7–9
 after_christmas:1,,,A,,,psalm,Psalm 111
 after_christmas:1,,,A,,,epistle,Galatians 4:4–7
@@ -154,10 +207,16 @@ after_christmas:1,,,C,,,ot,Jeremiah 31:10–13
 after_christmas:1,,,C,,,psalm,Psalm 111
 after_christmas:1,,,C,,,epistle,Hebrews 2:10–18
 after_christmas:1,,,C,,,gospel,Luke 2:41–52
+after_christmas:1,,,,,,introit,"Psalm 98:1, 3–4a, 6b (antiphon: Isaiah 9:6)"
+after_christmas:1,,,,,,gradual,Isaiah 9:6; Psalm 98:1
+after_christmas:1,,,,,,verse,Colossians 3:15a
 after_christmas:2,,,,,One-Year Series,ot,1 Samuel 2:1–10
 after_christmas:2,,,,,One-Year Series,psalm,Psalm 148
 after_christmas:2,,,,,One-Year Series,epistle,1 John 5:11–13
 after_christmas:2,,,,,One-Year Series,gospel,Luke 2:39–52
+after_christmas:2,,,,,One-Year Series,introit,"Psalm 147:1, 5, 11–12 (antiphon: John 1:14)"
+after_christmas:2,,,,,One-Year Series,gradual,Isaiah 9:6; Psalm 98:1a
+after_christmas:2,,,,,One-Year Series,verse,Psalm 98:3b
 after_christmas:2,,,A,,,ot,Isaiah 61:10–62:3
 after_christmas:2,,,A,,,psalm,Psalm 147:12–20
 after_christmas:2,,,A,,,epistle,"Ephesians 1:3–6, 15–18"
@@ -170,10 +229,16 @@ after_christmas:2,,,C,,,ot,Isaiah 61:10–62:3
 after_christmas:2,,,C,,,psalm,Psalm 147:12–20
 after_christmas:2,,,C,,,epistle,"Ephesians 1:3–6, 15–18"
 after_christmas:2,,,C,,,gospel,John 1:1–18
+after_christmas:2,,,,,,introit,"Psalm 147:1, 5, 11–12 (antiphon: John 1:14)"
+after_christmas:2,,,,,,gradual,Isaiah 9:6; Psalm 98:1a
+after_christmas:2,,,,,,verse,Psalm 98:3b
 epiphany,,,,,One-Year Series,ot,Isaiah 60:1 (2–4) 5–6
 epiphany,,,,,One-Year Series,psalm,Psalm 72:1–11
 epiphany,,,,,One-Year Series,epistle,Ephesians 3:1–12
 epiphany,,,,,One-Year Series,gospel,Matthew 2:1–12
+epiphany,,,,,One-Year Series,introit,"Psalm 72:1–2, 12–14, 17a (antiphon: Psalm 72:11)"
+epiphany,,,,,One-Year Series,gradual,Psalm 117; 96:8
+epiphany,,,,,One-Year Series,verse,Matthew 2:2b
 epiphany,,,A,,,ot,Isaiah 60:1–6
 epiphany,,,A,,,psalm,Psalm 72
 epiphany,,,A,,,epistle,Ephesians 3:2–12
@@ -186,10 +251,16 @@ epiphany,,,C,,,ot,Isaiah 60:1–6
 epiphany,,,C,,,psalm,Psalm 72
 epiphany,,,C,,,epistle,Ephesians 3:2–12
 epiphany,,,C,,,gospel,Matthew 2:1–12
+epiphany,,,,,,introit,"Psalm 72:1–2, 12–14, 17a (antiphon: Psalm 72:11)"
+epiphany,,,,,,gradual,Psalm 117; 96:8
+epiphany,,,,,,verse,Matthew 2:2b
 baptism,,,,,One-Year Series,ot,Isaiah 42:1 (2–4) 5–7
 baptism,,,,,One-Year Series,psalm,Psalm 45:2–7
 baptism,,,,,One-Year Series,epistle,1 Corinthians 1:26–31
 baptism,,,,,One-Year Series,gospel,Mark 1:9–11 or Matthew 3:13–17
+baptism,,,,,One-Year Series,introit,"Psalm 45:2, 6–7 (antiphon: Psalm 72:18–19a)"
+baptism,,,,,One-Year Series,gradual,Psalm 117; 96:8
+baptism,,,,,One-Year Series,verse,Mark 1:11b
 baptism,,,A,,,ot,Isaiah 42:1–7
 baptism,,,A,,,psalm,Psalm 45:7–9
 baptism,,,A,,,epistle,Acts 10:34–38
@@ -202,10 +273,16 @@ baptism,,,C,,,ot,Isaiah 42:1–7
 baptism,,,C,,,psalm,Psalm 45:7–9
 baptism,,,C,,,epistle,Acts 10:34–38
 baptism,,,C,,,gospel,"Luke 3:15–17, 21–22"
+baptism,,,,,,introit,"Psalm 45:2, 6–7 (antiphon: Psalm 72:18–19a)"
+baptism,,,,,,gradual,Psalm 117; 96:8
+baptism,,,,,,verse,Mark 1:11b
 after_epiphany:2,,,,,One-Year Series,ot,Isaiah 61:1–3
 after_epiphany:2,,,,,One-Year Series,psalm,Psalm 36:5–10
 after_epiphany:2,,,,,One-Year Series,epistle,James 1:17–18
 after_epiphany:2,,,,,One-Year Series,gospel,John 2:1–11
+after_epiphany:2,,,,,One-Year Series,introit,"Psalm 40:1–4a, 5a, 10b–11 (antiphon: Psalm 40:10a, 8a)"
+after_epiphany:2,,,,,One-Year Series,gradual,Psalm 117; 96:8
+after_epiphany:2,,,,,One-Year Series,verse,Isaiah 49:3
 after_epiphany:2,,,A,,,ot,Isaiah 49:1–6
 after_epiphany:2,,,A,,,psalm,Psalm 92:1–5
 after_epiphany:2,,,A,,,epistle,1 Corinthians 1:1–9
@@ -218,10 +295,16 @@ after_epiphany:2,,,C,,,ot,Isaiah 62:1–5
 after_epiphany:2,,,C,,,psalm,Psalm 36:5–10
 after_epiphany:2,,,C,,,epistle,1 Corinthians 12:1–11
 after_epiphany:2,,,C,,,gospel,John 2:1–11
+after_epiphany:2,,,,,,introit,"Psalm 40:1–4a, 5a, 10b–11 (antiphon: Psalm 40:10a, 8a)"
+after_epiphany:2,,,,,,gradual,Psalm 117; 96:8
+after_epiphany:2,,,,,,verse,Isaiah 49:3
 after_epiphany:3,,,,,One-Year Series,ot,Jeremiah 9:23–24
 after_epiphany:3,,,,,One-Year Series,psalm,Psalm 18:1–6
 after_epiphany:3,,,,,One-Year Series,epistle,1 Corinthians 9:19–27
 after_epiphany:3,,,,,One-Year Series,gospel,Matthew 20:1–16
+after_epiphany:3,,,,,One-Year Series,introit,"Psalm 113:1–2, 4, 7–9 (antiphon: Psalm 113:3)"
+after_epiphany:3,,,,,One-Year Series,gradual,Psalm 117; 96:8
+after_epiphany:3,,,,,One-Year Series,verse,Matthew 4:23
 after_epiphany:3,,,A,,,ot,Isaiah 9:1–4 or Amos 3:1–8
 after_epiphany:3,,,A,,,psalm,Psalm 27:1–9
 after_epiphany:3,,,A,,,epistle,1 Corinthians 1:10–17
@@ -234,10 +317,16 @@ after_epiphany:3,,,C,,,ot,Isaiah 61:1–6
 after_epiphany:3,,,C,,,psalm,Psalm 146
 after_epiphany:3,,,C,,,epistle,"1 Corinthians 12:12–21, 26–27"
 after_epiphany:3,,,C,,,gospel,Luke 4:14–21
+after_epiphany:3,,,,,,introit,"Psalm 113:1–2, 4, 7–9 (antiphon: Psalm 113:3)"
+after_epiphany:3,,,,,,gradual,Psalm 117; 96:8
+after_epiphany:3,,,,,,verse,Matthew 4:23
 after_epiphany:4,,,,,One-Year Series,ot,Amos 8:11–12
 after_epiphany:4,,,,,One-Year Series,psalm,Psalm 126
 after_epiphany:4,,,,,One-Year Series,epistle,Hebrews 4:12–13
 after_epiphany:4,,,,,One-Year Series,gospel,Luke 8:4–15
+after_epiphany:4,,,,,One-Year Series,introit,Psalm 1:1–5 (antiphon: Psalm 1:6)
+after_epiphany:4,,,,,One-Year Series,gradual,Psalm 117; 96:8
+after_epiphany:4,,,,,One-Year Series,verse,Luke 4:18a
 after_epiphany:4,,,A,,,ot,Micah 6:1–8
 after_epiphany:4,,,A,,,psalm,Psalm 1
 after_epiphany:4,,,A,,,epistle,1 Corinthians 1:26–31
@@ -250,10 +339,16 @@ after_epiphany:4,,,C,,,ot,Jeremiah 1:4–10
 after_epiphany:4,,,C,,,psalm,Psalm 36
 after_epiphany:4,,,C,,,epistle,1 Corinthians 12:27–13:13
 after_epiphany:4,,,C,,,gospel,Luke 4:21–32
+after_epiphany:4,,,,,,introit,Psalm 1:1–5 (antiphon: Psalm 1:6)
+after_epiphany:4,,,,,,gradual,Psalm 117; 96:8
+after_epiphany:4,,,,,,verse,Luke 4:18a
 after_epiphany:5,,,,,One-Year Series,ot,Isaiah 49:1–6
 after_epiphany:5,,,,,One-Year Series,psalm,Psalm 121
 after_epiphany:5,,,,,One-Year Series,epistle,Romans 1:16–17
 after_epiphany:5,,,,,One-Year Series,gospel,Matthew 8:5–17
+after_epiphany:5,,,,,One-Year Series,introit,"Psalm 112:1, 3, 7–9 (antiphon: Psalm 112:4)"
+after_epiphany:5,,,,,One-Year Series,gradual,Psalm 117; 96:8
+after_epiphany:5,,,,,One-Year Series,verse,John 8:12
 after_epiphany:5,,,A,,,ot,Isaiah 58:5–9a
 after_epiphany:5,,,A,,,psalm,Psalm 119:17–24
 after_epiphany:5,,,A,,,epistle,1 Corinthians 2:1–5
@@ -266,10 +361,16 @@ after_epiphany:5,,,C,,,ot,Isaiah 6:1–8 (9–13)
 after_epiphany:5,,,C,,,psalm,Psalm 136
 after_epiphany:5,,,C,,,epistle,1 Corinthians 14:12b–20
 after_epiphany:5,,,C,,,gospel,Luke 5:1–11
+after_epiphany:5,,,,,,introit,"Psalm 112:1, 3, 7–9 (antiphon: Psalm 112:4)"
+after_epiphany:5,,,,,,gradual,Psalm 117; 96:8
+after_epiphany:5,,,,,,verse,John 8:12
 after_epiphany:6,,,,,One-Year Series,ot,Exodus 15:1–13 (14–18)
 after_epiphany:6,,,,,One-Year Series,psalm,Psalm 92:1–7
 after_epiphany:6,,,,,One-Year Series,epistle,Ephesians 1:15–23
 after_epiphany:6,,,,,One-Year Series,gospel,Matthew 8:23–27
+after_epiphany:6,,,,,One-Year Series,introit,"Psalm 32:1–2, 5–7 (antiphon: Psalm 32:10)"
+after_epiphany:6,,,,,One-Year Series,gradual,Psalm 117; 96:8
+after_epiphany:6,,,,,One-Year Series,verse,John 6:68
 after_epiphany:6,,,A,,,ot,Deuteronomy 30:15–20
 after_epiphany:6,,,A,,,psalm,Psalm 119:1–16
 after_epiphany:6,,,A,,,epistle,1 Corinthians 2:6–13
@@ -282,10 +383,16 @@ after_epiphany:6,,,C,,,ot,Jeremiah 17:5–8
 after_epiphany:6,,,C,,,psalm,Psalm 1
 after_epiphany:6,,,C,,,epistle,"1 Corinthians 15:12, 16–20"
 after_epiphany:6,,,C,,,gospel,Luke 6:17–26
+after_epiphany:6,,,,,,introit,"Psalm 32:1–2, 5–7 (antiphon: Psalm 32:10)"
+after_epiphany:6,,,,,,gradual,Psalm 117; 96:8
+after_epiphany:6,,,,,,verse,John 6:68
 after_epiphany:7,,,,,One-Year Series,ot,Deuteronomy 7:6–9
 after_epiphany:7,,,,,One-Year Series,psalm,Psalm 1
 after_epiphany:7,,,,,One-Year Series,epistle,1 Corinthians 1:4–9
 after_epiphany:7,,,,,One-Year Series,gospel,Matthew 13:24–30 (36–43)
+after_epiphany:7,,,,,One-Year Series,introit,"Psalm 103:1–5, 10–12 (antiphon: Psalm 103:8)"
+after_epiphany:7,,,,,One-Year Series,gradual,Psalm 117; 96:8
+after_epiphany:7,,,,,One-Year Series,verse,Romans 12:14
 after_epiphany:7,,,A,,,ot,"Leviticus 19:1–2, 17–18"
 after_epiphany:7,,,A,,,psalm,Psalm 103:1–13
 after_epiphany:7,,,A,,,epistle,"1 Corinthians 3:10–11, 16–23"
@@ -298,10 +405,16 @@ after_epiphany:7,,,C,,,ot,"Genesis 45:3–8a, 15"
 after_epiphany:7,,,C,,,psalm,Psalm 103:1–13
 after_epiphany:7,,,C,,,epistle,"1 Corinthians 15:35–38a, 42–50"
 after_epiphany:7,,,C,,,gospel,Luke 6:27–38
+after_epiphany:7,,,,,,introit,"Psalm 103:1–5, 10–12 (antiphon: Psalm 103:8)"
+after_epiphany:7,,,,,,gradual,Psalm 117; 96:8
+after_epiphany:7,,,,,,verse,Romans 12:14
 after_epiphany:8,,,,,One-Year Series,ot,Isaiah 50:4–7 (8–9)
 after_epiphany:8,,,,,One-Year Series,psalm,Psalm 34:17–22
 after_epiphany:8,,,,,One-Year Series,epistle,1 Corinthians 13:1–13
 after_epiphany:8,,,,,One-Year Series,gospel,Mark 8:31–38
+after_epiphany:8,,,,,One-Year Series,introit,"Psalm 62:1–2, 8, 11–12 (antiphon: Psalm 62:5a, 7a)"
+after_epiphany:8,,,,,One-Year Series,gradual,Psalm 117; 96:8
+after_epiphany:8,,,,,One-Year Series,verse,Lamentations 3:22
 after_epiphany:8,,,A,,,ot,Isaiah 49:13–18
 after_epiphany:8,,,A,,,psalm,Psalm 62
 after_epiphany:8,,,A,,,epistle,1 Corinthians 4:1–13
@@ -314,10 +427,16 @@ after_epiphany:8,,,C,,,ot,Jeremiah 7:1–7 (8–15)
 after_epiphany:8,,,C,,,psalm,Psalm 92
 after_epiphany:8,,,C,,,epistle,1 Corinthians 15:51–58
 after_epiphany:8,,,C,,,gospel,Luke 6:39–49
+after_epiphany:8,,,,,,introit,"Psalm 62:1–2, 8, 11–12 (antiphon: Psalm 62:5a, 7a)"
+after_epiphany:8,,,,,,gradual,Psalm 117; 96:8
+after_epiphany:8,,,,,,verse,Lamentations 3:22
 transfiguration,,,,,One-Year Series,ot,Exodus 24:4b–18
 transfiguration,,,,,One-Year Series,psalm,Psalm 84:1–10
 transfiguration,,,,,One-Year Series,epistle,2 Peter 1:16–21 or 2 Corinthians 4:6–10
 transfiguration,,,,,One-Year Series,gospel,Luke 9:28–36
+transfiguration,,,,,One-Year Series,introit,Psalm 99:1–5 (antiphon: Psalm 99:9)
+transfiguration,,,,,One-Year Series,gradual,Psalm 117; 96:8
+transfiguration,,,,,One-Year Series,verse,Psalm 45:2a
 transfiguration,,,A,,,ot,"Exodus 24:12, 15–18"
 transfiguration,,,A,,,psalm,Psalm 2:6–12
 transfiguration,,,A,,,epistle,2 Peter 1:16–19 (20–21)
@@ -330,10 +449,16 @@ transfiguration,,,C,,,ot,Deuteronomy 34:1–12
 transfiguration,,,C,,,psalm,Psalm 77
 transfiguration,,,C,,,epistle,2 Corinthians 4:3–6
 transfiguration,,,C,,,gospel,Luke 9:28–36
+transfiguration,,,,,,introit,Psalm 99:1–5 (antiphon: Psalm 99:9)
+transfiguration,,,,,,gradual,Psalm 117; 96:8
+transfiguration,,,,,,verse,Psalm 45:2a
 ash_wednesday,,,,,One-Year Series,ot,Isaiah 59:12–20
 ash_wednesday,,,,,One-Year Series,psalm,Psalm 51:1–13
 ash_wednesday,,,,,One-Year Series,epistle,2 Corinthians 5:19–6:2
 ash_wednesday,,,,,One-Year Series,gospel,Matthew 11:20–30
+ash_wednesday,,,,,One-Year Series,introit,"Psalm 51:1–3, 6–12 (antiphon: Psalm 51:17)"
+ash_wednesday,,,,,One-Year Series,gradual,Hebrews 12:2
+ash_wednesday,,,,,One-Year Series,verse,Joel 2:13b
 ash_wednesday,,,A,,,ot,Joel 2:12–19
 ash_wednesday,,,A,,,psalm,Psalm 51:1–13
 ash_wednesday,,,A,,,epistle,2 Corinthians 5:20b–6:2
@@ -346,10 +471,16 @@ ash_wednesday,,,C,,,ot,Joel 2:12–19
 ash_wednesday,,,C,,,psalm,Psalm 51:1–13
 ash_wednesday,,,C,,,epistle,2 Corinthians 5:20b–6:2
 ash_wednesday,,,C,,,gospel,"Matthew 6:1–6, 16–21"
+ash_wednesday,,,,,,introit,"Psalm 51:1–3, 6–12 (antiphon: Psalm 51:17)"
+ash_wednesday,,,,,,gradual,Hebrews 12:2
+ash_wednesday,,,,,,verse,Joel 2:13b
 lent:1,,,,,One-Year Series,ot,Genesis 3:1–19
 lent:1,,,,,One-Year Series,psalm,Psalm 91:9–16
 lent:1,,,,,One-Year Series,epistle,Hebrews 4:14–16
 lent:1,,,,,One-Year Series,gospel,Matthew 4:1–11
+lent:1,,,,,One-Year Series,introit,Psalm 91:9–15 (antiphon: Psalm 91:15–16)
+lent:1,,,,,One-Year Series,gradual,Hebrews 12:2
+lent:1,,,,,One-Year Series,verse,Ephesians 6:11
 lent:1,,,A,,,ot,"Genesis 2:7–9, 15–17; 3:1–7"
 lent:1,,,A,,,psalm,Psalm 130
 lent:1,,,A,,,epistle,Romans 5:12 (13–16) 17–19
@@ -362,10 +493,16 @@ lent:1,,,C,,,ot,Deuteronomy 26:5–10
 lent:1,,,C,,,psalm,Psalm 91
 lent:1,,,C,,,epistle,Romans 10:8b–13
 lent:1,,,C,,,gospel,Luke 4:1–13
+lent:1,,,,,,introit,Psalm 91:9–15 (antiphon: Psalm 91:15–16)
+lent:1,,,,,,gradual,Hebrews 12:2
+lent:1,,,,,,verse,Ephesians 6:11
 lent:2,,,,,One-Year Series,ot,Isaiah 5:1–7
 lent:2,,,,,One-Year Series,psalm,Psalm 27:7–14
 lent:2,,,,,One-Year Series,epistle,Romans 5:6–11
 lent:2,,,,,One-Year Series,gospel,Mark 12:1–12
+lent:2,,,,,One-Year Series,introit,"Psalm 115:11–13, 18 (antiphon: Psalm 25:6)"
+lent:2,,,,,One-Year Series,gradual,Hebrews 12:2
+lent:2,,,,,One-Year Series,verse,Philippians 2:8b
 lent:2,,,A,,,ot,Genesis 12:1–8
 lent:2,,,A,,,psalm,Psalm 105:4–11
 lent:2,,,A,,,epistle,"Romans 4:1–5, 13–17"
@@ -378,10 +515,16 @@ lent:2,,,C,,,ot,Jeremiah 26:8–15
 lent:2,,,C,,,psalm,Psalm 4
 lent:2,,,C,,,epistle,Philippians 3:17–4:1
 lent:2,,,C,,,gospel,Luke 13:31–35
+lent:2,,,,,,introit,"Psalm 115:11–13, 18 (antiphon: Psalm 25:6)"
+lent:2,,,,,,gradual,Hebrews 12:2
+lent:2,,,,,,verse,Philippians 2:8b
 lent:3,,,,,One-Year Series,ot,Jeremiah 20:7–12
 lent:3,,,,,One-Year Series,psalm,Psalm 90:1–12
 lent:3,,,,,One-Year Series,epistle,"Romans 12:1–2 or Ephesians 5:1–2, 6–9"
 lent:3,,,,,One-Year Series,gospel,Luke 9:51–62
+lent:3,,,,,One-Year Series,introit,"Psalm 142:1, 5–7 (antiphon: Psalm 25:15)"
+lent:3,,,,,One-Year Series,gradual,Hebrews 12:2
+lent:3,,,,,One-Year Series,verse,John 3:14–15
 lent:3,,,A,,,ot,Isaiah 42:14–21
 lent:3,,,A,,,psalm,Psalm 142
 lent:3,,,A,,,epistle,Ephesians 5:8–14
@@ -394,10 +537,16 @@ lent:3,,,C,,,ot,"Exodus 3:1–8a, 10–15"
 lent:3,,,C,,,psalm,Psalm 126
 lent:3,,,C,,,epistle,1 Corinthians 10:1–13
 lent:3,,,C,,,gospel,Luke 13:1–9
+lent:3,,,,,,introit,"Psalm 142:1, 5–7 (antiphon: Psalm 25:15)"
+lent:3,,,,,,gradual,Hebrews 12:2
+lent:3,,,,,,verse,John 3:14–15
 lent:4,,,,,One-Year Series,ot,Isaiah 55:1–7
 lent:4,,,,,One-Year Series,psalm,Psalm 146
 lent:4,,,,,One-Year Series,epistle,"Acts 2:41a, 42–47"
 lent:4,,,,,One-Year Series,gospel,John 6:1–14 (15)
+lent:4,,,,,One-Year Series,introit,"Psalm 28:6–7a, 8–9 (antiphon: Isaiah 66:10)"
+lent:4,,,,,One-Year Series,gradual,Hebrews 12:2
+lent:4,,,,,One-Year Series,verse,John 3:16
 lent:4,,,A,,,ot,Hosea 5:15–6:2
 lent:4,,,A,,,psalm,Psalm 138
 lent:4,,,A,,,epistle,Romans 8:1–10
@@ -410,10 +559,16 @@ lent:4,,,C,,,ot,Isaiah 12:1–6
 lent:4,,,C,,,psalm,Psalm 32
 lent:4,,,C,,,epistle,"1 Corinthians 1:18–31 or 1 Corinthians 1:18, 22–25"
 lent:4,,,C,,,gospel,"Luke 15:1–3, 11–32"
+lent:4,,,,,,introit,"Psalm 27:4–5, 6b (antiphon: Psalm 27:14)"
+lent:4,,,,,,gradual,Hebrews 12:2
+lent:4,,,,,,verse,John 3:16
 lent:5,,,,,One-Year Series,ot,"Genesis 18:20–21, 22b–33"
 lent:5,,,,,One-Year Series,psalm,Psalm 143:1–10
 lent:5,,,,,One-Year Series,epistle,Hebrews 9:15–22 or Romans 5:1–5
 lent:5,,,,,One-Year Series,gospel,Mark 10:32–45
+lent:5,,,,,One-Year Series,introit,"Psalm 116:1–4, 8 (antiphon: Psalm 43:1)"
+lent:5,,,,,One-Year Series,gradual,Hebrews 12:2
+lent:5,,,,,One-Year Series,verse,Mark 10:45
 lent:5,,,A,,,ot,Ezekiel 37:1–3 (4–10) 11–14
 lent:5,,,A,,,psalm,Psalm 116:1–9
 lent:5,,,A,,,epistle,Romans 8:11–19
@@ -426,10 +581,16 @@ lent:5,,,C,,,ot,Isaiah 43:16–21
 lent:5,,,C,,,psalm,"Psalm 28:1–3, 6–9"
 lent:5,,,C,,,epistle,Philippians 3:8–14
 lent:5,,,C,,,gospel,Luke 20:9–19
+lent:5,,,,,,introit,"Psalm 116:1–4, 8 (antiphon: Psalm 43:1)"
+lent:5,,,,,,gradual,Hebrews 12:2
+lent:5,,,,,,verse,Mark 10:45
 palm_sunday,,,,,One-Year Series,ot,Isaiah 52:13–53:4 or Zechariah 9:9–12
 palm_sunday,,,,,One-Year Series,psalm,Psalm 24
 palm_sunday,,,,,One-Year Series,epistle,Philippians 2:5–11
 palm_sunday,,,,,One-Year Series,gospel,John 12:12–24 or Matthew 21:1–9
+palm_sunday,,,,,One-Year Series,introit,"Psalm 31:1, 3, 5–6, 15–16 (antiphon: Psalm 31:5)"
+palm_sunday,,,,,One-Year Series,gradual,"Hebrews 9:12b, 15a; Psalm 111:9a"
+palm_sunday,,,,,One-Year Series,verse,John 12:23
 palm_sunday,,,A,,,ot,Isaiah 50:4–9b
 palm_sunday,,,A,,,psalm,Psalm 92
 palm_sunday,,,A,,,epistle,Philippians 2:5–11
@@ -442,10 +603,16 @@ palm_sunday,,,C,,,ot,Deuteronomy 32:36–39
 palm_sunday,,,C,,,psalm,Psalm 92
 palm_sunday,,,C,,,epistle,Philippians 2:5–11
 palm_sunday,,,C,,,gospel,Luke 22:1–23:56 or Luke 23:1–49
+palm_sunday,,,,,,introit,"Psalm 31:1, 3, 5–6, 15–16 (antiphon: Psalm 31:5)"
+palm_sunday,,,,,,gradual,"Hebrews 9:12b, 15a; Psalm 111:9a"
+palm_sunday,,,,,,verse,John 12:23
 holy_monday,,,,,One-Year Series,ot,Jeremiah 17:13–17
 holy_monday,,,,,One-Year Series,psalm,Psalm 36:5–10
 holy_monday,,,,,One-Year Series,ot2,Isaiah 50:5–10
 holy_monday,,,,,One-Year Series,gospel,John 12:1–23
+holy_monday,,,,,One-Year Series,introit,Psalm 36:5–9 (antiphon: Psalm 36:10)
+holy_monday,,,,,One-Year Series,gradual,"Hebrews 9:12b, 15a; Psalm 111:9a"
+holy_monday,,,,,One-Year Series,verse,Galatians 6:14
 holy_monday,,,A,,,ot,Isaiah 42:1–9
 holy_monday,,,A,,,psalm,Psalm 36:5–10
 holy_monday,,,A,,,epistle,Hebrews 9:11–15
@@ -458,10 +625,16 @@ holy_monday,,,C,,,ot,Isaiah 42:1–9
 holy_monday,,,C,,,psalm,Psalm 36:5–10
 holy_monday,,,C,,,epistle,Hebrews 9:11–15
 holy_monday,,,C,,,gospel,John 12:1–11
+holy_monday,,,,,,introit,Psalm 36:5–9 (antiphon: Psalm 36:10)
+holy_monday,,,,,,gradual,"Hebrews 9:12b, 15a; Psalm 111:9a"
+holy_monday,,,,,,verse,Galatians 6:14
 holy_tuesday,,,,,One-Year Series,ot,"Lamentations 1:1, 12–17, 20–21a"
 holy_tuesday,,,,,One-Year Series,psalm,Psalm 28
 holy_tuesday,,,,,One-Year Series,epistle,Hebrews 9:16–28
 holy_tuesday,,,,,One-Year Series,gospel,John 12:24–43
+holy_tuesday,,,,,One-Year Series,introit,Psalm 71:2–4 (antiphon: Psalm 71:1)
+holy_tuesday,,,,,One-Year Series,gradual,"Hebrews 9:12b, 15a; Psalm 111:9a"
+holy_tuesday,,,,,One-Year Series,verse,Galatians 6:14a
 holy_tuesday,,,A,,,ot,Isaiah 49:1–6
 holy_tuesday,,,A,,,psalm,"Psalm 18:1–7, 17–20"
 holy_tuesday,,,A,,,epistle,1 Corinthians 1:18–25
@@ -474,10 +647,16 @@ holy_tuesday,,,C,,,ot,Isaiah 49:1–6
 holy_tuesday,,,C,,,psalm,"Psalm 18:1–7, 17–20"
 holy_tuesday,,,C,,,epistle,1 Corinthians 1:18–25
 holy_tuesday,,,C,,,gospel,John 12:20–36
+holy_tuesday,,,,,,introit,Psalm 71:2–4 (antiphon: Psalm 71:1)
+holy_tuesday,,,,,,gradual,"Hebrews 9:12b, 15a; Psalm 111:9a"
+holy_tuesday,,,,,,verse,Galatians 6:14a
 holy_wednesday,,,,,One-Year Series,ot,Jeremiah 15:15–21
 holy_wednesday,,,,,One-Year Series,psalm,Psalm 25:14–20
 holy_wednesday,,,,,One-Year Series,ot2,Isaiah 62:11; 63:1–7
 holy_wednesday,,,,,One-Year Series,gospel,Luke 22:1–23:42
+holy_wednesday,,,,,One-Year Series,introit,"Psalm 70:2, 4–5 (antiphon: Psalm 70:1)"
+holy_wednesday,,,,,One-Year Series,gradual,"Hebrews 9:12b, 15a; Psalm 111:9a"
+holy_wednesday,,,,,One-Year Series,verse,Galatians 6:14a
 holy_wednesday,,,A,,,ot,Isaiah 50:4–9b
 holy_wednesday,,,A,,,psalm,Psalm 18:21–30
 holy_wednesday,,,A,,,epistle,Romans 5:6–11
@@ -490,10 +669,16 @@ holy_wednesday,,,C,,,ot,Isaiah 50:4–9b
 holy_wednesday,,,C,,,psalm,Psalm 18:21–30
 holy_wednesday,,,C,,,epistle,Romans 5:6–11
 holy_wednesday,,,C,,,gospel,Matthew 26:14–25
+holy_wednesday,,,,,,introit,"Psalm 70:2, 4–5 (antiphon: Psalm 70:1)"
+holy_wednesday,,,,,,gradual,"Hebrews 9:12b, 15a; Psalm 111:9a"
+holy_wednesday,,,,,,verse,Galatians 6:14a
 maundy_thursday,,,,,One-Year Series,ot,Exodus 12:1–14
 maundy_thursday,,,,,One-Year Series,psalm,Psalm 116:12–19
 maundy_thursday,,,,,One-Year Series,epistle,1 Corinthians 11:23–32 or 1 Corinthians 11:17–32
 maundy_thursday,,,,,One-Year Series,gospel,John 13:1–15
+maundy_thursday,,,,,One-Year Series,introit,"Psalm 116:12–13, 15–17 (antiphon: Psalm 116:13)"
+maundy_thursday,,,,,One-Year Series,gradual,"Hebrews 9:12b, 15a; Psalm 111:9a"
+maundy_thursday,,,,,One-Year Series,verse,1 Corinthians 11:26
 maundy_thursday,,,A,,,ot,Exodus 12:1–14
 maundy_thursday,,,A,,,psalm,Psalm 116:12–19
 maundy_thursday,,,A,,,epistle,1 Corinthians 11:17–32 or 1 Corinthians 11:23–26
@@ -506,10 +691,16 @@ maundy_thursday,,,C,,,ot,Jeremiah 31:31–34
 maundy_thursday,,,C,,,psalm,Psalm 116:12–19
 maundy_thursday,,,C,,,epistle,Hebrews 10:15–39
 maundy_thursday,,,C,,,gospel,Luke 22:7–20
+maundy_thursday,,,,,,introit,"Psalm 116:12–13, 15–17 (antiphon: Psalm 116:13)"
+maundy_thursday,,,,,,gradual,"Hebrews 9:12b, 15a; Psalm 111:9a"
+maundy_thursday,,,,,,verse,1 Corinthians 11:26
 good_friday,,,,,One-Year Series,ot,Isaiah 53:4–12 or Hosea 6:1–6
 good_friday,,,,,One-Year Series,psalm,Psalm 22:1–11
 good_friday,,,,,One-Year Series,epistle,2 Corinthians 5:14–21 or Hebrews 5:(1–6) 7–9
 good_friday,,,,,One-Year Series,gospel,John 18:1–19:42
+good_friday,,,,,One-Year Series,introit,"Psalm 22:1, 4, 6, 9–11 (antiphon: Psalm 22:19)"
+good_friday,,,,,One-Year Series,gradual,"Hebrews 9:12b, 15a; Psalm 111:9a"
+good_friday,,,,,One-Year Series,verse,Isaiah 53:4
 good_friday,,,A,,,ot,Isaiah 52:13–53:12 or Hosea 6:1–6
 good_friday,,,A,,,psalm,Psalm 22:1–24
 good_friday,,,A,,,epistle,Hebrews 4:14–16; 5:7–9
@@ -522,21 +713,34 @@ good_friday,,,C,,,ot,Isaiah 52:13–53:12 or Hosea 6:1–6
 good_friday,,,C,,,psalm,Psalm 22:1–24
 good_friday,,,C,,,epistle,Hebrews 4:14–16; 5:7–9
 good_friday,,,C,,,gospel,John 18:1–19:42 or John 19:17–30
+good_friday,,,,,,introit,"Psalm 22:1, 4, 6, 9–11 (antiphon: Psalm 22:19)"
+good_friday,,,,,,gradual,"Hebrews 9:12b, 15a; Psalm 111:9a"
+good_friday,,,,,,verse,Isaiah 53:4
 easter_eve,,,,,One-Year Series,ot,"Daniel 3:1, 3–9, 12–29"
 easter_eve,,,,,One-Year Series,epistle,1 Peter 3:17–22
 easter_eve,,,,,One-Year Series,gospel,Matthew 27:57–66
+easter_eve,,,,,One-Year Series,psalmody,"Jonah 2:2–4, 6–9 (antiphon: Jonah 2:2b)"
 easter,,,,,One-Year Series (1),ot,Daniel 3:8–25
 easter,,,,,One-Year Series (1),psalm,Psalm 118:19–29
 easter,,,,,One-Year Series (1),epistle,1 Corinthians 15:55–58
 easter,,,,,One-Year Series (1),gospel,Matthew 28:1–10
+easter,,,,,One-Year Series (1),introit,"Psalm 118:1–2, 13, 21–22, 24, 26 (antiphon: Matthew 28:6a, 7b)"
+easter,,,,,One-Year Series (1),gradual,Matthew 28:7; Hebrews 2:7; Psalm 8:5–6 (adapted)
+easter,,,,,One-Year Series (1),verse,2 Timothy 1:10b
 easter,,,,,One-Year Series (2),ot,Daniel 12:1c–3 or Job 19:25–27
 easter,,,,,One-Year Series (2),psalm,Psalm 118:19–29
 easter,,,,,One-Year Series (2),epistle,Colossians 3:1–4 or 1 Corinthians 5:6–8
 easter,,,,,One-Year Series (2),gospel,Mark 16:1–8
+easter,,,,,One-Year Series (2),introit,"Psalm 118:1–2, 13, 21–22, 24, 26 (antiphon: Matthew 28:6a, 7b)"
+easter,,,,,One-Year Series (2),gradual,Matthew 28:7; Hebrews 2:7; Psalm 8:5–6 (adapted)
+easter,,,,,One-Year Series (2),verse,2 Timothy 1:10b
 easter,,,,,One-Year Series (3),ot,Jonah 2:2–9
 easter,,,,,One-Year Series (3),psalm,Psalm 118:19–29
 easter,,,,,One-Year Series (3),epistle,1 Corinthians 15:12–20 or Acts 10:34–43
 easter,,,,,One-Year Series (3),gospel,John 20:1–9 (10–18) or Luke 24:33–49
+easter,,,,,One-Year Series (3),introit,"Psalm 118:1–2, 13, 21–22, 24, 26 (antiphon: Matthew 28:6a, 7b)"
+easter,,,,,One-Year Series (3),gradual,Matthew 28:7; Hebrews 2:7; Psalm 8:5–6 (adapted)
+easter,,,,,One-Year Series (3),verse,2 Timothy 1:10b
 easter,,,A,,,ot,Acts 10:34–43
 easter,,,A,,,psalm,"Psalm 118:1–2, 15–24"
 easter,,,A,,,epistle,Colossians 3:1–4
@@ -549,9 +753,13 @@ easter,,,C,,,ot,Exodus 15:1–11 or Psalm 118:14–24
 easter,,,C,,,psalm,"Psalm 118:1–2, 15–24"
 easter,,,C,,,epistle,1 Corinthians 15:1–11
 easter,,,C,,,gospel,Luke 24:1–11 or John 20:1–9 (10–18)
+easter,,,,,,introit,"Psalm 118:1–2, 13, 21–22, 24, 26 (antiphon: Matthew 28:6a, 7b)"
+easter,,,,,,gradual,Matthew 28:7; Hebrews 2:7; Psalm 8:5–6 (adapted)
+easter,,,,,,verse,2 Timothy 1:10b
 easter,,,,,Easter Evening (One-Year Series),psalm,Psalm 8
 easter,,,,,Easter Evening (One-Year Series),epistle,"1 Corinthians 15:(1–9) 20–26, 51–58"
 easter,,,,,Easter Evening (One-Year Series),gospel,John 11:17–27
+easter,,,,,Easter Evening (One-Year Series),psalmody,Psalm 100 (antiphon: Mark 16:6a)
 easter,,,A,,Easter Evening,ot,Daniel 12:1c–3 or Jonah 2:2–9
 easter,,,A,,Easter Evening,psalm,Psalm 146
 easter,,,A,,Easter Evening,epistle,1 Corinthians 5:6–8
@@ -564,10 +772,14 @@ easter,,,C,,Easter Evening,ot,Daniel 12:1c–3 or Jonah 2:2–9
 easter,,,C,,Easter Evening,psalm,Psalm 146
 easter,,,C,,Easter Evening,epistle,1 Corinthians 5:6–8
 easter,,,C,,Easter Evening,gospel,Luke 24:13–49
+easter,,,,,Easter Evening,psalmody,Psalm 100 (antiphon: Mark 16:6a)
 after_easter:2,,,,,One-Year Series,ot,Ezekiel 37:1–14
 after_easter:2,,,,,One-Year Series,psalm,Psalm 16
 after_easter:2,,,,,One-Year Series,epistle,1 Peter 1:3–9
 after_easter:2,,,,,One-Year Series,gospel,John 20:19–31
+after_easter:2,,,,,One-Year Series,introit,"Psalm 105:1–5, 8 (antiphon: 1 Peter 2:2–3)"
+after_easter:2,,,,,One-Year Series,gradual,Matthew 28:7; Hebrews 2:7; Psalm 8:5–6 (adapted)
+after_easter:2,,,,,One-Year Series,verse,Romans 6:9; John 20:29b
 after_easter:2,,,A,,,ot,"Acts 2:14a, 22–32"
 after_easter:2,,,A,,,psalm,Psalm 105:1–7
 after_easter:2,,,A,,,epistle,1 Peter 1:3–9
@@ -580,10 +792,16 @@ after_easter:2,,,C,,,ot,"Acts 5:12, 17–32"
 after_easter:2,,,C,,,psalm,Psalm 100
 after_easter:2,,,C,,,epistle,Revelation 1:4–18
 after_easter:2,,,C,,,gospel,John 20:19–31
+after_easter:2,,,,,,introit,"Psalm 105:1–5, 8 (antiphon: 1 Peter 2:2–3)"
+after_easter:2,,,,,,gradual,Matthew 28:7; Hebrews 2:7; Psalm 8:5–6 (adapted)
+after_easter:2,,,,,,verse,Romans 6:9; John 20:29b
 after_easter:3,,,,,One-Year Series,ot,Isaiah 40:25–31
 after_easter:3,,,,,One-Year Series,psalm,Psalm 22:22–31
 after_easter:3,,,,,One-Year Series,epistle,1 John 5:1–13
 after_easter:3,,,,,One-Year Series,gospel,John 15:1–8
+after_easter:3,,,,,One-Year Series,introit,"Psalm 22:23, 22, 29, 31 (antiphon: John 15:5)"
+after_easter:3,,,,,One-Year Series,gradual,Matthew 28:7; Hebrews 2:7; Psalm 8:5–6 (adapted)
+after_easter:3,,,,,One-Year Series,verse,Romans 6:9; Luke 24:32
 after_easter:3,,,A,,,ot,"Acts 2:14a, 36–47"
 after_easter:3,,,A,,,psalm,Psalm 16
 after_easter:3,,,A,,,epistle,1 Peter 1:17–21
@@ -596,10 +814,16 @@ after_easter:3,,,C,,,ot,Acts 9:1–20
 after_easter:3,,,C,,,psalm,"Psalm 28:1–2, 6–9"
 after_easter:3,,,C,,,epistle,Revelation 5:11–14
 after_easter:3,,,C,,,gospel,John 21:1–14
+after_easter:3,,,,,,introit,Psalm 30:1–5 (antiphon: Psalm 16:11b)
+after_easter:3,,,,,,gradual,Matthew 28:7; Hebrews 2:7; Psalm 8:5–6 (adapted)
+after_easter:3,,,,,,verse,Romans 6:9; Luke 24:32
 after_easter:4,,,,,One-Year Series,ot,Ezekiel 34:11–16
 after_easter:4,,,,,One-Year Series,psalm,Psalm 23
 after_easter:4,,,,,One-Year Series,epistle,1 Peter 2:21b–25
 after_easter:4,,,,,One-Year Series,gospel,John 10:11–16
+after_easter:4,,,,,One-Year Series,introit,"Psalm 23 (antiphon: John 10:14, 15b)"
+after_easter:4,,,,,One-Year Series,gradual,Matthew 28:7; Hebrews 2:7; Psalm 8:5–6 (adapted)
+after_easter:4,,,,,One-Year Series,verse,Romans 6:9; John 10:14
 after_easter:4,,,A,,,ot,"Acts 6:1–9; 7:2a, 51–60"
 after_easter:4,,,A,,,psalm,Psalm 23
 after_easter:4,,,A,,,epistle,1 Peter 2:19–25
@@ -612,10 +836,16 @@ after_easter:4,,,C,,,ot,"Acts 13:15–16a, 26–33"
 after_easter:4,,,C,,,psalm,Psalm 23
 after_easter:4,,,C,,,epistle,Revelation 7:9–17
 after_easter:4,,,C,,,gospel,John 10:22–30
+after_easter:4,,,,,,introit,"Psalm 23 (antiphon: John 10:14, 15b)"
+after_easter:4,,,,,,gradual,Matthew 28:7; Hebrews 2:7; Psalm 8:5–6 (adapted)
+after_easter:4,,,,,,verse,Romans 6:9; John 10:14
 after_easter:5,,,,,One-Year Series,ot,1 Chronicles 16:23–31
 after_easter:5,,,,,One-Year Series,psalm,Psalm 65:1–8
 after_easter:5,,,,,One-Year Series,epistle,Colossians 3:12–17
 after_easter:5,,,,,One-Year Series,gospel,John 16:4b–15
+after_easter:5,,,,,One-Year Series,introit,"Psalm 145:1–2, 8, 10, 21 (antiphon: John 16:16)"
+after_easter:5,,,,,One-Year Series,gradual,Matthew 28:7; Hebrews 2:7; Psalm 8:5–6 (adapted)
+after_easter:5,,,,,One-Year Series,verse,Romans 6:9; John 14:6
 after_easter:5,,,A,,,ot,Acts 17:1–15
 after_easter:5,,,A,,,psalm,Psalm 146
 after_easter:5,,,A,,,epistle,1 Peter 2:4–10
@@ -628,10 +858,16 @@ after_easter:5,,,C,,,ot,Acts 13:44–52
 after_easter:5,,,C,,,psalm,Psalm 110
 after_easter:5,,,C,,,epistle,Revelation 21:1–5
 after_easter:5,,,C,,,gospel,John 13:31–35
+after_easter:5,,,,,,introit,"Psalm 145:1–2, 8, 10, 21 (antiphon: John 16:16)"
+after_easter:5,,,,,,gradual,Matthew 28:7; Hebrews 2:7; Psalm 8:5–6 (adapted)
+after_easter:5,,,,,,verse,Romans 6:9; John 14:6
 after_easter:6,,,,,One-Year Series,ot,Isaiah 55:6–11
 after_easter:6,,,,,One-Year Series,psalm,Psalm 67
 after_easter:6,,,,,One-Year Series,epistle,1 Timothy 2:1–8
 after_easter:6,,,,,One-Year Series,gospel,John 16:23b–33
+after_easter:6,,,,,One-Year Series,introit,"Psalm 66:1–2, 8–9, 20 (antiphon: Psalm 66:16)"
+after_easter:6,,,,,One-Year Series,gradual,Matthew 28:7; Hebrews 2:7; Psalm 8:5–6 (adapted)
+after_easter:6,,,,,One-Year Series,verse,Romans 6:9; John 14:23
 after_easter:6,,,A,,,ot,Acts 17:22–31
 after_easter:6,,,A,,,psalm,Psalm 98
 after_easter:6,,,A,,,epistle,1 Peter 3:15–22
@@ -644,10 +880,16 @@ after_easter:6,,,C,,,ot,Acts 14:8–18
 after_easter:6,,,C,,,psalm,Psalm 67
 after_easter:6,,,C,,,epistle,"Revelation 21:10–14, 22–23"
 after_easter:6,,,C,,,gospel,John 14:23–29
+after_easter:6,,,,,,introit,"Psalm 66:1–2, 8–9, 20 (antiphon: Psalm 66:16)"
+after_easter:6,,,,,,gradual,Matthew 28:7; Hebrews 2:7; Psalm 8:5–6 (adapted)
+after_easter:6,,,,,,verse,Romans 6:9; John 14:23
 ascension,,,,,One-Year Series,ot,Isaiah 45:18–25 or Daniel 7:13–14
 ascension,,,,,One-Year Series,psalm,Psalm 110
 ascension,,,,,One-Year Series,epistle,Acts 1:1–11 or Ephesians 4:7–13
 ascension,,,,,One-Year Series,gospel,Matthew 28:16–20
+ascension,,,,,One-Year Series,introit,"Psalm 110:1, 4–5 (antiphon: Psalm 47:5)"
+ascension,,,,,One-Year Series,gradual,Matthew 28:7; Hebrews 2:7; Psalm 8:5–6 (adapted)
+ascension,,,,,One-Year Series,verse,Romans 6:9; Matthew 28:20b
 ascension,,,A,,,ot,Acts 1:1–11
 ascension,,,A,,,psalm,Psalm 110
 ascension,,,A,,,epistle,Ephesians 1:16–23
@@ -660,10 +902,16 @@ ascension,,,C,,,ot,Acts 1:1–11
 ascension,,,C,,,psalm,Psalm 110
 ascension,,,C,,,epistle,Ephesians 1:16–23
 ascension,,,C,,,gospel,Luke 24:44–53
+ascension,,,,,,introit,"Psalm 110:1, 4–5 (antiphon: Psalm 47:5)"
+ascension,,,,,,gradual,Matthew 28:7; Hebrews 2:7; Psalm 8:5–6 (adapted)
+ascension,,,,,,verse,Romans 6:9; Matthew 28:20b
 after_easter:7,,,,,One-Year Series,ot,Ezekiel 36:24–27
 after_easter:7,,,,,One-Year Series,psalm,Psalm 8
 after_easter:7,,,,,One-Year Series,epistle,Ephesians 3:14–21
 after_easter:7,,,,,One-Year Series,gospel,John 15:26–16:4
+after_easter:7,,,,,One-Year Series,introit,"Psalm 27:1a, 4–5, 10, 14 (antiphon: Psalm 27:7)"
+after_easter:7,,,,,One-Year Series,gradual,Matthew 28:7; Hebrews 2:7; Psalm 8:5–6 (adapted)
+after_easter:7,,,,,One-Year Series,verse,Romans 6:9; John 14:18
 after_easter:7,,,A,,,ot,Acts 1:(1–7) 8–14
 after_easter:7,,,A,,,psalm,Psalm 133
 after_easter:7,,,A,,,epistle,1 Peter 4:12–17; 5:6–11
@@ -676,9 +924,13 @@ after_easter:7,,,C,,,ot,Acts 16:6–10
 after_easter:7,,,C,,,psalm,Psalm 133
 after_easter:7,,,C,,,epistle,"Revelation 22:12–17, 20"
 after_easter:7,,,C,,,gospel,John 17:20–26
+after_easter:7,,,,,,introit,"Psalm 27:1a, 4–5, 10, 14 (antiphon: Psalm 27:7)"
+after_easter:7,,,,,,gradual,Matthew 28:7; Hebrews 2:7; Psalm 8:5–6 (adapted)
+after_easter:7,,,,,,verse,Romans 6:9; John 14:18
 pentecost,-1,,,,Pentecost Eve (One-Year Series),ot,Joel 3:1–5
 pentecost,-1,,,,Pentecost Eve (One-Year Series),epistle,Romans 8:12–17
 pentecost,-1,,,,Pentecost Eve (One-Year Series),gospel,John 14:15–21
+pentecost,-1,,,,Pentecost Eve (One-Year Series),psalmody,Psalm 113 (antiphon: Acts 2:4a)
 pentecost,-1,,A,,Pentecost Eve,ot,Exodus 19:1–9 or Acts 2:1–11
 pentecost,-1,,A,,Pentecost Eve,psalm,Psalm 98
 pentecost,-1,,A,,Pentecost Eve,epistle,"Romans 8:14–17, 22–27"
@@ -691,14 +943,21 @@ pentecost,-1,,C,,Pentecost Eve,ot,Exodus 19:1–9 or Acts 2:1–11
 pentecost,-1,,C,,Pentecost Eve,psalm,Psalm 98
 pentecost,-1,,C,,Pentecost Eve,epistle,"Romans 8:14–17, 22–27"
 pentecost,-1,,C,,Pentecost Eve,gospel,John 7:37–39a
+pentecost,-1,,,,Pentecost Eve,psalmody,Psalm 113 (antiphon: Acts 2:4a)
 pentecost,,,,,One-Year Series (1),ot,Joel 2:28–29
 pentecost,,,,,One-Year Series (1),psalm,Psalm 139:1–12
 pentecost,,,,,One-Year Series (1),epistle,Acts 2:1–8 (9–11) 12–18
 pentecost,,,,,One-Year Series (1),gospel,John 14:23–27
+pentecost,,,,,One-Year Series (1),introit,"Psalm 104:24, 27–28a, 30 (antiphon: Liturgical Text)"
+pentecost,,,,,One-Year Series (1),gradual,Acts 2:17b; Romans 10:10
+pentecost,,,,,One-Year Series (1),verse,Liturgical Text
 pentecost,,,,,One-Year Series (2),ot,Acts 2:1–8 (9–13) 14–18 (19–20) 21–24 (25–31) 32–33 (34–35) 36–42
 pentecost,,,,,One-Year Series (2),psalm,Psalm 139:1–12
 pentecost,,,,,One-Year Series (2),epistle,1 Corinthians 12:4–11
 pentecost,,,,,One-Year Series (2),gospel,John 3:16–21
+pentecost,,,,,One-Year Series (2),introit,"Psalm 104:24, 27–28a, 30 (antiphon: Liturgical Text)"
+pentecost,,,,,One-Year Series (2),gradual,Acts 2:17b; Romans 10:10
+pentecost,,,,,One-Year Series (2),verse,Liturgical Text
 pentecost,,,A,,,ot,Joel 2:28–29
 pentecost,,,A,,,psalm,"Psalm 143 or Veni, Creator Spiritus (Hymn 158)"
 pentecost,,,A,,,epistle,Acts 2:1–21
@@ -711,13 +970,20 @@ pentecost,,,C,,,ot,Genesis 11:1–9
 pentecost,,,C,,,psalm,"Psalm 143 or Veni, Creator Spiritus (Hymn 158)"
 pentecost,,,C,,,epistle,Acts 2:37–47
 pentecost,,,C,,,gospel,John 15:26–27; 16:4b–11
+pentecost,,,,,,introit,"Psalm 104:24, 27–28a, 30 (antiphon: Liturgical Text)"
+pentecost,,,,,,gradual,Acts 2:17b; Romans 10:10
+pentecost,,,,,,verse,Liturgical Text
 pentecost,-1,,,,Pentecost Evening (One-Year Series),ot,Ezekiel 36:22–28
 pentecost,-1,,,,Pentecost Evening (One-Year Series),epistle,Revelation 21:1–5
 pentecost,-1,,,,Pentecost Evening (One-Year Series),gospel,Matthew 28:16–20
+pentecost,-1,,,,Pentecost Evening (One-Year Series),psalmody,Psalm 48:9–11 (antiphon: Psalm 68:11)
 trinity,,,,,One-Year Series,ot,Isaiah 6:1–8
 trinity,,,,,One-Year Series,psalm,Psalm 148
 trinity,,,,,One-Year Series,epistle,Ephesians 1:3–14
 trinity,,,,,One-Year Series,gospel,John 3:1–8 or Matthew 28:16–20
+trinity,,,,,One-Year Series,introit,"Psalm 29:1–2, 4, 10–11 (antiphon: Liturgical Text)"
+trinity,,,,,One-Year Series,gradual,"Psalm 145:3, 5b, 6b"
+trinity,,,,,One-Year Series,verse,Isaiah 6:3b
 trinity,,,A,,,ot,"Genesis 1:1–2:3 or Deuteronomy 4:32–34, 39–40"
 trinity,,,A,,,psalm,Psalm 135
 trinity,,,A,,,epistle,2 Corinthians 13:11–14
@@ -730,10 +996,16 @@ trinity,,,C,,,ot,Proverbs 8:22–31
 trinity,,,C,,,psalm,Psalm 8
 trinity,,,C,,,epistle,Romans 5:1–5
 trinity,,,C,,,gospel,John 16:12–15
+trinity,,,,,,introit,"Psalm 29:1–2, 4, 10–11 (antiphon: Liturgical Text)"
+trinity,,,,,,gradual,"Psalm 145:3, 5b, 6b"
+trinity,,,,,,verse,Isaiah 6:3b
 after_pentecost:2,,date lt @fulfillment-14,,,One-Year Series,ot,Exodus 20:1–17
 after_pentecost:2,,date lt @fulfillment-14,,,One-Year Series,psalm,Psalm 62:5–12
 after_pentecost:2,,date lt @fulfillment-14,,,One-Year Series,epistle,1 John 3:11–18
 after_pentecost:2,,date lt @fulfillment-14,,,One-Year Series,gospel,Luke 16:19–31
+after_pentecost:2,,date lt @fulfillment-14,,,One-Year Series,introit,"Psalm 89:46–47, 15 (antiphon: Psalm 13:5)"
+after_pentecost:2,,date lt @fulfillment-14,,,One-Year Series,gradual,"Psalm 145:3, 5b, 6b"
+after_pentecost:2,,date lt @fulfillment-14,,,One-Year Series,verse,Psalm 119:105
 after_pentecost:2,,date lt @fulfillment-14,A,,,ot,"Deuteronomy 11:18–21, 26–28"
 after_pentecost:2,,date lt @fulfillment-14,A,,,psalm,Psalm 4
 after_pentecost:2,,date lt @fulfillment-14,A,,,epistle,"Romans 3:21–25a, 27–28"
@@ -746,10 +1018,16 @@ after_pentecost:2,,date lt @fulfillment-14,C,,,ot,"1 Kings 8:(22–23, 27–30) 
 after_pentecost:2,,date lt @fulfillment-14,C,,,psalm,Psalm 117
 after_pentecost:2,,date lt @fulfillment-14,C,,,epistle,Galatians 1:1–10
 after_pentecost:2,,date lt @fulfillment-14,C,,,gospel,Luke 7:1–10
+after_pentecost:2,,date lt @fulfillment-14,,,,introit,"Psalm 31:19, 23–24 (antiphon: Psalm 31:2b)"
+after_pentecost:2,,date lt @fulfillment-14,,,,gradual,"Psalm 145:3, 5b, 6b"
+after_pentecost:2,,date lt @fulfillment-14,,,,verse,Psalm 119:105
 after_pentecost:3,,date lt @fulfillment-14,,,One-Year Series,ot,Deuteronomy 8:11–20 or Zechariah 1:3–6
 after_pentecost:3,,date lt @fulfillment-14,,,One-Year Series,psalm,Psalm 117
 after_pentecost:3,,date lt @fulfillment-14,,,One-Year Series,epistle,Ephesians 2:13–22 or Revelation 3:14–22
 after_pentecost:3,,date lt @fulfillment-14,,,One-Year Series,gospel,Luke 14:15–24
+after_pentecost:3,,date lt @fulfillment-14,,,One-Year Series,introit,Psalm 117 (antiphon: Psalm 96:1; 115:18)
+after_pentecost:3,,date lt @fulfillment-14,,,One-Year Series,gradual,"Psalm 145:3, 5b, 6b"
+after_pentecost:3,,date lt @fulfillment-14,,,One-Year Series,verse,2 Corinthians 5:19a
 after_pentecost:3,,date lt @fulfillment-14,A,,,ot,Hosea 5:15–6:6
 after_pentecost:3,,date lt @fulfillment-14,A,,,psalm,Psalm 119:65–72
 after_pentecost:3,,date lt @fulfillment-14,A,,,epistle,Romans 4:18–25
@@ -762,10 +1040,16 @@ after_pentecost:3,,date lt @fulfillment-14,C,,,ot,1 Kings 17:17–24
 after_pentecost:3,,date lt @fulfillment-14,C,,,psalm,Psalm 116:1–9
 after_pentecost:3,,date lt @fulfillment-14,C,,,epistle,Galatians 1:11–24
 after_pentecost:3,,date lt @fulfillment-14,C,,,gospel,Luke 7:11–17
+after_pentecost:3,,date lt @fulfillment-14,,,,introit,"Psalm 50:1, 7–10, 14–15 (antiphon: Psalm 50:23)"
+after_pentecost:3,,date lt @fulfillment-14,,,,gradual,"Psalm 145:3, 5b, 6b"
+after_pentecost:3,,date lt @fulfillment-14,,,,verse,2 Corinthians 5:19a
 after_pentecost:4,,date lt @fulfillment-14,,,One-Year Series,ot,Micah 7:18–20
 after_pentecost:4,,date lt @fulfillment-14,,,One-Year Series,psalm,Psalm 100
 after_pentecost:4,,date lt @fulfillment-14,,,One-Year Series,epistle,1 Timothy 1:12–16
 after_pentecost:4,,date lt @fulfillment-14,,,One-Year Series,gospel,Luke 15:11–32
+after_pentecost:4,,date lt @fulfillment-14,,,One-Year Series,introit,Psalm 100 (antiphon: Psalm 100:2)
+after_pentecost:4,,date lt @fulfillment-14,,,One-Year Series,gradual,"Psalm 145:3, 5b, 6b"
+after_pentecost:4,,date lt @fulfillment-14,,,One-Year Series,verse,Psalm 132:9
 after_pentecost:4,,date lt @fulfillment-14,A,,,ot,Exodus 19:2–8a
 after_pentecost:4,,date lt @fulfillment-14,A,,,psalm,Psalm 100
 after_pentecost:4,,date lt @fulfillment-14,A,,,epistle,Romans 5:6–11
@@ -778,10 +1062,16 @@ after_pentecost:4,,date lt @fulfillment-14,C,,,ot,"2 Samuel 11:26–12:10, 13–
 after_pentecost:4,,date lt @fulfillment-14,C,,,psalm,Psalm 32
 after_pentecost:4,,date lt @fulfillment-14,C,,,epistle,Galatians 2:11–21
 after_pentecost:4,,date lt @fulfillment-14,C,,,gospel,Luke 7:36–50
+after_pentecost:4,,date lt @fulfillment-14,,,,introit,Psalm 100 (antiphon: Psalm 100:2)
+after_pentecost:4,,date lt @fulfillment-14,,,,gradual,"Psalm 145:3, 5b, 6b"
+after_pentecost:4,,date lt @fulfillment-14,,,,verse,Psalm 132:9
 after_pentecost:5,,date lt @fulfillment-14,,,One-Year Series,ot,Genesis 50:15–21
 after_pentecost:5,,date lt @fulfillment-14,,,One-Year Series,psalm,Psalm 138
 after_pentecost:5,,date lt @fulfillment-14,,,One-Year Series,epistle,Romans 12:14–21
 after_pentecost:5,,date lt @fulfillment-14,,,One-Year Series,gospel,Luke 6:36–42
+after_pentecost:5,,date lt @fulfillment-14,,,One-Year Series,introit,Psalm 27:4–6 (antiphon: Psalm 27:1a)
+after_pentecost:5,,date lt @fulfillment-14,,,One-Year Series,gradual,"Psalm 145:3, 5b, 6b"
+after_pentecost:5,,date lt @fulfillment-14,,,One-Year Series,verse,Galatians 4:6
 after_pentecost:5,,date lt @fulfillment-14,A,,,ot,Jeremiah 20:7–13
 after_pentecost:5,,date lt @fulfillment-14,A,,,psalm,Psalm 91
 after_pentecost:5,,date lt @fulfillment-14,A,,,epistle,Romans 5:12–15
@@ -794,10 +1084,16 @@ after_pentecost:5,,date lt @fulfillment-14,C,,,ot,Zechariah 12:7–10
 after_pentecost:5,,date lt @fulfillment-14,C,,,psalm,Psalm 119:41–48
 after_pentecost:5,,date lt @fulfillment-14,C,,,epistle,Galatians 3:23–29
 after_pentecost:5,,date lt @fulfillment-14,C,,,gospel,Luke 9:18–24
+after_pentecost:5,,date lt @fulfillment-14,,,,introit,Psalm 27:4–6 (antiphon: Psalm 27:1a)
+after_pentecost:5,,date lt @fulfillment-14,,,,gradual,"Psalm 145:3, 5b, 6b"
+after_pentecost:5,,date lt @fulfillment-14,,,,verse,Galatians 4:6
 after_pentecost:6,,date lt @fulfillment-14,,,One-Year Series,ot,Lamentations 3:22–26 or Exodus 3:1–15
 after_pentecost:6,,date lt @fulfillment-14,,,One-Year Series,psalm,Psalm 147:1–14
 after_pentecost:6,,date lt @fulfillment-14,,,One-Year Series,epistle,1 Peter 2:4–10
 after_pentecost:6,,date lt @fulfillment-14,,,One-Year Series,gospel,Luke 5:1–11
+after_pentecost:6,,date lt @fulfillment-14,,,One-Year Series,introit,"Psalm 27:1, 9 (antiphon: Psalm 27:7)"
+after_pentecost:6,,date lt @fulfillment-14,,,One-Year Series,gradual,"Psalm 145:3, 5b, 6b"
+after_pentecost:6,,date lt @fulfillment-14,,,One-Year Series,verse,Ephesians 5:21
 after_pentecost:6,,date lt @fulfillment-14,A,,,ot,Jeremiah 28:5–9
 after_pentecost:6,,date lt @fulfillment-14,A,,,psalm,Psalm 119:153–160
 after_pentecost:6,,date lt @fulfillment-14,A,,,epistle,Romans 6:1b–11
@@ -810,10 +1106,16 @@ after_pentecost:6,,date lt @fulfillment-14,C,,,ot,1 Kings 19:14–21
 after_pentecost:6,,date lt @fulfillment-14,C,,,psalm,Psalm 16
 after_pentecost:6,,date lt @fulfillment-14,C,,,epistle,"Galatians 5:1, 13–25"
 after_pentecost:6,,date lt @fulfillment-14,C,,,gospel,Luke 9:51–62
+after_pentecost:6,,date lt @fulfillment-14,,,,introit,"Psalm 27:1, 9 (antiphon: Psalm 27:7)"
+after_pentecost:6,,date lt @fulfillment-14,,,,gradual,"Psalm 145:3, 5b, 6b"
+after_pentecost:6,,date lt @fulfillment-14,,,,verse,Ephesians 5:21
 after_pentecost:7,,date lt @fulfillment-14,,,One-Year Series,ot,Isaiah 43:1–7 or Jeremiah 17:9–13
 after_pentecost:7,,date lt @fulfillment-14,,,One-Year Series,psalm,Psalm 107:1–9
 after_pentecost:7,,date lt @fulfillment-14,,,One-Year Series,epistle,Romans 6:1–11
 after_pentecost:7,,date lt @fulfillment-14,,,One-Year Series,gospel,John 4:5–15 (16–26)
+after_pentecost:7,,date lt @fulfillment-14,,,One-Year Series,introit,"Psalm 63:1a, 3–5 (antiphon: Psalm 63:8)"
+after_pentecost:7,,date lt @fulfillment-14,,,One-Year Series,gradual,"Psalm 145:3, 5b, 6b"
+after_pentecost:7,,date lt @fulfillment-14,,,One-Year Series,verse,John 15:8
 after_pentecost:7,,date lt @fulfillment-14,A,,,ot,Zechariah 9:9–12
 after_pentecost:7,,date lt @fulfillment-14,A,,,psalm,Psalm 119:137–144
 after_pentecost:7,,date lt @fulfillment-14,A,,,epistle,Romans 7:15–25a
@@ -826,10 +1128,16 @@ after_pentecost:7,,date lt @fulfillment-14,C,,,ot,Isaiah 66:10–14
 after_pentecost:7,,date lt @fulfillment-14,C,,,psalm,Psalm 19
 after_pentecost:7,,date lt @fulfillment-14,C,,,epistle,"Galatians 6:1–10, 14–16"
 after_pentecost:7,,date lt @fulfillment-14,C,,,gospel,"Luke 10:1–12, 16 (17–20)"
+after_pentecost:7,,date lt @fulfillment-14,,,,introit,"Psalm 143:1–2, 8a (antiphon: Psalm 143:11)"
+after_pentecost:7,,date lt @fulfillment-14,,,,gradual,"Psalm 145:3, 5b, 6b"
+after_pentecost:7,,date lt @fulfillment-14,,,,verse,John 15:8
 after_pentecost:8,,date lt @fulfillment-14,,,One-Year Series,ot,Genesis 3:9–19
 after_pentecost:8,,date lt @fulfillment-14,,,One-Year Series,psalm,Psalm 139:14–18
 after_pentecost:8,,date lt @fulfillment-14,,,One-Year Series,epistle,Romans 6:19–23
 after_pentecost:8,,date lt @fulfillment-14,,,One-Year Series,gospel,Mark 8:1–9
+after_pentecost:8,,date lt @fulfillment-14,,,One-Year Series,introit,Psalm 132:13–16 (antiphon: Psalm 34:8)
+after_pentecost:8,,date lt @fulfillment-14,,,One-Year Series,gradual,"Psalm 145:3, 5b, 6b"
+after_pentecost:8,,date lt @fulfillment-14,,,One-Year Series,verse,Deuteronomy 30:14
 after_pentecost:8,,date lt @fulfillment-14,A,,,ot,Isaiah 55:10–11
 after_pentecost:8,,date lt @fulfillment-14,A,,,psalm,Psalm 65
 after_pentecost:8,,date lt @fulfillment-14,A,,,epistle,Romans 8:18–25
@@ -842,10 +1150,16 @@ after_pentecost:8,,date lt @fulfillment-14,C,,,ot,Deuteronomy 30:9–14
 after_pentecost:8,,date lt @fulfillment-14,C,,,psalm,Psalm 25:1–10
 after_pentecost:8,,date lt @fulfillment-14,C,,,epistle,Colossians 1:1–14
 after_pentecost:8,,date lt @fulfillment-14,C,,,gospel,Luke 10:25–37
+after_pentecost:8,,date lt @fulfillment-14,,,,introit,Psalm 132:13–16 (antiphon: Psalm 34:8)
+after_pentecost:8,,date lt @fulfillment-14,,,,gradual,"Psalm 145:3, 5b, 6b"
+after_pentecost:8,,date lt @fulfillment-14,,,,verse,Deuteronomy 30:14
 after_pentecost:9,,date lt @fulfillment-14,,,One-Year Series,ot,Genesis 12:1–4a(4b–7)
 after_pentecost:9,,date lt @fulfillment-14,,,One-Year Series,psalm,Psalm 1
 after_pentecost:9,,date lt @fulfillment-14,,,One-Year Series,epistle,Galatians 5:16–25
 after_pentecost:9,,date lt @fulfillment-14,,,One-Year Series,gospel,Matthew 5:13–16
+after_pentecost:9,,date lt @fulfillment-14,,,One-Year Series,introit,Psalm 86:11–13 (antiphon: Psalm 119:105)
+after_pentecost:9,,date lt @fulfillment-14,,,One-Year Series,gradual,"Psalm 145:3, 5b, 6b"
+after_pentecost:9,,date lt @fulfillment-14,,,One-Year Series,verse,Isaiah 55:11
 after_pentecost:9,,date lt @fulfillment-14,A,,,ot,Isaiah 44:6–8
 after_pentecost:9,,date lt @fulfillment-14,A,,,psalm,Psalm 119:57–64
 after_pentecost:9,,date lt @fulfillment-14,A,,,epistle,Romans 8:26–27
@@ -858,10 +1172,16 @@ after_pentecost:9,,date lt @fulfillment-14,C,,,ot,Genesis 18:1–10a(10b–14)
 after_pentecost:9,,date lt @fulfillment-14,C,,,psalm,Psalm 27
 after_pentecost:9,,date lt @fulfillment-14,C,,,epistle,Colossians 1:21–28
 after_pentecost:9,,date lt @fulfillment-14,C,,,gospel,Luke 10:38–42
+after_pentecost:9,,date lt @fulfillment-14,,,,introit,Psalm 86:11–13 (antiphon: Psalm 119:105)
+after_pentecost:9,,date lt @fulfillment-14,,,,gradual,"Psalm 145:3, 5b, 6b"
+after_pentecost:9,,date lt @fulfillment-14,,,,verse,Isaiah 55:11
 after_pentecost:10,,date lt @fulfillment-14,,,One-Year Series,ot,Exodus 32:1–7 (8–14) 15–20 (30–34)
 after_pentecost:10,,date lt @fulfillment-14,,,One-Year Series,psalm,Psalm 119:105–112
 after_pentecost:10,,date lt @fulfillment-14,,,One-Year Series,epistle,Philippians 3:7–11
 after_pentecost:10,,date lt @fulfillment-14,,,One-Year Series,gospel,Matthew 25:14–30
+after_pentecost:10,,date lt @fulfillment-14,,,One-Year Series,introit,"Psalm 119:97–98, 103, 105, 108, 111 (antiphon: Psalm 119:137)"
+after_pentecost:10,,date lt @fulfillment-14,,,One-Year Series,gradual,"Psalm 145:3, 5b, 6b"
+after_pentecost:10,,date lt @fulfillment-14,,,One-Year Series,verse,John 6:68
 after_pentecost:10,,date lt @fulfillment-14,A,,,ot,1 Kings 3:5–12
 after_pentecost:10,,date lt @fulfillment-14,A,,,psalm,Psalm 119:129–136
 after_pentecost:10,,date lt @fulfillment-14,A,,,epistle,Romans 8:28–30
@@ -874,10 +1194,16 @@ after_pentecost:10,,date lt @fulfillment-14,C,,,ot,Genesis 18:20–32
 after_pentecost:10,,date lt @fulfillment-14,C,,,psalm,Psalm 138
 after_pentecost:10,,date lt @fulfillment-14,C,,,epistle,Colossians 2:6–15
 after_pentecost:10,,date lt @fulfillment-14,C,,,gospel,Luke 11:1–13
+after_pentecost:10,,date lt @fulfillment-14,,,,introit,"Psalm 119:97–98, 103, 105, 108, 111 (antiphon: Psalm 119:137)"
+after_pentecost:10,,date lt @fulfillment-14,,,,gradual,"Psalm 145:3, 5b, 6b"
+after_pentecost:10,,date lt @fulfillment-14,,,,verse,John 6:68
 after_pentecost:11,,date lt @fulfillment-14,,,One-Year Series,ot,Daniel 9:15–18
 after_pentecost:11,,date lt @fulfillment-14,,,One-Year Series,psalm,Psalm 73:25–28
 after_pentecost:11,,date lt @fulfillment-14,,,One-Year Series,epistle,Romans 9:1–5; 10:1–4
 after_pentecost:11,,date lt @fulfillment-14,,,One-Year Series,gospel,Luke 19:41–48
+after_pentecost:11,,date lt @fulfillment-14,,,One-Year Series,introit,"Psalm 33:12–15, 18 (antiphon: Psalm 33:20)"
+after_pentecost:11,,date lt @fulfillment-14,,,One-Year Series,gradual,"Romans 11:33, 36"
+after_pentecost:11,,date lt @fulfillment-14,,,One-Year Series,verse,John 14:23
 after_pentecost:11,,date lt @fulfillment-14,A,,,ot,Isaiah 55:1–5
 after_pentecost:11,,date lt @fulfillment-14,A,,,psalm,"Psalm 136:1–9, 23–26"
 after_pentecost:11,,date lt @fulfillment-14,A,,,epistle,Romans 8:35–39
@@ -890,10 +1216,16 @@ after_pentecost:11,,date lt @fulfillment-14,C,,,ot,Ecclesiastes 1:2; 2:18–26
 after_pentecost:11,,date lt @fulfillment-14,C,,,psalm,Psalm 100
 after_pentecost:11,,date lt @fulfillment-14,C,,,epistle,Colossians 3:1–11
 after_pentecost:11,,date lt @fulfillment-14,C,,,gospel,Luke 12:13–21
+after_pentecost:11,,date lt @fulfillment-14,,,,introit,"Psalm 49:1–4, 15 (antiphon: Psalm 71:12)"
+after_pentecost:11,,date lt @fulfillment-14,,,,gradual,"Romans 11:33, 36"
+after_pentecost:11,,date lt @fulfillment-14,,,,verse,John 14:23
 after_pentecost:12,,date lt @fulfillment-14,,,One-Year Series,ot,2 Chronicles 1:7–12
 after_pentecost:12,,date lt @fulfillment-14,,,One-Year Series,psalm,Psalm 138
 after_pentecost:12,,date lt @fulfillment-14,,,One-Year Series,epistle,1 Peter 5:5b–11
 after_pentecost:12,,date lt @fulfillment-14,,,One-Year Series,gospel,Luke 18:9–14
+after_pentecost:12,,date lt @fulfillment-14,,,One-Year Series,introit,"Psalm 113:1–3, 7–8 (antiphon: Psalm 54:4)"
+after_pentecost:12,,date lt @fulfillment-14,,,One-Year Series,gradual,"Romans 11:33, 36"
+after_pentecost:12,,date lt @fulfillment-14,,,One-Year Series,verse,Hebrews 11:1
 after_pentecost:12,,date lt @fulfillment-14,A,,,ot,1 Kings 19:9–18
 after_pentecost:12,,date lt @fulfillment-14,A,,,psalm,Psalm 28
 after_pentecost:12,,date lt @fulfillment-14,A,,,epistle,Romans 9:1–5
@@ -906,10 +1238,16 @@ after_pentecost:12,,date lt @fulfillment-14,C,,,ot,Genesis 15:1–6
 after_pentecost:12,,date lt @fulfillment-14,C,,,psalm,Psalm 50
 after_pentecost:12,,date lt @fulfillment-14,C,,,epistle,"Hebrews 11:1–3, 8–16"
 after_pentecost:12,,date lt @fulfillment-14,C,,,gospel,Luke 12:32–40
+after_pentecost:12,,date lt @fulfillment-14,,,,introit,"Psalm 34:1, 4–8 (antiphon: Psalm 145:16)"
+after_pentecost:12,,date lt @fulfillment-14,,,,gradual,"Romans 11:33, 36"
+after_pentecost:12,,date lt @fulfillment-14,,,,verse,Hebrews 11:1
 after_pentecost:13,,date lt @fulfillment-14,,,One-Year Series,ot,Isaiah 29:18–21
 after_pentecost:13,,date lt @fulfillment-14,,,One-Year Series,psalm,Psalm 146
 after_pentecost:13,,date lt @fulfillment-14,,,One-Year Series,epistle,2 Corinthians 12:6–10
 after_pentecost:13,,date lt @fulfillment-14,,,One-Year Series,gospel,Mark 7:31–37
+after_pentecost:13,,date lt @fulfillment-14,,,One-Year Series,introit,"Psalm 74:1, 22, 21 (antiphon: Psalm 70:1)"
+after_pentecost:13,,date lt @fulfillment-14,,,One-Year Series,gradual,"Romans 11:33, 36"
+after_pentecost:13,,date lt @fulfillment-14,,,One-Year Series,verse,Hebrews 4:12
 after_pentecost:13,,date lt @fulfillment-14,A,,,ot,"Isaiah 56:1, 6–8"
 after_pentecost:13,,date lt @fulfillment-14,A,,,psalm,Psalm 67
 after_pentecost:13,,date lt @fulfillment-14,A,,,epistle,"Romans 11:13–15, 29–32"
@@ -922,10 +1260,16 @@ after_pentecost:13,,date lt @fulfillment-14,C,,,ot,Jeremiah 23:23–29
 after_pentecost:13,,date lt @fulfillment-14,C,,,psalm,Psalm 119:81–88
 after_pentecost:13,,date lt @fulfillment-14,C,,,epistle,Hebrews 12:1–13
 after_pentecost:13,,date lt @fulfillment-14,C,,,gospel,Luke 12:49–53
+after_pentecost:13,,date lt @fulfillment-14,,,,introit,"Psalm 34:9–11, 14–15 (antiphon: Psalm 145:15)"
+after_pentecost:13,,date lt @fulfillment-14,,,,gradual,"Romans 11:33, 36"
+after_pentecost:13,,date lt @fulfillment-14,,,,verse,Hebrews 4:12
 after_pentecost:14,,date lt @fulfillment-14,,,One-Year Series,ot,Genesis 4:(1–7) 8–16a
 after_pentecost:14,,date lt @fulfillment-14,,,One-Year Series,psalm,Psalm 142
 after_pentecost:14,,date lt @fulfillment-14,,,One-Year Series,epistle,1 John 4:7–11
 after_pentecost:14,,date lt @fulfillment-14,,,One-Year Series,gospel,Luke 10:25–37
+after_pentecost:14,,date lt @fulfillment-14,,,One-Year Series,introit,"Psalm 112:1, 7–8 (antiphon: Psalm 75:1)"
+after_pentecost:14,,date lt @fulfillment-14,,,One-Year Series,gradual,"Romans 11:33, 36"
+after_pentecost:14,,date lt @fulfillment-14,,,One-Year Series,verse,2 Timothy 1:10b
 after_pentecost:14,,date lt @fulfillment-14,A,,,ot,Exodus 6:2–8
 after_pentecost:14,,date lt @fulfillment-14,A,,,psalm,Psalm 138
 after_pentecost:14,,date lt @fulfillment-14,A,,,epistle,Romans 11:33–36
@@ -938,10 +1282,16 @@ after_pentecost:14,,date lt @fulfillment-14,C,,,ot,Isaiah 66:18–23
 after_pentecost:14,,date lt @fulfillment-14,C,,,psalm,Psalm 117
 after_pentecost:14,,date lt @fulfillment-14,C,,,epistle,Hebrews 12:18–24
 after_pentecost:14,,date lt @fulfillment-14,C,,,gospel,Luke 13:22–30
+after_pentecost:14,,date lt @fulfillment-14,,,,introit,Psalm 117 (antiphon: Psalm 96:6a; 115:18)
+after_pentecost:14,,date lt @fulfillment-14,,,,gradual,"Romans 11:33, 36"
+after_pentecost:14,,date lt @fulfillment-14,,,,verse,2 Timothy 1:10b
 after_pentecost:15,,date lt @fulfillment-14,,,One-Year Series,ot,Genesis 28:10–19a
 after_pentecost:15,,date lt @fulfillment-14,,,One-Year Series,psalm,Psalm 107:17–22
 after_pentecost:15,,date lt @fulfillment-14,,,One-Year Series,epistle,Romans 8:12–17
 after_pentecost:15,,date lt @fulfillment-14,,,One-Year Series,gospel,Luke 17:11–19
+after_pentecost:15,,date lt @fulfillment-14,,,One-Year Series,introit,Psalm 86:1–4 (antiphon: Psalm 84:9)
+after_pentecost:15,,date lt @fulfillment-14,,,One-Year Series,gradual,"Romans 11:33, 36"
+after_pentecost:15,,date lt @fulfillment-14,,,One-Year Series,verse,Jeremiah 15:16a
 after_pentecost:15,,date lt @fulfillment-14,A,,,ot,Jeremiah 15:15–21
 after_pentecost:15,,date lt @fulfillment-14,A,,,psalm,Psalm 119:105–112
 after_pentecost:15,,date lt @fulfillment-14,A,,,epistle,Romans 12:1–8
@@ -954,10 +1304,16 @@ after_pentecost:15,,date lt @fulfillment-14,C,,,ot,Proverbs 25:6–7
 after_pentecost:15,,date lt @fulfillment-14,C,,,psalm,Psalm 119:161–168
 after_pentecost:15,,date lt @fulfillment-14,C,,,epistle,Hebrews 13:1–8
 after_pentecost:15,,date lt @fulfillment-14,C,,,gospel,"Luke 14:1, 7–14"
+after_pentecost:15,,date lt @fulfillment-14,,,,introit,"Psalm 26:1–2, 6–7 (antiphon: Psalm 26:8)"
+after_pentecost:15,,date lt @fulfillment-14,,,,gradual,"Romans 11:33, 36"
+after_pentecost:15,,date lt @fulfillment-14,,,,verse,Jeremiah 15:16a
 after_pentecost:16,,date lt @fulfillment-14,,,One-Year Series,ot,1 Kings 17:8–16
 after_pentecost:16,,date lt @fulfillment-14,,,One-Year Series,psalm,Psalm 4
 after_pentecost:16,,date lt @fulfillment-14,,,One-Year Series,epistle,2 Corinthians 6:1–10
 after_pentecost:16,,date lt @fulfillment-14,,,One-Year Series,gospel,Matthew 6:25–33
+after_pentecost:16,,date lt @fulfillment-14,,,One-Year Series,introit,"Psalm 37:3–5, 39 (antiphon: Psalm 92:1)"
+after_pentecost:16,,date lt @fulfillment-14,,,One-Year Series,gradual,"Romans 11:33, 36"
+after_pentecost:16,,date lt @fulfillment-14,,,One-Year Series,verse,Philippians 4:4
 after_pentecost:16,,date lt @fulfillment-14,A,,,ot,Ezekiel 33:7–9
 after_pentecost:16,,date lt @fulfillment-14,A,,,psalm,Psalm 119:113–120
 after_pentecost:16,,date lt @fulfillment-14,A,,,epistle,Romans 13:1–10
@@ -970,10 +1326,16 @@ after_pentecost:16,,date lt @fulfillment-14,C,,,ot,Proverbs 9:8–12
 after_pentecost:16,,date lt @fulfillment-14,C,,,psalm,Psalm 119:169–176
 after_pentecost:16,,date lt @fulfillment-14,C,,,epistle,Philemon 1 (2–9) 10–21
 after_pentecost:16,,date lt @fulfillment-14,C,,,gospel,Luke 14:25–33
+after_pentecost:16,,date lt @fulfillment-14,,,,introit,"Psalm 37:3–5, 39 (antiphon: Psalm 92:1)"
+after_pentecost:16,,date lt @fulfillment-14,,,,gradual,"Romans 11:33, 36"
+after_pentecost:16,,date lt @fulfillment-14,,,,verse,Philippians 4:4
 after_pentecost:17,,date lt @fulfillment-14,,,One-Year Series,ot,1 Kings 17:17–24
 after_pentecost:17,,date lt @fulfillment-14,,,One-Year Series,psalm,Psalm 116:1–9
 after_pentecost:17,,date lt @fulfillment-14,,,One-Year Series,epistle,1 Corinthians 15:1–11
 after_pentecost:17,,date lt @fulfillment-14,,,One-Year Series,gospel,Luke 7:11–16 or John 11:17–27
+after_pentecost:17,,date lt @fulfillment-14,,,One-Year Series,introit,"Psalm 116:1–5, 7–9 (antiphon: Psalm 116:5)"
+after_pentecost:17,,date lt @fulfillment-14,,,One-Year Series,gradual,"Romans 11:33, 36"
+after_pentecost:17,,date lt @fulfillment-14,,,One-Year Series,verse,Romans 15:4
 after_pentecost:17,,date lt @fulfillment-14,A,,,ot,Genesis 50:15–21
 after_pentecost:17,,date lt @fulfillment-14,A,,,psalm,Psalm 103:1–13
 after_pentecost:17,,date lt @fulfillment-14,A,,,epistle,Romans 14:5–9
@@ -986,10 +1348,16 @@ after_pentecost:17,,date lt @fulfillment-14,C,,,ot,Exodus 32:7–14
 after_pentecost:17,,date lt @fulfillment-14,C,,,psalm,Psalm 51:1–17
 after_pentecost:17,,date lt @fulfillment-14,C,,,epistle,1 Timothy 1:12–17
 after_pentecost:17,,date lt @fulfillment-14,C,,,gospel,Luke 15:1–10
+after_pentecost:17,,date lt @fulfillment-14,,,,introit,"Psalm 116:1–5, 7–9 (antiphon: Psalm 116:5)"
+after_pentecost:17,,date lt @fulfillment-14,,,,gradual,"Romans 11:33, 36"
+after_pentecost:17,,date lt @fulfillment-14,,,,verse,Romans 15:4
 after_pentecost:18,,date lt @fulfillment-14,,,One-Year Series,ot,Genesis 8:18–22
 after_pentecost:18,,date lt @fulfillment-14,,,One-Year Series,psalm,Psalm 116:12–19
 after_pentecost:18,,date lt @fulfillment-14,,,One-Year Series,epistle,Galatians 3:26–28
 after_pentecost:18,,date lt @fulfillment-14,,,One-Year Series,gospel,Matthew 26:26–29 or Mark 14:22–25
+after_pentecost:18,,date lt @fulfillment-14,,,One-Year Series,introit,"Psalm 116:12–13, 15–17 (antiphon: Psalm 116:13)"
+after_pentecost:18,,date lt @fulfillment-14,,,One-Year Series,gradual,"Romans 11:33, 36"
+after_pentecost:18,,date lt @fulfillment-14,,,One-Year Series,verse,2 Corinthians 12:9
 after_pentecost:18,,date lt @fulfillment-14,A,,,ot,Isaiah 55:6–9
 after_pentecost:18,,date lt @fulfillment-14,A,,,psalm,Psalm 27:1–9
 after_pentecost:18,,date lt @fulfillment-14,A,,,epistle,Philippians 1:1–5 (6–11) 19–27
@@ -1002,10 +1370,16 @@ after_pentecost:18,,date lt @fulfillment-14,C,,,ot,Amos 8:4–7
 after_pentecost:18,,date lt @fulfillment-14,C,,,psalm,Psalm 119:33–40
 after_pentecost:18,,date lt @fulfillment-14,C,,,epistle,1 Timothy 2:1–8
 after_pentecost:18,,date lt @fulfillment-14,C,,,gospel,Luke 16:1–13
+after_pentecost:18,,date lt @fulfillment-14,,,,introit,"Psalm 54:1–2, 6–7 (antiphon: Psalm 54:4)"
+after_pentecost:18,,date lt @fulfillment-14,,,,gradual,"Romans 11:33, 36"
+after_pentecost:18,,date lt @fulfillment-14,,,,verse,2 Corinthians 12:9
 after_pentecost:19,,date lt @fulfillment-14,,,One-Year Series,ot,Deuteronomy 6:4–15
 after_pentecost:19,,date lt @fulfillment-14,,,One-Year Series,psalm,Psalm 103:1–14
 after_pentecost:19,,date lt @fulfillment-14,,,One-Year Series,epistle,Romans 13:1–10
 after_pentecost:19,,date lt @fulfillment-14,,,One-Year Series,gospel,Mark 12:28–34 or Matthew 22:34–40
+after_pentecost:19,,date lt @fulfillment-14,,,One-Year Series,introit,"Psalm 135:1–3, 13–14 (antiphon: Psalm 135:13)"
+after_pentecost:19,,date lt @fulfillment-14,,,One-Year Series,gradual,"Romans 11:33, 36"
+after_pentecost:19,,date lt @fulfillment-14,,,One-Year Series,verse,Philippians 2:10–11
 after_pentecost:19,,date lt @fulfillment-14,A,,,ot,"Ezekiel 18:1–4, 25–32"
 after_pentecost:19,,date lt @fulfillment-14,A,,,psalm,Psalm 25:1–10
 after_pentecost:19,,date lt @fulfillment-14,A,,,epistle,Philippians 2:1–5 (6–11)
@@ -1018,10 +1392,16 @@ after_pentecost:19,,date lt @fulfillment-14,C,,,ot,Amos 6:1–7
 after_pentecost:19,,date lt @fulfillment-14,C,,,psalm,Psalm 146
 after_pentecost:19,,date lt @fulfillment-14,C,,,epistle,1 Timothy 6:6–16
 after_pentecost:19,,date lt @fulfillment-14,C,,,gospel,Luke 16:19–31
+after_pentecost:19,,date lt @fulfillment-14,,,,introit,"Psalm 135:1–3, 13–14 (antiphon: Psalm 135:13)"
+after_pentecost:19,,date lt @fulfillment-14,,,,gradual,"Romans 11:33, 36"
+after_pentecost:19,,date lt @fulfillment-14,,,,verse,Philippians 2:10–11
 after_pentecost:20,,date lt @fulfillment-14,,,One-Year Series,ot,Exodus 34:4b–10
 after_pentecost:20,,date lt @fulfillment-14,,,One-Year Series,psalm,Psalm 32:1–7
 after_pentecost:20,,date lt @fulfillment-14,,,One-Year Series,epistle,Ephesians 4:22–30
 after_pentecost:20,,date lt @fulfillment-14,,,One-Year Series,gospel,Mark 2:1–12
+after_pentecost:20,,date lt @fulfillment-14,,,One-Year Series,introit,Psalm 32:1–5 (antiphon: Jeremiah 17:14)
+after_pentecost:20,,date lt @fulfillment-14,,,One-Year Series,gradual,Revelation 7:14; Psalm 84:5
+after_pentecost:20,,date lt @fulfillment-14,,,One-Year Series,verse,Hebrews 2:12
 after_pentecost:20,,date lt @fulfillment-14,A,,,ot,Isaiah 5:1–7
 after_pentecost:20,,date lt @fulfillment-14,A,,,psalm,Psalm 118:19–24
 after_pentecost:20,,date lt @fulfillment-14,A,,,epistle,Philippians 3:12–21
@@ -1034,10 +1414,16 @@ after_pentecost:20,,date lt @fulfillment-14,C,,,ot,Habakkuk 1:1–3; 2:1–4
 after_pentecost:20,,date lt @fulfillment-14,C,,,psalm,Psalm 62
 after_pentecost:20,,date lt @fulfillment-14,C,,,epistle,2 Timothy 1:3–14
 after_pentecost:20,,date lt @fulfillment-14,C,,,gospel,Luke 17:1–10
+after_pentecost:20,,date lt @fulfillment-14,,,,introit,"Psalm 128:1–4, 5b–6a (antiphon: Psalm 128:5a)"
+after_pentecost:20,,date lt @fulfillment-14,,,,gradual,Revelation 7:14; Psalm 84:5
+after_pentecost:20,,date lt @fulfillment-14,,,,verse,Hebrews 2:12
 after_pentecost:21,,date lt @fulfillment-14,,,One-Year Series,ot,Exodus 33:17–23
 after_pentecost:21,,date lt @fulfillment-14,,,One-Year Series,psalm,Psalm 34:1–8
 after_pentecost:21,,date lt @fulfillment-14,,,One-Year Series,epistle,Romans 10:9–17
 after_pentecost:21,,date lt @fulfillment-14,,,One-Year Series,gospel,Matthew 15:21–28
+after_pentecost:21,,date lt @fulfillment-14,,,One-Year Series,introit,"Psalm 34:1–4, 17 (antiphon: Psalm 48:1)"
+after_pentecost:21,,date lt @fulfillment-14,,,One-Year Series,gradual,Revelation 7:14; Psalm 84:5
+after_pentecost:21,,date lt @fulfillment-14,,,One-Year Series,verse,Isaiah 25:9b
 after_pentecost:21,,date lt @fulfillment-14,A,,,ot,Isaiah 25:6–9
 after_pentecost:21,,date lt @fulfillment-14,A,,,psalm,Psalm 23
 after_pentecost:21,,date lt @fulfillment-14,A,,,epistle,Philippians 4:4–13
@@ -1050,10 +1436,16 @@ after_pentecost:21,,date lt @fulfillment-14,C,,,ot,Ruth 1:1–19a
 after_pentecost:21,,date lt @fulfillment-14,C,,,psalm,Psalm 111
 after_pentecost:21,,date lt @fulfillment-14,C,,,epistle,2 Timothy 2:8–13
 after_pentecost:21,,date lt @fulfillment-14,C,,,gospel,Luke 17:11–19
+after_pentecost:21,,date lt @fulfillment-14,,,,introit,"Psalm 34:1–4, 17 (antiphon: Psalm 48:1)"
+after_pentecost:21,,date lt @fulfillment-14,,,,gradual,Revelation 7:14; Psalm 84:5
+after_pentecost:21,,date lt @fulfillment-14,,,,verse,Isaiah 25:9b
 after_pentecost:22,,date lt @fulfillment-14,,,One-Year Series,ot,"Joshua 24:1–2a, 14–18 (22–28)"
 after_pentecost:22,,date lt @fulfillment-14,,,One-Year Series,psalm,Psalm 119:1–8
 after_pentecost:22,,date lt @fulfillment-14,,,One-Year Series,epistle,Acts 4:23–31
 after_pentecost:22,,date lt @fulfillment-14,,,One-Year Series,gospel,Matthew 5:38–48
+after_pentecost:22,,date lt @fulfillment-14,,,One-Year Series,introit,"Psalm 121:1–4, 7–8 (antiphon: Psalm 121:5)"
+after_pentecost:22,,date lt @fulfillment-14,,,One-Year Series,gradual,Revelation 7:14; Psalm 84:5
+after_pentecost:22,,date lt @fulfillment-14,,,One-Year Series,verse,James 1:18
 after_pentecost:22,,date lt @fulfillment-14,A,,,ot,Isaiah 45:1–7
 after_pentecost:22,,date lt @fulfillment-14,A,,,psalm,Psalm 96
 after_pentecost:22,,date lt @fulfillment-14,A,,,epistle,1 Thessalonians 1:1–5a
@@ -1066,10 +1458,16 @@ after_pentecost:22,,date lt @fulfillment-14,C,,,ot,Genesis 32:22–30
 after_pentecost:22,,date lt @fulfillment-14,C,,,psalm,Psalm 121
 after_pentecost:22,,date lt @fulfillment-14,C,,,epistle,2 Timothy 3:14–4:5
 after_pentecost:22,,date lt @fulfillment-14,C,,,gospel,Luke 18:1–8a
+after_pentecost:22,,date lt @fulfillment-14,,,,introit,"Psalm 121:1–4, 7–8 (antiphon: Psalm 121:5)"
+after_pentecost:22,,date lt @fulfillment-14,,,,gradual,Revelation 7:14; Psalm 84:5
+after_pentecost:22,,date lt @fulfillment-14,,,,verse,James 1:18
 after_pentecost:23,,date lt @fulfillment-14,,,One-Year Series,ot,Micah 6:6–8
 after_pentecost:23,,date lt @fulfillment-14,,,One-Year Series,psalm,Psalm 51:10–17
 after_pentecost:23,,date lt @fulfillment-14,,,One-Year Series,epistle,Acts 6:1–7
 after_pentecost:23,,date lt @fulfillment-14,,,One-Year Series,gospel,Mark 12:41–44
+after_pentecost:23,,date lt @fulfillment-14,,,One-Year Series,introit,Psalm 1:1–3 (antiphon: Psalm 1:6)
+after_pentecost:23,,date lt @fulfillment-14,,,One-Year Series,gradual,Revelation 7:14; Psalm 84:5
+after_pentecost:23,,date lt @fulfillment-14,,,One-Year Series,verse,2 Timothy 4:18
 after_pentecost:23,,date lt @fulfillment-14,A,,,ot,"Leviticus 19:1–2, 15–18"
 after_pentecost:23,,date lt @fulfillment-14,A,,,psalm,Psalm 1
 after_pentecost:23,,date lt @fulfillment-14,A,,,epistle,1 Thessalonians 1:5b–10
@@ -1082,10 +1480,16 @@ after_pentecost:23,,date lt @fulfillment-14,C,,,ot,Deuteronomy 10:12–22
 after_pentecost:23,,date lt @fulfillment-14,C,,,psalm,Psalm 34
 after_pentecost:23,,date lt @fulfillment-14,C,,,epistle,"2 Timothy 4:6–8, 16–18"
 after_pentecost:23,,date lt @fulfillment-14,C,,,gospel,Luke 18:9–14
+after_pentecost:23,,date lt @fulfillment-14,,,,introit,Psalm 1:1–3 (antiphon: Psalm 1:6)
+after_pentecost:23,,date lt @fulfillment-14,,,,gradual,Revelation 7:14; Psalm 84:5
+after_pentecost:23,,date lt @fulfillment-14,,,,verse,2 Timothy 4:18
 after_pentecost:24,,date lt @fulfillment-14,,,One-Year Series,ot,"Exodus 14:10, 26–31"
 after_pentecost:24,,date lt @fulfillment-14,,,One-Year Series,psalm,Psalm 46
 after_pentecost:24,,date lt @fulfillment-14,,,One-Year Series,epistle,Colossians 1:9–14 (15–23)
 after_pentecost:24,,date lt @fulfillment-14,,,One-Year Series,gospel,Mark 4:35–41
+after_pentecost:24,,date lt @fulfillment-14,,,One-Year Series,introit,"Psalm 89:1, 11, 13–14, 18 (antiphon: Psalm 89:9)"
+after_pentecost:24,,date lt @fulfillment-14,,,One-Year Series,gradual,Revelation 7:14; Psalm 84:5
+after_pentecost:24,,date lt @fulfillment-14,,,One-Year Series,verse,Revelation 22:20b
 after_pentecost:24,,date lt @fulfillment-14,A,,,ot,Amos 5:18–24
 after_pentecost:24,,date lt @fulfillment-14,A,,,psalm,Psalm 84:1–7
 after_pentecost:24,,date lt @fulfillment-14,A,,,epistle,1 Thessalonians 4:13–14 (15–18)
@@ -1098,10 +1502,16 @@ after_pentecost:24,,date lt @fulfillment-14,C,,,ot,Exodus 34:5–9
 after_pentecost:24,,date lt @fulfillment-14,C,,,psalm,Psalm 119:145–152
 after_pentecost:24,,date lt @fulfillment-14,C,,,epistle,"2 Thessalonians 1:1–5, 11–12"
 after_pentecost:24,,date lt @fulfillment-14,C,,,gospel,Luke 19:1–10
+after_pentecost:24,,date lt @fulfillment-14,,,,introit,"Psalm 119:1–2, 10–12, 16 (antiphon: Psalm 119:25)"
+after_pentecost:24,,date lt @fulfillment-14,,,,gradual,Revelation 7:14; Psalm 84:5
+after_pentecost:24,,date lt @fulfillment-14,,,,verse,Revelation 22:20b
 after_pentecost:25,,date lt @fulfillment-14,,,One-Year Series,ot,Ezekiel 33:10–16
 after_pentecost:25,,date lt @fulfillment-14,,,One-Year Series,psalm,Psalm 2
 after_pentecost:25,,date lt @fulfillment-14,,,One-Year Series,epistle,Galatians 1:6–9
 after_pentecost:25,,date lt @fulfillment-14,,,One-Year Series,gospel,Matthew 13:44–52
+after_pentecost:25,,date lt @fulfillment-14,,,One-Year Series,introit,Psalm 105:1–4 (antiphon: Psalm 34:4)
+after_pentecost:25,,date lt @fulfillment-14,,,One-Year Series,gradual,Revelation 7:14; Psalm 84:5
+after_pentecost:25,,date lt @fulfillment-14,,,One-Year Series,verse,2 Peter 3:18a
 after_pentecost:25,,date lt @fulfillment-14,A,,,ot,"Hosea 11:1–4, 8–9"
 after_pentecost:25,,date lt @fulfillment-14,A,,,psalm,Psalm 90:13–17
 after_pentecost:25,,date lt @fulfillment-14,A,,,epistle,1 Thessalonians 5:1–11
@@ -1114,10 +1524,16 @@ after_pentecost:25,,date lt @fulfillment-14,C,,,ot,1 Chronicles 29:10–13
 after_pentecost:25,,date lt @fulfillment-14,C,,,psalm,Psalm 148
 after_pentecost:25,,date lt @fulfillment-14,C,,,epistle,2 Thessalonians 2:13–3:5
 after_pentecost:25,,date lt @fulfillment-14,C,,,gospel,Luke 20:27–38
+after_pentecost:25,,date lt @fulfillment-14,,,,introit,"Psalm 107:1–2, 41–42 (antiphon: Psalm 107:8)"
+after_pentecost:25,,date lt @fulfillment-14,,,,gradual,Revelation 7:14; Psalm 84:5
+after_pentecost:25,,date lt @fulfillment-14,,,,verse,2 Peter 3:18a
 fulfillment,-14,,,,One-Year Series,ot,Exodus 32:1–6 (7–14) 15–20
 fulfillment,-14,,,,One-Year Series,psalm,Psalm 114
 fulfillment,-14,,,,One-Year Series,epistle,Romans 14:7–11
 fulfillment,-14,,,,One-Year Series,gospel,Matthew 24:15–28 or Luke 17:20–24 (25–30)
+fulfillment,-14,,,,One-Year Series,introit,"Psalm 85:1–4, 7 (antiphon: Matthew 24:13)"
+fulfillment,-14,,,,One-Year Series,gradual,Revelation 7:14; Psalm 84:5
+fulfillment,-14,,,,One-Year Series,verse,Matthew 24:42
 fulfillment,-14,,A,,,ot,"Job 14:1–6 or Malachi 2:1–2, 4–10"
 fulfillment,-14,,A,,,psalm,Psalm 90:1–12
 fulfillment,-14,,A,,,epistle,1 Thessalonians 3:11–13 or 1 Thessalonians 2:8–13
@@ -1130,10 +1546,16 @@ fulfillment,-14,,C,,,ot,Exodus 32:15–20 or Malachi 4:1–2a
 fulfillment,-14,,C,,,psalm,Psalm 98
 fulfillment,-14,,C,,,epistle,2 Thessalonians 3:1–5 or 2 Thessalonians 3:6–13
 fulfillment,-14,,C,,,gospel,Luke 17:20–30 or Luke 21:5–19
+fulfillment,-14,,,,,introit,"Psalm 85:1–4, 7 (antiphon: Matthew 24:13)"
+fulfillment,-14,,,,,gradual,Revelation 7:14; Psalm 84:5
+fulfillment,-14,,,,,verse,Matthew 24:42
 fulfillment,-7,,,,One-Year Series,ot,Jeremiah 8:4–7
 fulfillment,-7,,,,One-Year Series,psalm,Psalm 143:1–10
 fulfillment,-7,,,,One-Year Series,epistle,Romans 8:18–23 (24–25)
 fulfillment,-7,,,,One-Year Series,gospel,Matthew 25:31–46
+fulfillment,-7,,,,One-Year Series,introit,"Psalm 143:1, 6–7, 9, 11 (antiphon: Psalm 130:4)"
+fulfillment,-7,,,,One-Year Series,gradual,Revelation 7:14; Psalm 84:5
+fulfillment,-7,,,,One-Year Series,verse,Luke 21:36
 fulfillment,-7,,A,,,ot,Jeremiah 25:30–32 or Jeremiah 26:1–6
 fulfillment,-7,,A,,,psalm,Psalm 105:1–7
 fulfillment,-7,,A,,,epistle,1 Thessalonians 1:3–10 or 1 Thessalonians 3:7–13
@@ -1146,10 +1568,16 @@ fulfillment,-7,,C,,,ot,Jeremiah 8:4–7 or Isaiah 52:1–6
 fulfillment,-7,,C,,,psalm,Psalm 92:1–8
 fulfillment,-7,,C,,,epistle,2 Corinthians 5:1–10 or 1 Corinthians 15:54–58
 fulfillment,-7,,C,,,gospel,Luke 19:11–27
+fulfillment,-7,,,,,introit,"Psalm 143:1, 6–7, 9, 11 (antiphon: Psalm 130:4)"
+fulfillment,-7,,,,,gradual,Revelation 7:14; Psalm 84:5
+fulfillment,-7,,,,,verse,Luke 21:36
 fulfillment,,,,,One-Year Series,ot,Isaiah 65:17–25
 fulfillment,,,,,One-Year Series,psalm,Psalm 130
 fulfillment,,,,,One-Year Series,epistle,"2 Peter 3:3–4, 8–10a, 13 or Revelation 21:1–7"
 fulfillment,,,,,One-Year Series,gospel,Matthew 25:1–13
+fulfillment,,,,,One-Year Series,introit,"Psalm 39:4–5, 7–8, 12a (antiphon: 2 Peter 3:13b)"
+fulfillment,,,,,One-Year Series,gradual,Revelation 7:14; Psalm 84:5
+fulfillment,,,,,One-Year Series,verse,Revelation 22:13
 fulfillment,,,A,,,ot,"Isaiah 65:17–25 or Ezekiel 34:11–16, 23–24"
 fulfillment,,,A,,,psalm,Psalm 130 or Psalm 100
 fulfillment,,,A,,,epistle,"2 Peter 3:3–4, 8–10a, 13 or 1 Corinthians 15:20–28"
@@ -1162,266 +1590,464 @@ fulfillment,,,C,,,ot,Malachi 3:14–18 or Jeremiah 23:2–6
 fulfillment,,,C,,,psalm,Psalm 130
 fulfillment,,,C,,,epistle,Revelation 22:6–13 or Colossians 1:13–20
 fulfillment,,,C,,,gospel,Luke 12:42–48 or Luke 23:35–43
+fulfillment,,,,,,introit,"Psalm 39:4–5, 7–8, 12a (antiphon: 2 Peter 3:13b)"
+fulfillment,,,,,,gradual,Revelation 7:14; Psalm 84:5
+fulfillment,,,,,,verse,Revelation 22:13
 11-30,,,,,"St. Andrew, Apostle (One-Year Series)",ot,Deuteronomy 30:11–14
 11-30,,,,,"St. Andrew, Apostle (One-Year Series)",psalm,Psalm 139:1–10
 11-30,,,,,"St. Andrew, Apostle (One-Year Series)",epistle,Romans 10:8–18
 11-30,,,,,"St. Andrew, Apostle (One-Year Series)",gospel,Matthew 4:18–22
+11-30,,,,,"St. Andrew, Apostle (One-Year Series)",introit,"Psalm 89:1, 5 (antiphon: Psalm 119:46)"
+11-30,,,,,"St. Andrew, Apostle (One-Year Series)",gradual,"Psalm 145:10, 13b"
+11-30,,,,,"St. Andrew, Apostle (One-Year Series)",verse,John 15:16a
 11-30,,,,,"St. Andrew, Apostle",ot,Ezekiel 3:16–21
 11-30,,,,,"St. Andrew, Apostle",psalm,Psalm 19:1–6
 11-30,,,,,"St. Andrew, Apostle",epistle,Romans 10:10–18
 11-30,,,,,"St. Andrew, Apostle",gospel,John 1:35–42
+11-30,,,,,"St. Andrew, Apostle",introit,"Psalm 89:1, 5 (antiphon: Psalm 119:46)"
+11-30,,,,,"St. Andrew, Apostle",gradual,"Psalm 145:10, 13b"
+11-30,,,,,"St. Andrew, Apostle",verse,John 15:16a
 12-21,,,,,"St. Thomas, Apostle (One-Year Series)",ot,Habakkuk 2:1–4
 12-21,,,,,"St. Thomas, Apostle (One-Year Series)",psalm,"Psalm 139:1–4, 17–18, 23–24"
 12-21,,,,,"St. Thomas, Apostle (One-Year Series)",epistle,Ephesians 1:3–6
 12-21,,,,,"St. Thomas, Apostle (One-Year Series)",gospel,John 20:24–31
+12-21,,,,,"St. Thomas, Apostle (One-Year Series)",introit,"Psalm 89:1, 5 (antiphon: Psalm 119:46)"
+12-21,,,,,"St. Thomas, Apostle (One-Year Series)",gradual,"Psalm 145:10, 13b"
+12-21,,,,,"St. Thomas, Apostle (One-Year Series)",verse,John 15:16a
 12-21,,,,,"St. Thomas, Apostle",ot,Judges 6:36–40
 12-21,,,,,"St. Thomas, Apostle",psalm,"Psalm 136:1–4, 23–26"
 12-21,,,,,"St. Thomas, Apostle",epistle,Ephesians 4:11–16
 12-21,,,,,"St. Thomas, Apostle",gospel,John 14:1–7
+12-21,,,,,"St. Thomas, Apostle",introit,"Psalm 89:1, 5 (antiphon: Psalm 119:46)"
+12-21,,,,,"St. Thomas, Apostle",gradual,"Psalm 145:10, 13b"
+12-21,,,,,"St. Thomas, Apostle",verse,John 15:16a
 01-18,,,,,The Confession of St. Peter (One-Year Series),ot,"Acts 2:22–24, 32–33"
 01-18,,,,,The Confession of St. Peter (One-Year Series),psalm,Psalm 23
 01-18,,,,,The Confession of St. Peter (One-Year Series),epistle,1 Peter 1:3–9
 01-18,,,,,The Confession of St. Peter (One-Year Series),gospel,Matthew 16:13–19
+01-18,,,,,The Confession of St. Peter (One-Year Series),introit,"Psalm 89:1, 5 (antiphon: Psalm 119:46)"
+01-18,,,,,The Confession of St. Peter (One-Year Series),gradual,"Psalm 145:10, 13b"
+01-18,,,,,The Confession of St. Peter (One-Year Series),verse,John 15:16a
 01-18,,,,,The Confession of St. Peter,ot,Acts 4:8–13
 01-18,,,,,The Confession of St. Peter,psalm,"Psalm 18:1–7, 16–19"
 01-18,,,,,The Confession of St. Peter,epistle,1 Corinthians 10:1–5
 01-18,,,,,The Confession of St. Peter,gospel,Matthew 16:13–19
+01-18,,,,,The Confession of St. Peter,introit,"Psalm 89:1, 5 (antiphon: Psalm 119:46)"
+01-18,,,,,The Confession of St. Peter,gradual,"Psalm 145:10, 13b"
+01-18,,,,,The Confession of St. Peter,verse,John 15:16a
 01-25,,,,,The Conversion of St. Paul (One-Year Series),ot,Jeremiah 1:4–10
 01-25,,,,,The Conversion of St. Paul (One-Year Series),psalm,Psalm 67
 01-25,,,,,The Conversion of St. Paul (One-Year Series),epistle,Acts 9:1–22
 01-25,,,,,The Conversion of St. Paul (One-Year Series),gospel,Matthew 19:27–30
+01-25,,,,,The Conversion of St. Paul (One-Year Series),introit,"Psalm 89:1, 5 (antiphon: Psalm 119:46)"
+01-25,,,,,The Conversion of St. Paul (One-Year Series),gradual,"Psalm 145:10, 13b"
+01-25,,,,,The Conversion of St. Paul (One-Year Series),verse,John 15:16a
 01-25,,,,,The Conversion of St. Paul,ot,Acts 9:1–22
 01-25,,,,,The Conversion of St. Paul,psalm,Psalm 67
 01-25,,,,,The Conversion of St. Paul,epistle,Galatians 1:11–24
 01-25,,,,,The Conversion of St. Paul,gospel,Luke 21:10–19
+01-25,,,,,The Conversion of St. Paul,introit,"Psalm 89:1, 5 (antiphon: Psalm 119:46)"
+01-25,,,,,The Conversion of St. Paul,gradual,"Psalm 145:10, 13b"
+01-25,,,,,The Conversion of St. Paul,verse,John 15:16a
 02-24,,,,,"St. Matthias, Apostle (One-Year Series)",ot,Acts 1:15–26
 02-24,,,,,"St. Matthias, Apostle (One-Year Series)",psalm,Psalm 16
 02-24,,,,,"St. Matthias, Apostle (One-Year Series)",epistle,1 John 2:15–17
 02-24,,,,,"St. Matthias, Apostle (One-Year Series)",gospel,Matthew 11:25–30
+02-24,,,,,"St. Matthias, Apostle (One-Year Series)",introit,"Psalm 89:1, 5 (antiphon: Psalm 119:46)"
+02-24,,,,,"St. Matthias, Apostle (One-Year Series)",gradual,"Psalm 145:10, 13b"
+02-24,,,,,"St. Matthias, Apostle (One-Year Series)",verse,John 15:16a
 02-24,,,,,"St. Matthias, Apostle",ot,Isaiah 66:1–2
 02-24,,,,,"St. Matthias, Apostle",psalm,Psalm 133
 02-24,,,,,"St. Matthias, Apostle",epistle,Acts 1:15–26
 02-24,,,,,"St. Matthias, Apostle",gospel,Luke 6:12–16
+02-24,,,,,"St. Matthias, Apostle",introit,"Psalm 89:1, 5 (antiphon: Psalm 119:46)"
+02-24,,,,,"St. Matthias, Apostle",gradual,"Psalm 145:10, 13b"
+02-24,,,,,"St. Matthias, Apostle",verse,John 15:16a
 05-01,,,,,"St. Philip and St. James, Apostles (One-Year Series)",ot,Malachi 3:16–18
 05-01,,,,,"St. Philip and St. James, Apostles (One-Year Series)",psalm,Psalm 25:1–10
 05-01,,,,,"St. Philip and St. James, Apostles (One-Year Series)",epistle,Ephesians 2:19–22
 05-01,,,,,"St. Philip and St. James, Apostles (One-Year Series)",gospel,John 14:1–14
+05-01,,,,,"St. Philip and St. James, Apostles (One-Year Series)",introit,"Psalm 89:1, 5 (antiphon: Psalm 119:46)"
+05-01,,,,,"St. Philip and St. James, Apostles (One-Year Series)",gradual,"Psalm 145:10, 13b"
+05-01,,,,,"St. Philip and St. James, Apostles (One-Year Series)",verse,John 15:16a
 05-01,,,,,"St. Philip and St. James, Apostles",ot,Isaiah 30:18–21
 05-01,,,,,"St. Philip and St. James, Apostles",psalm,Psalm 36:5–10
 05-01,,,,,"St. Philip and St. James, Apostles",epistle,2 Corinthians 4:1–6
 05-01,,,,,"St. Philip and St. James, Apostles",gospel,John 14:8–14
+05-01,,,,,"St. Philip and St. James, Apostles",introit,"Psalm 89:1, 5 (antiphon: Psalm 119:46)"
+05-01,,,,,"St. Philip and St. James, Apostles",gradual,"Psalm 145:10, 13b"
+05-01,,,,,"St. Philip and St. James, Apostles",verse,John 15:16a
 06-11,,,,,"St. Barnabas, Apostle (One-Year Series)",ot,Isaiah 60:1–5
 06-11,,,,,"St. Barnabas, Apostle (One-Year Series)",psalm,Psalm 67
 06-11,,,,,"St. Barnabas, Apostle (One-Year Series)",epistle,Acts 11:19–30; 13:1–3
 06-11,,,,,"St. Barnabas, Apostle (One-Year Series)",gospel,Mark 6:7–13
+06-11,,,,,"St. Barnabas, Apostle (One-Year Series)",introit,"Psalm 89:1, 5 (antiphon: Psalm 119:46)"
+06-11,,,,,"St. Barnabas, Apostle (One-Year Series)",gradual,"Psalm 145:10, 13b"
+06-11,,,,,"St. Barnabas, Apostle (One-Year Series)",verse,John 15:16a
 06-11,,,,,"St. Barnabas, Apostle",ot,Isaiah 42:5–12
 06-11,,,,,"St. Barnabas, Apostle",psalm,Psalm 135:1–7
 06-11,,,,,"St. Barnabas, Apostle",epistle,Acts 11:19–30; 13:1–3
 06-11,,,,,"St. Barnabas, Apostle",gospel,Matthew 10:5–16
+06-11,,,,,"St. Barnabas, Apostle",introit,"Psalm 89:1, 5 (antiphon: Psalm 119:46)"
+06-11,,,,,"St. Barnabas, Apostle",gradual,"Psalm 145:10, 13b"
+06-11,,,,,"St. Barnabas, Apostle",verse,John 15:16a
 06-29,,,,,"St. Peter and St. Paul, Apostles (One-Year Series)",ot,Ezekiel 34:7–16
 06-29,,,,,"St. Peter and St. Paul, Apostles (One-Year Series)",psalm,Psalm 46
 06-29,,,,,"St. Peter and St. Paul, Apostles (One-Year Series)",epistle,Acts 12:1–11
 06-29,,,,,"St. Peter and St. Paul, Apostles (One-Year Series)",gospel,Matthew 16:13–20
+06-29,,,,,"St. Peter and St. Paul, Apostles (One-Year Series)",introit,"Psalm 89:1, 5 (antiphon: Psalm 119:46)"
+06-29,,,,,"St. Peter and St. Paul, Apostles (One-Year Series)",gradual,"Psalm 145:10, 13b"
+06-29,,,,,"St. Peter and St. Paul, Apostles (One-Year Series)",verse,John 15:16a
 06-29,,,,,"St. Peter and St. Paul, Apostles",ot,Ezekiel 34:11–16
 06-29,,,,,"St. Peter and St. Paul, Apostles",psalm,Psalm 18:25–32
 06-29,,,,,"St. Peter and St. Paul, Apostles",epistle,1 Corinthians 3:16–23
 06-29,,,,,"St. Peter and St. Paul, Apostles",gospel,Mark 8:27–35
+06-29,,,,,"St. Peter and St. Paul, Apostles",introit,"Psalm 89:1, 5 (antiphon: Psalm 119:46)"
+06-29,,,,,"St. Peter and St. Paul, Apostles",gradual,"Psalm 145:10, 13b"
+06-29,,,,,"St. Peter and St. Paul, Apostles",verse,John 15:16a
 07-25,,,,,"St. James the Elder, Apostle (One-Year Series)",ot,1 Kings 19:9–18
 07-25,,,,,"St. James the Elder, Apostle (One-Year Series)",psalm,Psalm 16
 07-25,,,,,"St. James the Elder, Apostle (One-Year Series)",epistle,Romans 8:28–39
 07-25,,,,,"St. James the Elder, Apostle (One-Year Series)",gospel,Matthew 20:20–28
+07-25,,,,,"St. James the Elder, Apostle (One-Year Series)",introit,"Psalm 89:1, 5 (antiphon: Psalm 119:46)"
+07-25,,,,,"St. James the Elder, Apostle (One-Year Series)",gradual,"Psalm 145:10, 13b"
+07-25,,,,,"St. James the Elder, Apostle (One-Year Series)",verse,John 15:16a
 07-25,,,,,"St. James the Elder, Apostle",ot,1 Kings 19:9–18
 07-25,,,,,"St. James the Elder, Apostle",psalm,Psalm 103:19–22
 07-25,,,,,"St. James the Elder, Apostle",epistle,Acts 11:27–12:3a
 07-25,,,,,"St. James the Elder, Apostle",gospel,Mark 10:35–45
+07-25,,,,,"St. James the Elder, Apostle",introit,"Psalm 89:1, 5 (antiphon: Psalm 119:46)"
+07-25,,,,,"St. James the Elder, Apostle",gradual,"Psalm 145:10, 13b"
+07-25,,,,,"St. James the Elder, Apostle",verse,John 15:16a
 08-24,,,,,"St. Bartholomew, Apostle (One-Year Series)",ot,Proverbs 3:1–7
 08-24,,,,,"St. Bartholomew, Apostle (One-Year Series)",psalm,Psalm 121
 08-24,,,,,"St. Bartholomew, Apostle (One-Year Series)",epistle,2 Corinthians 4:7–10
 08-24,,,,,"St. Bartholomew, Apostle (One-Year Series)",gospel,Luke 22:24–30
+08-24,,,,,"St. Bartholomew, Apostle (One-Year Series)",introit,"Psalm 89:1, 5 (antiphon: Psalm 119:46)"
+08-24,,,,,"St. Bartholomew, Apostle (One-Year Series)",gradual,"Psalm 145:10, 13b"
+08-24,,,,,"St. Bartholomew, Apostle (One-Year Series)",verse,John 15:16a
 08-24,,,,,"St. Bartholomew, Apostle",ot,Exodus 19:1–6
 08-24,,,,,"St. Bartholomew, Apostle",psalm,Psalm 121
 08-24,,,,,"St. Bartholomew, Apostle",epistle,1 Corinthians 12:27–31a
 08-24,,,,,"St. Bartholomew, Apostle",gospel,John 1:43–51
+08-24,,,,,"St. Bartholomew, Apostle",introit,"Psalm 89:1, 5 (antiphon: Psalm 119:46)"
+08-24,,,,,"St. Bartholomew, Apostle",gradual,"Psalm 145:10, 13b"
+08-24,,,,,"St. Bartholomew, Apostle",verse,John 15:16a
 10-28,,,,,"St. Simon and St. Jude, Apostles (One-Year Series)",ot,Deuteronomy 32:1–4
 10-28,,,,,"St. Simon and St. Jude, Apostles (One-Year Series)",psalm,Psalm 119:89–96
 10-28,,,,,"St. Simon and St. Jude, Apostles (One-Year Series)",epistle,1 Peter 1:3–9
 10-28,,,,,"St. Simon and St. Jude, Apostles (One-Year Series)",gospel,John 15:17–21
+10-28,,,,,"St. Simon and St. Jude, Apostles (One-Year Series)",introit,"Psalm 89:1, 5 (antiphon: Psalm 119:46)"
+10-28,,,,,"St. Simon and St. Jude, Apostles (One-Year Series)",gradual,"Psalm 145:10, 13b"
+10-28,,,,,"St. Simon and St. Jude, Apostles (One-Year Series)",verse,John 15:16a
 10-28,,,,,"St. Simon and St. Jude, Apostles",ot,Jeremiah 26:(1–6) 7–16
 10-28,,,,,"St. Simon and St. Jude, Apostles",psalm,Psalm 119:73–80
 10-28,,,,,"St. Simon and St. Jude, Apostles",epistle,1 John 4:1–6
 10-28,,,,,"St. Simon and St. Jude, Apostles",gospel,John 14:21–27
+10-28,,,,,"St. Simon and St. Jude, Apostles",introit,"Psalm 89:1, 5 (antiphon: Psalm 119:46)"
+10-28,,,,,"St. Simon and St. Jude, Apostles",gradual,"Psalm 145:10, 13b"
+10-28,,,,,"St. Simon and St. Jude, Apostles",verse,John 15:16a
 12-27,,,,,"St. John, Apostle and Evangelist (One-Year Series)",ot,Hosea 11:1–4
 12-27,,,,,"St. John, Apostle and Evangelist (One-Year Series)",psalm,"Psalm 92:1–4, 12–15"
 12-27,,,,,"St. John, Apostle and Evangelist (One-Year Series)",epistle,1 John 1:1–10
 12-27,,,,,"St. John, Apostle and Evangelist (One-Year Series)",gospel,John 21:20–24
+12-27,,,,,"St. John, Apostle and Evangelist (One-Year Series)",introit,"Psalm 92:1–2, 4a, 5a (antiphon: John 15:5)"
+12-27,,,,,"St. John, Apostle and Evangelist (One-Year Series)",gradual,"Psalm 112:1, 3"
+12-27,,,,,"St. John, Apostle and Evangelist (One-Year Series)",verse,Psalm 71:15a
 12-27,,,,,"St. John, Apostle and Evangelist",ot,"Genesis 1:1–5, 26–31"
 12-27,,,,,"St. John, Apostle and Evangelist",psalm,Psalm 116:12–19
 12-27,,,,,"St. John, Apostle and Evangelist",epistle,1 John 1:1–2:2
 12-27,,,,,"St. John, Apostle and Evangelist",gospel,John 21:20–25
+12-27,,,,,"St. John, Apostle and Evangelist",introit,"Psalm 92:1–2, 4a, 5a (antiphon: John 15:5)"
+12-27,,,,,"St. John, Apostle and Evangelist",gradual,"Psalm 112:1, 3"
+12-27,,,,,"St. John, Apostle and Evangelist",verse,Psalm 71:15a
 04-25,,,,,"St. Mark, Evangelist (One-Year Series)",ot,Isaiah 55:1–5
 04-25,,,,,"St. Mark, Evangelist (One-Year Series)",psalm,Psalm 146
 04-25,,,,,"St. Mark, Evangelist (One-Year Series)",epistle,Ephesians 4:7–16
 04-25,,,,,"St. Mark, Evangelist (One-Year Series)",gospel,Luke 10:1–9
+04-25,,,,,"St. Mark, Evangelist (One-Year Series)",introit,"Psalm 92:1–2, 4a, 5a (antiphon: John 15:5)"
+04-25,,,,,"St. Mark, Evangelist (One-Year Series)",gradual,"Psalm 112:1, 3"
+04-25,,,,,"St. Mark, Evangelist (One-Year Series)",verse,Psalm 71:15a
 04-25,,,,,"St. Mark, Evangelist",ot,Isaiah 52:7–10
 04-25,,,,,"St. Mark, Evangelist",psalm,Psalm 146
 04-25,,,,,"St. Mark, Evangelist",epistle,"2 Timothy 4:6–11, 18"
 04-25,,,,,"St. Mark, Evangelist",gospel,Mark 1:1–15
+04-25,,,,,"St. Mark, Evangelist",introit,"Psalm 92:1–2, 4a, 5a (antiphon: John 15:5)"
+04-25,,,,,"St. Mark, Evangelist",gradual,"Psalm 112:1, 3"
+04-25,,,,,"St. Mark, Evangelist",verse,Psalm 71:15a
 09-21,,,,,"St. Matthew, Apostle and Evangelist (One-Year Series)",ot,Proverbs 3:1–6
 09-21,,,,,"St. Matthew, Apostle and Evangelist (One-Year Series)",psalm,Psalm 119:33–40
 09-21,,,,,"St. Matthew, Apostle and Evangelist (One-Year Series)",epistle,Ephesians 4:7–16
 09-21,,,,,"St. Matthew, Apostle and Evangelist (One-Year Series)",gospel,Matthew 9:9–13
+09-21,,,,,"St. Matthew, Apostle and Evangelist (One-Year Series)",introit,"Psalm 92:1–2, 4a, 5a (antiphon: John 15:5)"
+09-21,,,,,"St. Matthew, Apostle and Evangelist (One-Year Series)",gradual,"Psalm 112:1, 3"
+09-21,,,,,"St. Matthew, Apostle and Evangelist (One-Year Series)",verse,Psalm 71:15a
 09-21,,,,,"St. Matthew, Apostle and Evangelist",ot,Ezekiel 2:8–3:11
 09-21,,,,,"St. Matthew, Apostle and Evangelist",psalm,Psalm 119:33–40
 09-21,,,,,"St. Matthew, Apostle and Evangelist",epistle,Ephesians 2:4–10
 09-21,,,,,"St. Matthew, Apostle and Evangelist",gospel,Matthew 9:9–13
+09-21,,,,,"St. Matthew, Apostle and Evangelist",introit,"Psalm 92:1–2, 4a, 5a (antiphon: John 15:5)"
+09-21,,,,,"St. Matthew, Apostle and Evangelist",gradual,"Psalm 112:1, 3"
+09-21,,,,,"St. Matthew, Apostle and Evangelist",verse,Psalm 71:15a
 10-18,,,,,"St. Luke, Evangelist (One-Year Series)",ot,Isaiah 35:5–8
 10-18,,,,,"St. Luke, Evangelist (One-Year Series)",psalm,Psalm 147:1–7
 10-18,,,,,"St. Luke, Evangelist (One-Year Series)",epistle,2 Timothy 4:5–15
 10-18,,,,,"St. Luke, Evangelist (One-Year Series)",gospel,Luke 10:1–9
+10-18,,,,,"St. Luke, Evangelist (One-Year Series)",introit,"Psalm 92:1–2, 4a, 5a (antiphon: John 15:5)"
+10-18,,,,,"St. Luke, Evangelist (One-Year Series)",gradual,"Psalm 112:1, 3"
+10-18,,,,,"St. Luke, Evangelist (One-Year Series)",verse,Psalm 71:15a
 10-18,,,,,"St. Luke, Evangelist",ot,Isaiah 43:8–13 or Isaiah 35:5–8
 10-18,,,,,"St. Luke, Evangelist",psalm,Psalm 138
 10-18,,,,,"St. Luke, Evangelist",epistle,2 Timothy 4:5–11
 10-18,,,,,"St. Luke, Evangelist",gospel,Luke 1:1–4; 24:44–53
+10-18,,,,,"St. Luke, Evangelist",introit,"Psalm 92:1–2, 4a, 5a (antiphon: John 15:5)"
+10-18,,,,,"St. Luke, Evangelist",gradual,"Psalm 112:1, 3"
+10-18,,,,,"St. Luke, Evangelist",verse,Psalm 71:15a
 12-31,,,,,New Year's Eve (Eve of the Name of Jesus) (One-Year Series),ot,Isaiah 51:1–6
 12-31,,,,,New Year's Eve (Eve of the Name of Jesus) (One-Year Series),psalm,Psalm 8
 12-31,,,,,New Year's Eve (Eve of the Name of Jesus) (One-Year Series),epistle,Romans 8:31–39
 12-31,,,,,New Year's Eve (Eve of the Name of Jesus) (One-Year Series),gospel,Matthew 1:18–21
+12-31,,,,,New Year's Eve (Eve of the Name of Jesus) (One-Year Series),introit,Psalm 98:1–3 (antiphon: Psalm 124:8)
+12-31,,,,,New Year's Eve (Eve of the Name of Jesus) (One-Year Series),gradual,"Psalm 98:3b, 4a, 2"
+12-31,,,,,New Year's Eve (Eve of the Name of Jesus) (One-Year Series),verse,Psalm 95:6
 01-01,,,,,New Year's Day (the Circumcision of Our Lord) (One-Year Series),ot,Genesis 17:1–4
 01-01,,,,,New Year's Day (the Circumcision of Our Lord) (One-Year Series),psalm,Psalm 116
 01-01,,,,,New Year's Day (the Circumcision of Our Lord) (One-Year Series),epistle,Galatians 3:23–29
 01-01,,,,,New Year's Day (the Circumcision of Our Lord) (One-Year Series),gospel,Luke 2:21
+01-01,,,,,New Year's Day (the Circumcision of Our Lord) (One-Year Series),introit,Psalm 9:1; 8:4; 13:5 (antiphon: John 1:14)
+01-01,,,,,New Year's Day (the Circumcision of Our Lord) (One-Year Series),gradual,Psalm 118:6–7
+01-01,,,,,New Year's Day (the Circumcision of Our Lord) (One-Year Series),verse,Psalm 116:1
 01-01,,,,,New Year's Day (the Circumcision of Our Lord),ot,Numbers 6:22–27
 01-01,,,,,New Year's Day (the Circumcision of Our Lord),psalm,Psalm 8
 01-01,,,,,New Year's Day (the Circumcision of Our Lord),epistle,Romans 1:1–7 or Philippians 2:9–13
 01-01,,,,,New Year's Day (the Circumcision of Our Lord),gospel,Luke 2:21
+01-01,,,,,New Year's Day (the Circumcision of Our Lord),introit,Psalm 9:1; 8:4; 13:5 (antiphon: John 1:14)
+01-01,,,,,New Year's Day (the Circumcision of Our Lord),gradual,Psalm 118:6–7
+01-01,,,,,New Year's Day (the Circumcision of Our Lord),verse,Psalm 116:1
 01-24,,,,,"St. Timothy, Pastor and Confessor",ot,Ezekiel 34:11–16 or Acts 20:17–35
 01-24,,,,,"St. Timothy, Pastor and Confessor",psalm,Psalm 84
 01-24,,,,,"St. Timothy, Pastor and Confessor",epistle,1 Peter 5:1–4 or Ephesians 3:14–21
 01-24,,,,,"St. Timothy, Pastor and Confessor",gospel,John 21:15–17 or Matthew 24:42–47
+01-24,,,,,"St. Timothy, Pastor and Confessor",introit,"Psalm 89:1, 5 (antiphon: Psalm 119:46)"
+01-24,,,,,"St. Timothy, Pastor and Confessor",gradual,"Psalm 112:1, 3"
+01-24,,,,,"St. Timothy, Pastor and Confessor",verse,Psalm 71:15a
 01-26,,,,,"St. Titus, Pastor and Confessor",ot,Ezekiel 34:11–16 or Acts 20:17–35
 01-26,,,,,"St. Titus, Pastor and Confessor",psalm,Psalm 84
 01-26,,,,,"St. Titus, Pastor and Confessor",epistle,1 Peter 5:1–4 or Ephesians 3:14–21
 01-26,,,,,"St. Titus, Pastor and Confessor",gospel,John 21:15–17 or Matthew 24:42–47
+01-26,,,,,"St. Titus, Pastor and Confessor",introit,"Psalm 89:1, 5 (antiphon: Psalm 119:46)"
+01-26,,,,,"St. Titus, Pastor and Confessor",gradual,"Psalm 112:1, 3"
+01-26,,,,,"St. Titus, Pastor and Confessor",verse,Psalm 71:15a
 11-02,,,,,Commemoration of the Faithful Departed (One-Year Series),ot,Isaiah 35:3–10
 11-02,,,,,Commemoration of the Faithful Departed (One-Year Series),psalm,Psalm 34:1–9
 11-02,,,,,Commemoration of the Faithful Departed (One-Year Series),epistle,2 Peter 3:8–14
 11-02,,,,,Commemoration of the Faithful Departed (One-Year Series),gospel,John 5:24–29
+11-02,,,,,Commemoration of the Faithful Departed (One-Year Series),introit,Psalm 116:1–2; 111:4; 39:4a (antiphon: Psalm 116:15)
+11-02,,,,,Commemoration of the Faithful Departed (One-Year Series),gradual,"John 8:12b; Revelation 22:17a, 20"
+11-02,,,,,Commemoration of the Faithful Departed (One-Year Series),verse,"Revelation 14:13b, 4b"
 02-02,,,,,The Presentation of Our Lord (One-Year Series),ot,Malachi 3:1–4
 02-02,,,,,The Presentation of Our Lord (One-Year Series),psalm,Psalm 84
 02-02,,,,,The Presentation of Our Lord (One-Year Series),epistle,Hebrews 2:14–18
 02-02,,,,,The Presentation of Our Lord (One-Year Series),gospel,Luke 2:22–32
+02-02,,,,,The Presentation of Our Lord (One-Year Series),introit,"Psalm 48:1, 8a (antiphon: Psalm 48:9)"
+02-02,,,,,The Presentation of Our Lord (One-Year Series),gradual,Psalm 27:1
+02-02,,,,,The Presentation of Our Lord (One-Year Series),verse,"Luke 1:49 (in Lent: Luke 1:46b, 47a; 2:30–31)"
 02-02,,,,,The Presentation of Our Lord,ot,1 Samuel 1:21–28
 02-02,,,,,The Presentation of Our Lord,psalm,Psalm 84
 02-02,,,,,The Presentation of Our Lord,epistle,Hebrews 2:14–18
 02-02,,,,,The Presentation of Our Lord,gospel,Luke 2:22–40
+02-02,,,,,The Presentation of Our Lord,introit,"Psalm 48:1, 8a (antiphon: Psalm 48:9)"
+02-02,,,,,The Presentation of Our Lord,gradual,Psalm 27:1
+02-02,,,,,The Presentation of Our Lord,verse,"Luke 1:49 (in Lent: Luke 1:46b, 47a; 2:30–31)"
 03-25,,,,,The Annunciation of Our Lord (One-Year Series),ot,Isaiah 7:10–14
 03-25,,,,,The Annunciation of Our Lord (One-Year Series),psalm,Psalm 45
 03-25,,,,,The Annunciation of Our Lord (One-Year Series),epistle,Hebrews 10:5–10
 03-25,,,,,The Annunciation of Our Lord (One-Year Series),gospel,Luke 1:26–38
+03-25,,,,,The Annunciation of Our Lord (One-Year Series),introit,"Psalm 48:1, 8a (antiphon: Psalm 48:9)"
+03-25,,,,,The Annunciation of Our Lord (One-Year Series),gradual,Psalm 27:1
+03-25,,,,,The Annunciation of Our Lord (One-Year Series),verse,"Luke 1:49 (in Lent: Luke 1:46b, 47a; 2:30–31)"
 03-25,,,,,The Annunciation of Our Lord,ot,Isaiah 7:10–14; 8:10c
 03-25,,,,,The Annunciation of Our Lord,psalm,Psalm 45
 03-25,,,,,The Annunciation of Our Lord,epistle,1 Timothy 3:16
 03-25,,,,,The Annunciation of Our Lord,gospel,Luke 1:26–38
+03-25,,,,,The Annunciation of Our Lord,introit,"Psalm 48:1, 8a (antiphon: Psalm 48:9)"
+03-25,,,,,The Annunciation of Our Lord,gradual,Psalm 27:1
+03-25,,,,,The Annunciation of Our Lord,verse,"Luke 1:49 (in Lent: Luke 1:46b, 47a; 2:30–31)"
 05-31,,,,,The Visitation (One-Year Series),ot,Zephaniah 3:14–17
 05-31,,,,,The Visitation (One-Year Series),psalm,Psalm 138
 05-31,,,,,The Visitation (One-Year Series),ot2,Isaiah 11:1–5
 05-31,,,,,The Visitation (One-Year Series),gospel,Luke 1:39–56
+05-31,,,,,The Visitation (One-Year Series),introit,"Psalm 48:1, 8a (antiphon: Psalm 48:9)"
+05-31,,,,,The Visitation (One-Year Series),gradual,Psalm 27:1
+05-31,,,,,The Visitation (One-Year Series),verse,"Luke 1:49 (in Lent: Luke 1:46b, 47a; 2:30–31)"
 05-31,,,,,The Visitation,ot,Isaiah 11:1–5
 05-31,,,,,The Visitation,psalm,Psalm 138
 05-31,,,,,The Visitation,epistle,Romans 12:9–16
 05-31,,,,,The Visitation,gospel,Luke 1:39–47
+05-31,,,,,The Visitation,introit,"Psalm 48:1, 8a (antiphon: Psalm 48:9)"
+05-31,,,,,The Visitation,gradual,Psalm 27:1
+05-31,,,,,The Visitation,verse,"Luke 1:49 (in Lent: Luke 1:46b, 47a; 2:30–31)"
 06-24,,,,,The Nativity of St. John the Baptist (One-Year Series),ot,Malachi 3:1–4
 06-24,,,,,The Nativity of St. John the Baptist (One-Year Series),psalm,Psalm 141
 06-24,,,,,The Nativity of St. John the Baptist (One-Year Series),ot2,Isaiah 40:1–5
 06-24,,,,,The Nativity of St. John the Baptist (One-Year Series),gospel,Luke 1:57–80
+06-24,,,,,The Nativity of St. John the Baptist (One-Year Series),introit,"Luke 1:68, 74–76 (antiphon: Malachi 3:1)"
+06-24,,,,,The Nativity of St. John the Baptist (One-Year Series),gradual,"Jeremiah 1:5a, 9"
+06-24,,,,,The Nativity of St. John the Baptist (One-Year Series),verse,John 1:6–7a
 06-24,,,,,The Nativity of St. John the Baptist,ot,Malachi 3:1–4
 06-24,,,,,The Nativity of St. John the Baptist,psalm,Psalm 141
 06-24,,,,,The Nativity of St. John the Baptist,epistle,Acts 13:13–26
 06-24,,,,,The Nativity of St. John the Baptist,gospel,Luke 1:57–67 (68–80)
+06-24,,,,,The Nativity of St. John the Baptist,introit,"Luke 1:68, 74–76 (antiphon: Malachi 3:1)"
+06-24,,,,,The Nativity of St. John the Baptist,gradual,"Jeremiah 1:5a, 9"
+06-24,,,,,The Nativity of St. John the Baptist,verse,John 1:6–7a
 06-25,,,,,Presentation of the Augsburg Confession (One-Year Series),ot,Isaiah 55:6–11
 06-25,,,,,Presentation of the Augsburg Confession (One-Year Series),psalm,Psalm 46
 06-25,,,,,Presentation of the Augsburg Confession (One-Year Series),epistle,Romans 10:5–17
 06-25,,,,,Presentation of the Augsburg Confession (One-Year Series),gospel,John 15:1–11
+06-25,,,,,Presentation of the Augsburg Confession (One-Year Series),introit,"Psalm 46:1–3, 7 (antiphon: Psalm 119:46)"
+06-25,,,,,Presentation of the Augsburg Confession (One-Year Series),gradual,Psalm 146:5; 149:4
+06-25,,,,,Presentation of the Augsburg Confession (One-Year Series),verse,Psalm 84:12
 02-18,,,,,"Martin Luther, Doctor and Confessor (One-Year Series)",ot,Isaiah 55:6–11
 02-18,,,,,"Martin Luther, Doctor and Confessor (One-Year Series)",psalm,Psalm 46
 02-18,,,,,"Martin Luther, Doctor and Confessor (One-Year Series)",epistle,Romans 10:5–17
 02-18,,,,,"Martin Luther, Doctor and Confessor (One-Year Series)",gospel,John 15:1–11
+02-18,,,,,"Martin Luther, Doctor and Confessor (One-Year Series)",introit,"Psalm 46:1–3, 7 (antiphon: Psalm 119:46)"
+02-18,,,,,"Martin Luther, Doctor and Confessor (One-Year Series)",gradual,Psalm 146:5; 149:4
+02-18,,,,,"Martin Luther, Doctor and Confessor (One-Year Series)",verse,Psalm 84:12
 05-07,,,,,"C. F. W. Walther, Doctor (One-Year Series)",ot,Isaiah 55:6–11
 05-07,,,,,"C. F. W. Walther, Doctor (One-Year Series)",psalm,Psalm 46
 05-07,,,,,"C. F. W. Walther, Doctor (One-Year Series)",epistle,Romans 10:5–17
 05-07,,,,,"C. F. W. Walther, Doctor (One-Year Series)",gospel,John 15:1–11
+05-07,,,,,"C. F. W. Walther, Doctor (One-Year Series)",introit,"Psalm 46:1–3, 7 (antiphon: Psalm 119:46)"
+05-07,,,,,"C. F. W. Walther, Doctor (One-Year Series)",gradual,Psalm 146:5; 149:4
+05-07,,,,,"C. F. W. Walther, Doctor (One-Year Series)",verse,Psalm 84:12
 07-22,,,,,St. Mary Magdalene (One-Year Series),ot,Ruth 1:6–18
 07-22,,,,,St. Mary Magdalene (One-Year Series),psalm,Psalm 73:23–28
 07-22,,,,,St. Mary Magdalene (One-Year Series),epistle,2 Corinthians 5:14–18
 07-22,,,,,St. Mary Magdalene (One-Year Series),gospel,"John 20:1–2, 11–18"
+07-22,,,,,St. Mary Magdalene (One-Year Series),introit,"Psalm 30:1a, 2–3, 12b (antiphon: Psalm 31:1a)"
+07-22,,,,,St. Mary Magdalene (One-Year Series),gradual,"Psalm 23:1, 3b, 6"
+07-22,,,,,St. Mary Magdalene (One-Year Series),verse,John 12:26
 07-22,,,,,St. Mary Magdalene,ot,Ruth 1:6–18 or Exodus 2:1–10
 07-22,,,,,St. Mary Magdalene,psalm,Psalm 73:23–28
 07-22,,,,,St. Mary Magdalene,epistle,Acts 13:26–33a
 07-22,,,,,St. Mary Magdalene,gospel,"John 20:1–2, 11–18"
+07-22,,,,,St. Mary Magdalene,introit,"Psalm 30:1a, 2–3, 12b (antiphon: Psalm 31:1a)"
+07-22,,,,,St. Mary Magdalene,gradual,"Psalm 23:1, 3b, 6"
+07-22,,,,,St. Mary Magdalene,verse,John 12:26
 08-15,,,,,"St. Mary, Mother of Our Lord (One-Year Series)",ot,Isaiah 61:10–11
 08-15,,,,,"St. Mary, Mother of Our Lord (One-Year Series)",psalm,Psalm 34:1–9
 08-15,,,,,"St. Mary, Mother of Our Lord (One-Year Series)",epistle,Galatians 4:4–7
 08-15,,,,,"St. Mary, Mother of Our Lord (One-Year Series)",gospel,Luke 1:46–55
+08-15,,,,,"St. Mary, Mother of Our Lord (One-Year Series)",introit,Psalm 34:2–5 (antiphon: Psalm 34:1)
+08-15,,,,,"St. Mary, Mother of Our Lord (One-Year Series)",gradual,"Psalm 34:9, 19"
+08-15,,,,,"St. Mary, Mother of Our Lord (One-Year Series)",verse,"Luke 1:28a, 35a"
 08-15,,,,,"St. Mary, Mother of Our Lord",ot,Isaiah 61:7–11
 08-15,,,,,"St. Mary, Mother of Our Lord",psalm,Psalm 45:10–15
 08-15,,,,,"St. Mary, Mother of Our Lord",epistle,Galatians 4:4–7
 08-15,,,,,"St. Mary, Mother of Our Lord",gospel,Luke 1:46–55
+08-15,,,,,"St. Mary, Mother of Our Lord",introit,Psalm 34:2–5 (antiphon: Psalm 34:1)
+08-15,,,,,"St. Mary, Mother of Our Lord",gradual,"Psalm 34:9, 19"
+08-15,,,,,"St. Mary, Mother of Our Lord",verse,"Luke 1:28a, 35a"
 09-14,,,,,Holy Cross Day,ot,Isaiah 45:21–25
 09-14,,,,,Holy Cross Day,psalm,Psalm 98:1–5
 09-14,,,,,Holy Cross Day,epistle,1 Corinthians 1:18–24
 09-14,,,,,Holy Cross Day,gospel,John 12:20–33
+09-14,,,,,Holy Cross Day,introit,"Psalm 98:1, 4, 6 (antiphon: Psalm 98:2)"
+09-14,,,,,Holy Cross Day,gradual,Colossians 1:19–20
+09-14,,,,,Holy Cross Day,verse,Galatians 6:14a
 09-29,,,,,St. Michael and All Angels (One-Year Series),ot,Joshua 5:13–15
 09-29,,,,,St. Michael and All Angels (One-Year Series),psalm,Psalm 103:19–22
 09-29,,,,,St. Michael and All Angels (One-Year Series),epistle,Revelation 12:7–12
 09-29,,,,,St. Michael and All Angels (One-Year Series),gospel,Matthew 18:1–11
+09-29,,,,,St. Michael and All Angels (One-Year Series),introit,Psalm 103:20–22 (antiphon: Psalm 103:1)
+09-29,,,,,St. Michael and All Angels (One-Year Series),gradual,Psalm 91:11; 103:1
+09-29,,,,,St. Michael and All Angels (One-Year Series),verse,Psalm 103:22
 09-29,,,,,St. Michael and All Angels,ot,Daniel 10:10–14; 12:1–3
 09-29,,,,,St. Michael and All Angels,psalm,"Psalm 103:1–5, 20–22"
 09-29,,,,,St. Michael and All Angels,epistle,Revelation 12:7–12
 09-29,,,,,St. Michael and All Angels,gospel,Luke 10:17–20
+09-29,,,,,St. Michael and All Angels,introit,Psalm 103:20–22 (antiphon: Psalm 103:1)
+09-29,,,,,St. Michael and All Angels,gradual,Psalm 91:11; 103:1
+09-29,,,,,St. Michael and All Angels,verse,Psalm 103:22
 10-31,,,,,Reformation Day (One-Year Series),ot,Isaiah 55:1–11
 10-31,,,,,Reformation Day (One-Year Series),psalm,Psalm 46
 10-31,,,,,Reformation Day (One-Year Series),epistle,Revelation 14:6–7
 10-31,,,,,Reformation Day (One-Year Series),gospel,Matthew 11:12–15
+10-31,,,,,Reformation Day (One-Year Series),introit,"Psalm 46:1–3, 7 (antiphon: Psalm 119:46)"
+10-31,,,,,Reformation Day (One-Year Series),gradual,"Psalm 48:1, 12–13"
+10-31,,,,,Reformation Day (One-Year Series),verse,Psalm 48:14
 10-31,,,,,Reformation Day,ot,Jeremiah 31:31–34
 10-31,,,,,Reformation Day,psalm,Psalm 46
 10-31,,,,,Reformation Day,epistle,Romans 3:19–28
 10-31,,,,,Reformation Day,gospel,John 8:31–36
+10-31,,,,,Reformation Day,introit,"Psalm 46:1–3, 7 (antiphon: Psalm 119:46)"
+10-31,,,,,Reformation Day,gradual,"Psalm 48:1, 12–13"
+10-31,,,,,Reformation Day,verse,Psalm 48:14
 11-01,,,,,All Saints' Day (One-Year Series),ot,Deuteronomy 33:1–3
 11-01,,,,,All Saints' Day (One-Year Series),psalm,Psalm 65:1–8
 11-01,,,,,All Saints' Day (One-Year Series),epistle,Revelation 7:2–17
 11-01,,,,,All Saints' Day (One-Year Series),gospel,Matthew 5:1–12
+11-01,,,,,All Saints' Day (One-Year Series),introit,"Psalm 31:1, 3, 5 (antiphon: Revelation 7:14)"
+11-01,,,,,All Saints' Day (One-Year Series),gradual,"Psalm 34:9, 19"
+11-01,,,,,All Saints' Day (One-Year Series),verse,Revelation 7:15a
 11-01,,,,,All Saints' Day,ot,"Isaiah 26:1–4, 8–9, 12–13, 19–21"
 11-01,,,,,All Saints' Day,psalm,Psalm 34:1–10
 11-01,,,,,All Saints' Day,epistle,"Revelation 21:9–11, 22–27 (22:1–5)"
 11-01,,,,,All Saints' Day,gospel,Matthew 5:1–12
+11-01,,,,,All Saints' Day,introit,"Psalm 31:1, 3, 5 (antiphon: Revelation 7:14)"
+11-01,,,,,All Saints' Day,gradual,"Psalm 34:9, 19"
+11-01,,,,,All Saints' Day,verse,Revelation 7:15a
 12-26,,,,,"St. Stephen, The First Martyr (One-Year Series)",ot,2 Chronicles 24:17–22
 12-26,,,,,"St. Stephen, The First Martyr (One-Year Series)",psalm,Psalm 119:137–144
 12-26,,,,,"St. Stephen, The First Martyr (One-Year Series)",epistle,Acts 6:8–15; 7:54–60
 12-26,,,,,"St. Stephen, The First Martyr (One-Year Series)",gospel,Matthew 23:34–39
+12-26,,,,,"St. Stephen, The First Martyr (One-Year Series)",introit,"Psalm 31:1, 3, 5 (antiphon: Revelation 7:14)"
+12-26,,,,,"St. Stephen, The First Martyr (One-Year Series)",gradual,"Psalm 34:9, 19"
+12-26,,,,,"St. Stephen, The First Martyr (One-Year Series)",verse,Revelation 7:15a
 12-26,,,,,"St. Stephen, The First Martyr",ot,2 Chronicles 24:17–22
 12-26,,,,,"St. Stephen, The First Martyr",psalm,Psalm 119:137–144
 12-26,,,,,"St. Stephen, The First Martyr",epistle,"Acts 6:8–7:2a, 51–60"
 12-26,,,,,"St. Stephen, The First Martyr",gospel,Matthew 23:34–39
+12-26,,,,,"St. Stephen, The First Martyr",introit,"Psalm 31:1, 3, 5 (antiphon: Revelation 7:14)"
+12-26,,,,,"St. Stephen, The First Martyr",gradual,"Psalm 34:9, 19"
+12-26,,,,,"St. Stephen, The First Martyr",verse,Revelation 7:15a
 12-28,,,,,"The Holy Innocents, Martyrs (One-Year Series)",ot,Jeremiah 31:15–17
 12-28,,,,,"The Holy Innocents, Martyrs (One-Year Series)",psalm,Psalm 8:1–9
 12-28,,,,,"The Holy Innocents, Martyrs (One-Year Series)",epistle,Revelation 14:1–5
 12-28,,,,,"The Holy Innocents, Martyrs (One-Year Series)",gospel,Matthew 2:13–18
+12-28,,,,,"The Holy Innocents, Martyrs (One-Year Series)",introit,"Psalm 31:1, 3, 5 (antiphon: Revelation 7:14)"
+12-28,,,,,"The Holy Innocents, Martyrs (One-Year Series)",gradual,"Psalm 34:9, 19"
+12-28,,,,,"The Holy Innocents, Martyrs (One-Year Series)",verse,Revelation 7:15a
 12-28,,,,,"The Holy Innocents, Martyrs",ot,Jeremiah 31:15–17
 12-28,,,,,"The Holy Innocents, Martyrs",psalm,Psalm 8:1–9
 12-28,,,,,"The Holy Innocents, Martyrs",epistle,1 Peter 4:12–19
 12-28,,,,,"The Holy Innocents, Martyrs",gospel,Matthew 2:13–18
+12-28,,,,,"The Holy Innocents, Martyrs",introit,"Psalm 31:1, 3, 5 (antiphon: Revelation 7:14)"
+12-28,,,,,"The Holy Innocents, Martyrs",gradual,"Psalm 34:9, 19"
+12-28,,,,,"The Holy Innocents, Martyrs",verse,Revelation 7:15a
 08-10,,,,,"St. Laurence, Martyr (One-Year Series)",ot,Lamentations 3:22–33
 08-10,,,,,"St. Laurence, Martyr (One-Year Series)",psalm,Psalm 119:81–88
 08-10,,,,,"St. Laurence, Martyr (One-Year Series)",epistle,Revelation 6:9–11
 08-10,,,,,"St. Laurence, Martyr (One-Year Series)",gospel,Mark 8:34–38
+08-10,,,,,"St. Laurence, Martyr (One-Year Series)",introit,"Psalm 31:1, 3, 5 (antiphon: Revelation 7:14)"
+08-10,,,,,"St. Laurence, Martyr (One-Year Series)",gradual,"Psalm 34:9, 19"
+08-10,,,,,"St. Laurence, Martyr (One-Year Series)",verse,Revelation 7:15a
 08-10,,,,,"St. Laurence, Martyr",ot,Ezekiel 20:40–42
 08-10,,,,,"St. Laurence, Martyr",psalm,Psalm 119:81–88
 08-10,,,,,"St. Laurence, Martyr",epistle,Revelation 6:9–11
 08-10,,,,,"St. Laurence, Martyr",gospel,Mark 8:34–38
+08-10,,,,,"St. Laurence, Martyr",introit,"Psalm 31:1, 3, 5 (antiphon: Revelation 7:14)"
+08-10,,,,,"St. Laurence, Martyr",gradual,"Psalm 34:9, 19"
+08-10,,,,,"St. Laurence, Martyr",verse,Revelation 7:15a
 thanksgiving,,,,,One-Year Series,ot,Isaiah 61:10–11
 thanksgiving,,,,,One-Year Series,psalm,Psalm 65
 thanksgiving,,,,,One-Year Series,epistle,1 Timothy 2:1–8
 thanksgiving,,,,,One-Year Series,gospel,Luke 17:11–19 or Matthew 6:24–34
+thanksgiving,,,,,One-Year Series,introit,"Psalm 104:24, 27, 30 (antiphon: Psalm 104:33)"
+thanksgiving,,,,,One-Year Series,gradual,Psalm 145:15–16; 103:2
+thanksgiving,,,,,One-Year Series,verse,Psalm 103:1
 thanksgiving,,,A,,,ot,Deuteronomy 8:1–10
 thanksgiving,,,A,,,psalm,Psalm 65
 thanksgiving,,,A,,,epistle,Philippians 4:6–20 or 1 Timothy 2:1–4
@@ -1434,6 +2060,9 @@ thanksgiving,,,C,,,ot,Deuteronomy 8:1–10
 thanksgiving,,,C,,,psalm,Psalm 65
 thanksgiving,,,C,,,epistle,Philippians 4:6–20 or 1 Timothy 2:1–4
 thanksgiving,,,C,,,gospel,Luke 17:11–19
+thanksgiving,,,,,,introit,"Psalm 104:24, 27, 30 (antiphon: Psalm 104:33)"
+thanksgiving,,,,,,gradual,Psalm 145:15–16; 103:2
+thanksgiving,,,,,,verse,Psalm 103:1
 "# DAILY LECTIONARY (title ""Daily Lectionary"", fixed dates MM-DD, every year): LW's one-year ""Bible-in-a-Year"" daily lectionary"
 "#   (a psalm or monthly canticle + about three chapters a day).  Source: Faith Evangelical Lutheran Church (LCMS), Oak Ridge",
 #   "Daily Lectionary: A Bible-in-a-Year reading plan as printed in Lutheran Worship",

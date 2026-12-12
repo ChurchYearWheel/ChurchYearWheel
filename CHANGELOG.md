@@ -1,5 +1,25 @@
 # Changelog
 
+## 2026-12 (156) — Lutheran Worship propers
+
+### Added
+
+- **Lutheran Worship (1982): the Introit, Gradual and Verse of every Sunday,
+  festival and minor festival**, read from the Propers of the Day (pp. 10-123),
+  and the Psalmody of the evening services (Easter Eve, Easter Evening,
+  Pentecost Eve and Pentecost Evening). LW prints one set for both series, so
+  the one-year and three-year sets show the same propers, except on the
+  fourteen Sundays where LW prints a One-Year and a Three-Year Introit. The
+  minor festivals take the propers of the common printed before their group
+  (Apostles, Evangelists, Pastors and Confessors, Doctors of the Church, All
+  Saints' Day and Martyrs, and the Presentation, Annunciation and Visitation).
+- LW now lists the propers apart from the readings, as LSB does.
+
+### Checked
+
+- **LW one-year Easter Evening** has no Old Testament reading in the book
+  (Psalm 8; 1 Corinthians 15; John 11), so the data was already right.
+
 ## 2026-12 (155) — LSB propers checked against new photographs
 
 ### Added
