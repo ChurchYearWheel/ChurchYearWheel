@@ -181,7 +181,6 @@ Put every color back to the page's own,Повернути кожен колір 
 Print the whole wheel on one page,Надрукувати все коло на одній сторінці
 "Download the wheel (SVG, PNG) and lists of its readings, colors and feasts, for this year or a run of years","Завантажити коло (SVG, PNG) і списки його читань, кольорів і свят на цей рік або низку років"
 "The wheel and its lists as they are here, with these settings: the church, calendars, feasts, readings, rings, colors and artwork.","Коло та його списки такими, як тут, із цими налаштуваннями: церква, календарі, свята, читання, кільця, кольори й зображення."
-"Each day's readings, as the Readings boxes and the Feasts setting choose them","Читання кожного дня, як їх вибирають прапорці «Читання» та налаштування «Свята»"
 Each reading opens where Open in and Bible say; each set's heading opens all its readings,"Кожне читання відкривається там, куди вказують «Відкривати в» і «Біблія»; заголовок кожного ряду відкриває всі його читання"
 The Sundays and principal days (or every day) with the color the wheel paints them,"Неділі й головні свята (або кожен день) з кольором, яким їх фарбує коло"
 "The other colors the church allows, and the lower half's where the wheel splits a cell (in the feasts list too)","Інші кольори, які дозволяє церква, і колір нижньої половини, де коло ділить клітинку (також у списку свят)"
@@ -503,3 +502,16 @@ Hymnal topics,Теми співаника
 "After the day's name, a hymnal mark for each section of the hymnal's index the day has (Advent, Reformation, a saint), opening its hymns","Після назви дня позначка співаника для кожного розділу покажчика співаника, що має цей день (Адвент, Реформація, святий), яка відкриває його гімни"
 The color of the words on these days,Колір написів у ці дні
 No color appointed: drawn in stripes,Колір не визначено: показано смугами
+Hymn of the Day,Пісня дня
+Choose at least one kind of reading for the readings list.,Виберіть принаймні один вид читань для списку читань.
+"Each day's readings, of the kinds chosen below, as the Feasts setting keeps the feasts","Читання кожного дня, вибраних нижче видів, зі святами, які залишає налаштування Свята"
+Hymn of the Day and suggestions,Пісня дня та пропозиції
+with propers,з пропріями
+Which hymns,Які пісні
+propers,пропрії
+hymns,пісні
+Listing the propers…,Перелік пропріїв…
+Listing the hymns…,Перелік пісень…
+"The parts of the service the church lists with its readings (Introit, Gradual ...), after each set's readings","Частини богослужіння, які церква подає разом зі своїми читаннями (інтроїт, градуал ...), після читань кожного набору"
+"The propers alone (Introit, Gradual ...), without the readings, for the day's propers and the feasts' (and other dated days')","Лише пропрії (інтроїт, градуал ...), без читань, для пропріїв дня і свят (та інших днів із датою)"
+"The hymns alone, for the day's propers and the feasts': the Hymn of the Day the LSB Hymn Selection Guide appoints, or that and the year's list of LCMS Worship's Hymn Suggestions (the one the readings show for the year)","Лише пісні, для пропріїв дня і свят: пісня дня, яку визначає LSB Hymn Selection Guide, або вона й список пропозицій пісень LCMS Worship на рік (той, що читання показують на рік)"

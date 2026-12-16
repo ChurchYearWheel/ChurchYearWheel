@@ -224,6 +224,11 @@ uden at noget installeres, for kirkeåret på hjulet eller en række på op til
   - **Læsninger**: hver dags, som felterne under Læsninger og indstillingen
     Helligdage vælger dem; *med links* åbnes hver, hvor Bibel og Åbn i siger,
     og hver rækkes overskrift åbner alle dens læsninger.
+    Felterne under Læsninger vælger slags læsning (begyndende som felterne
+    Læsninger står), og *med proprium* tilføjer introitus, graduale osv.; at
+    krydse et felt under den krydser også Læsninger. **Proprium** giver
+    propriet alene, og **Salmer**, hvor kirken har salmer (LSB), salmerne
+    alene: dagens salme eller den og årets salmeforslag fra LCMS Worship.
   - **Farver**: søndagene og hoveddagene (eller hver navngiven dag, eller hver
     dag) og den farve, hjulet maler hver med; *andre farver* tilføjer de andre
     farver, kirken tillader, og den nederste halvdels farve.

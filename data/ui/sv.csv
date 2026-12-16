@@ -181,7 +181,6 @@ Put every color back to the page's own,Återställ varje färg till sidans egen
 Print the whole wheel on one page,Skriv ut hela hjulet på en sida
 "Download the wheel (SVG, PNG) and lists of its readings, colors and feasts, for this year or a run of years","Ladda ner hjulet (SVG, PNG) och listor över dess läsningar, färger och helgdagar, för detta år eller en följd av år"
 "The wheel and its lists as they are here, with these settings: the church, calendars, feasts, readings, rings, colors and artwork.","Hjulet och dess listor som de är här, med dessa inställningar: kyrkan, kalendrarna, helgdagarna, läsningarna, ringarna, färgerna och bilden."
-"Each day's readings, as the Readings boxes and the Feasts setting choose them","Varje dags läsningar, som rutorna under Läsningar och inställningen Helgdagar väljer dem"
 Each reading opens where Open in and Bible say; each set's heading opens all its readings,Varje läsning öppnas där Öppna i och Bibel säger; varje series rubrik öppnar alla dess läsningar
 The Sundays and principal days (or every day) with the color the wheel paints them,Söndagarna och huvudhelgerna (eller varje dag) med den färg hjulet målar dem i
 "The other colors the church allows, and the lower half's where the wheel splits a cell (in the feasts list too)","De andra färger kyrkan tillåter, och den nedre halvans där hjulet delar en cell (även i helgdagslistan)"
@@ -503,3 +502,16 @@ Hymnal topics,Psalmbokens ämnen
 "After the day's name, a hymnal mark for each section of the hymnal's index the day has (Advent, Reformation, a saint), opening its hymns","Efter dagens namn ett psalmboksmärke för varje avsnitt i psalmbokens register som dagen har (advent, reformation, ett helgon), som öppnar dess psalmer"
 The color of the words on these days,Färgen på orden dessa dagar
 No color appointed: drawn in stripes,Ingen färg föreskriven: ritas randig
+Hymn of the Day,Dagens psalm
+Choose at least one kind of reading for the readings list.,Välj minst en sorts läsning för läsningslistan.
+"Each day's readings, of the kinds chosen below, as the Feasts setting keeps the feasts","Varje dags läsningar, av de sorter som valts nedan, med de högtider som inställningen Högtider behåller"
+Hymn of the Day and suggestions,Dagens psalm och förslag
+with propers,med propriet
+Which hymns,Vilka psalmer
+propers,propriet
+hymns,psalmer
+Listing the propers…,Propriet listas…
+Listing the hymns…,Psalmerna listas…
+"The parts of the service the church lists with its readings (Introit, Gradual ...), after each set's readings","De delar av gudstjänsten som kyrkan anger med sina läsningar (introitus, graduale ...), efter läsningarna i varje uppsättning"
+"The propers alone (Introit, Gradual ...), without the readings, for the day's propers and the feasts' (and other dated days')","Propriet ensamt (introitus, graduale ...), utan läsningarna, för dagens proprium och högtidernas (och andra daterade dagars)"
+"The hymns alone, for the day's propers and the feasts': the Hymn of the Day the LSB Hymn Selection Guide appoints, or that and the year's list of LCMS Worship's Hymn Suggestions (the one the readings show for the year)","Psalmerna ensamma, för dagens proprium och högtidernas: dagens psalm som LSB Hymn Selection Guide anger, eller den och årets lista över psalmförslag från LCMS Worship (den som läsningarna visar för året)"

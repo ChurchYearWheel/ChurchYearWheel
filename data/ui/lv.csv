@@ -181,7 +181,6 @@ Put every color back to the page's own,Atjaunot katru krāsu uz lapas pašas
 Print the whole wheel on one page,Drukāt visu ratu uz vienas lapas
 "Download the wheel (SVG, PNG) and lists of its readings, colors and feasts, for this year or a run of years","Lejupielādēt ratu (SVG, PNG) un tā lasījumu, krāsu un svētku sarakstus šim gadam vai gadu virknei"
 "The wheel and its lists as they are here, with these settings: the church, calendars, feasts, readings, rings, colors and artwork.","Rats un tā saraksti tādi, kādi tie ir šeit, ar šiem iestatījumiem: baznīca, kalendāri, svētki, lasījumi, gredzeni, krāsas un attēls."
-"Each day's readings, as the Readings boxes and the Feasts setting choose them","Katras dienas lasījumi, kā tos izvēlas Lasījumu rūtiņas un Svētku iestatījums"
 Each reading opens where Open in and Bible say; each set's heading opens all its readings,"Katrs lasījums atveras tur, kur saka „Atvērt“ un „Bībele“; katras sērijas virsraksts atver visus tās lasījumus"
 The Sundays and principal days (or every day) with the color the wheel paints them,"Svētdienas un galvenie svētki (vai katra diena) ar krāsu, kurā rats tos krāso"
 "The other colors the church allows, and the lower half's where the wheel splits a cell (in the feasts list too)","Citas krāsas, ko baznīca atļauj, un apakšējās puses krāsa, kur rats šūnu dala (arī svētku sarakstā)"
@@ -503,3 +502,16 @@ Hymnal topics,Dziesmu grāmatas tēmas
 "After the day's name, a hymnal mark for each section of the hymnal's index the day has (Advent, Reformation, a saint), opening its hymns","Pēc dienas nosaukuma dziesmu grāmatas zīme katrai dziesmu grāmatas rādītāja daļai, kas dienai ir (Advente, Reformācija, svētais), kas atver tās dziesmas"
 The color of the words on these days,Šo dienu teksta krāsa
 No color appointed: drawn in stripes,Krāsa nav noteikta: zīmēts svītrains
+Hymn of the Day,Dienas dziesma
+Choose at least one kind of reading for the readings list.,Lasījumu sarakstam izvēlieties vismaz vienu lasījuma veidu.
+"Each day's readings, of the kinds chosen below, as the Feasts setting keeps the feasts","Katras dienas lasījumi, no zemāk izvēlētajiem veidiem, ar svētkiem, ko patur iestatījums Svētki"
+Hymn of the Day and suggestions,Dienas dziesma un ieteikumi
+with propers,ar propriju
+Which hymns,Kuras dziesmas
+propers,proprijs
+hymns,dziesmas
+Listing the propers…,Uzskaita propriju…
+Listing the hymns…,Uzskaita dziesmas…
+"The parts of the service the church lists with its readings (Introit, Gradual ...), after each set's readings","Dievkalpojuma daļas, ko baznīca uzskaita kopā ar saviem lasījumiem (introits, graduāls ...), pēc katra komplekta lasījumiem"
+"The propers alone (Introit, Gradual ...), without the readings, for the day's propers and the feasts' (and other dated days')","Tikai proprijs (introits, graduāls ...), bez lasījumiem, dienas un svētku (un citu datētu dienu) proprijam"
+"The hymns alone, for the day's propers and the feasts': the Hymn of the Day the LSB Hymn Selection Guide appoints, or that and the year's list of LCMS Worship's Hymn Suggestions (the one the readings show for the year)","Tikai dziesmas, dienas un svētku proprijam: dienas dziesma, ko nosaka LSB Hymn Selection Guide, vai tā un LCMS Worship gada dziesmu ieteikumu saraksts (tas, ko lasījumi rāda šim gadam)"

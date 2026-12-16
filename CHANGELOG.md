@@ -1,5 +1,48 @@
 # Changelog
 
+## 2026-12 (159) — Download: Propers and Hymns lists of their own
+
+### Changed
+
+- **Hymns are a list of their own** in Download, beside Readings: the Hymn
+  of the Day, or the Hymn of the Day and the year's suggestions, for the
+  day's propers and the feasts', in a file of their own
+  (`..._hymns.csv` ...). The readings list no longer offers hymns.
+- **Propers are a list of their own** too: the Introit, Gradual and the rest
+  alone, without the readings (`..._propers.csv`). Under Readings, *with
+  propers* still adds them to the readings list.
+- **A choice under a list picks the list**: ticking a kind of reading,
+  *with propers* or *with links* ticks Readings (unticking the last kind
+  unticks it), choosing which hymns ticks Hymns, and the options of Colors and
+  Feasts tick theirs. Before, the boxes under Readings did nothing until
+  Readings itself was ticked.
+- `lectionary.py --no-readings` leaves the readings out: with it the propers
+  alone, or with `--no-propers --hymns day|all` the hymns alone, the file
+  named and headed for what it holds. verify_lists checks both.
+
+## 2026-12 (158) — Download: kinds of reading and hymns; 2026-27 hymn suggestions
+
+### Added
+
+- **Download's readings list chooses its own kinds of reading**: a box for
+  each kind the church has (the day's propers, feasts, other dated days, the
+  daily lectionary, additional readings, the psalm table, the reading plan,
+  Office lessons), ticked at first as the Readings boxes are, and a box for
+  the propers (Introit, Gradual ...). Before, the list took the Readings
+  boxes as they stood.
+- **Hymns in the readings list**, where the church has them (LSB, LCC):
+  *none*, the **Hymn of the Day** the LSB Hymn Selection Guide appoints, or
+  **the Hymn of the Day and the year's suggestions**, the list of LCMS
+  Worship's Hymn Suggestions the page shows for that year, each hymn after
+  the part of the service it is for. They come after each set's propers,
+  under *Hymns* naming the list, in every format. `lectionary.py --hymns
+  none|day|all` writes the same files, and verify_lists checks them.
+- **LCMS Worship's Hymn Suggestions for 2026-27**: the one-year series and
+  Series B (857 rows), so this year shows its own lists. The Series B Vigil
+  of Easter's hymn after the last Old Testament reading is a new part of the
+  service, "After the last Old Testament reading".
+- The page's new words in all its languages, and the user guides.
+
 ## 2026-12 (157) — The Lutheran Hymnal propers
 
 ### Added

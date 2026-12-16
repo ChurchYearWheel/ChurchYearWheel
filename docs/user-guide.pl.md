@@ -233,6 +233,11 @@ na kole lub ciągu do 101 lat:
     ustawienie Święta; *z linkami* każde otwiera się tam, gdzie wskazują
     Biblia i Otwórz w, a nagłówek każdego zestawu otwiera wszystkie jego
     czytania.
+    Pola pod Czytaniami wybierają rodzaje czytań (na początku tak, jak pola
+    Czytań), a *z proprium* dodaje introit, graduał itd.; zaznaczenie pola
+    pod nimi zaznacza też Czytania. **Proprium** daje samo proprium, a
+    **Pieśni**, tam gdzie Kościół ma pieśni (LSB), same pieśni: pieśń dnia
+    albo ją i propozycje pieśni LCMS Worship na dany rok.
   - **Kolory**: niedziele i dni główne (albo każdy nazwany dzień, albo każdy
     dzień) i kolor, którym koło maluje każdy z nich; *inne kolory* dodaje
     inne kolory dopuszczane przez Kościół i kolor dolnej połowy.

@@ -181,7 +181,6 @@ Put every color back to the page's own,Avereno amin'ny lokon'ny pejy ny loko tsi
 Print the whole wheel on one page,Atontay amin'ny pejy iray ny kodiarana manontolo
 "Download the wheel (SVG, PNG) and lists of its readings, colors and feasts, for this year or a run of years","Ampidino ny kodiarana (SVG, PNG) sy ny lisitry ny famakiana, loko ary fetiny, ho an'ity taona ity na taona maromaro misesy"
 "The wheel and its lists as they are here, with these settings: the church, calendars, feasts, readings, rings, colors and artwork.","Ny kodiarana sy ny lisitra araka ny eto, miaraka amin'ireo fandrindrana ireo: ny fiangonana, ny tetiandro, ny fety, ny famakiana, ny peratra, ny loko ary ny sary."
-"Each day's readings, as the Readings boxes and the Feasts setting choose them","Ny famakiana isan'andro, araka ny ifidianan'ny boatin'ny Famakiana sy ny fandrindrana Fety azy"
 Each reading opens where Open in and Bible say; each set's heading opens all its readings,Ny famakiana tsirairay dia misokatra amin'izay lazain'ny Sokafy ao amin'ny sy Baiboly; ny lohatenin'ny andiany tsirairay dia manokatra ny famakiany rehetra
 The Sundays and principal days (or every day) with the color the wheel paints them,Ny Alahady sy ny fety lehibe (na isan'andro) miaraka amin'ny loko andokoan'ny kodiarana azy
 "The other colors the church allows, and the lower half's where the wheel splits a cell (in the feasts list too)","Ny loko hafa avelan'ny fiangonana, ary ny an'ny antsasany ambany raha mizara efajoro ny kodiarana (ao amin'ny lisitry ny fety koa)"
@@ -503,3 +502,16 @@ Hymnal topics,Lohahevitry ny boky fihirana
 "After the day's name, a hymnal mark for each section of the hymnal's index the day has (Advent, Reformation, a saint), opening its hymns","Aorian'ny anaran'ny andro, marika boky fihirana ho an'ny fizarana tsirairay ao amin'ny fanondroan'ny boky fihirana ananan'ny andro (Advento, Fanavaozana, olomasina), manokatra ny hirany"
 The color of the words on these days,Ny lokon'ny soratra amin'ireo andro ireo
 No color appointed: drawn in stripes,Tsy misy loko voatendry: voasoritra misy tsipika
+Hymn of the Day,Hiran'ny andro
+Choose at least one kind of reading for the readings list.,Misafidiana karazana vakiteny iray farafahakeliny ho an'ny lisitry ny vakiteny.
+"Each day's readings, of the kinds chosen below, as the Feasts setting keeps the feasts","Ny vakitenin'ny andro tsirairay, amin'ireo karazana nofidiana etsy ambany, miaraka amin'ireo fety tazonin'ny fikirana Fety"
+Hymn of the Day and suggestions,Hiran'ny andro sy soso-kevitra
+with propers,miaraka amin'ireo fizarana fanompoam-pivavahana
+Which hymns,Hira inona
+propers,fizarana fanompoam-pivavahana
+hymns,hira
+Listing the propers…,Tanisaina ireo fizarana fanompoam-pivavahana…
+Listing the hymns…,Tanisaina ireo hira…
+"The parts of the service the church lists with its readings (Introit, Gradual ...), after each set's readings","Ireo fizarana fanompoam-pivavahana voatanisan'ny fiangonana miaraka amin'ny vakiteniny (Introit, Gradual ...), aorian'ny vakiteny amin'ny andiany tsirairay"
+"The propers alone (Introit, Gradual ...), without the readings, for the day's propers and the feasts' (and other dated days')","Ireo fizarana fanompoam-pivavahana ihany (Introit, Gradual ...), tsy misy vakiteny, ho an'ny an'ny andro sy ny an'ny fety (sy andro hafa misy daty)"
+"The hymns alone, for the day's propers and the feasts': the Hymn of the Day the LSB Hymn Selection Guide appoints, or that and the year's list of LCMS Worship's Hymn Suggestions (the one the readings show for the year)","Ireo hira ihany, ho an'ny an'ny andro sy ny an'ny fety: ny hiran'ny andro voatondron'ny LSB Hymn Selection Guide, na izany sy ny lisitry ny soso-kevitra hiran'ny LCMS Worship ho an'ny taona (ilay asehon'ny vakiteny ho an'ny taona)"

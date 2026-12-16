@@ -181,7 +181,6 @@ Put every color back to the page's own,Rudisha kila rangi kwenye rangi ya ukuras
 Print the whole wheel on one page,Chapisha gurudumu zima kwenye ukurasa mmoja
 "Download the wheel (SVG, PNG) and lists of its readings, colors and feasts, for this year or a run of years","Pakua gurudumu (SVG, PNG) na orodha za masomo, rangi na sikukuu zake, kwa mwaka huu au mfululizo wa miaka"
 "The wheel and its lists as they are here, with these settings: the church, calendars, feasts, readings, rings, colors and artwork.","Gurudumu na orodha zake jinsi zilivyo hapa, pamoja na mipangilio hii: kanisa, kalenda, sikukuu, masomo, pete, rangi na picha."
-"Each day's readings, as the Readings boxes and the Feasts setting choose them","Masomo ya kila siku, kama visanduku vya Masomo na mpangilio wa Sikukuu vinavyoyachagua"
 Each reading opens where Open in and Bible say; each set's heading opens all its readings,Kila somo linafunguka mahali Fungua katika na Biblia zinaposema; kichwa cha kila mfululizo kinafungua masomo yake yote
 The Sundays and principal days (or every day) with the color the wheel paints them,Jumapili na sikukuu kuu (au kila siku) pamoja na rangi ambayo gurudumu linazipaka
 "The other colors the church allows, and the lower half's where the wheel splits a cell (in the feasts list too)","Rangi nyingine ambazo kanisa linaruhusu, na ya nusu ya chini pale gurudumu linapogawa kisanduku (pia katika orodha ya sikukuu)"
@@ -503,3 +502,16 @@ Hymnal topics,Mada za kitabu cha nyimbo
 "After the day's name, a hymnal mark for each section of the hymnal's index the day has (Advent, Reformation, a saint), opening its hymns","Baada ya jina la siku, alama ya kitabu cha nyimbo kwa kila sehemu ya faharasa ya kitabu cha nyimbo iliyo na siku hiyo (Majilio, Matengenezo, mtakatifu), inayofungua nyimbo zake"
 The color of the words on these days,Rangi ya maneno katika siku hizi
 No color appointed: drawn in stripes,Hakuna rangi iliyowekwa: imechorwa kwa milia
+Hymn of the Day,Wimbo wa siku
+Choose at least one kind of reading for the readings list.,Chagua angalau aina moja ya somo kwa orodha ya masomo.
+"Each day's readings, of the kinds chosen below, as the Feasts setting keeps the feasts","Masomo ya kila siku, ya aina zilizochaguliwa hapa chini, pamoja na sikukuu ambazo mpangilio wa Sikukuu unazibakiza"
+Hymn of the Day and suggestions,Wimbo wa siku na mapendekezo
+with propers,pamoja na sehemu za ibada
+Which hymns,Nyimbo zipi
+propers,sehemu za ibada
+hymns,nyimbo
+Listing the propers…,Kuorodhesha sehemu za ibada…
+Listing the hymns…,Kuorodhesha nyimbo…
+"The parts of the service the church lists with its readings (Introit, Gradual ...), after each set's readings","Sehemu za ibada ambazo kanisa huorodhesha pamoja na masomo yake (Introit, Gradual ...), baada ya masomo ya kila seti"
+"The propers alone (Introit, Gradual ...), without the readings, for the day's propers and the feasts' (and other dated days')","Sehemu za ibada pekee (Introit, Gradual ...), bila masomo, kwa siku na kwa sikukuu (na siku nyingine zenye tarehe)"
+"The hymns alone, for the day's propers and the feasts': the Hymn of the Day the LSB Hymn Selection Guide appoints, or that and the year's list of LCMS Worship's Hymn Suggestions (the one the readings show for the year)","Nyimbo pekee, kwa siku na kwa sikukuu: wimbo wa siku unaoteuliwa na LSB Hymn Selection Guide, au huo na orodha ya mwaka ya mapendekezo ya nyimbo ya LCMS Worship (ile ambayo masomo yanaonyesha kwa mwaka)"

@@ -233,6 +233,12 @@ navegador, sem instalar nada, para o ano litúrgico da roda ou uma série de at�
   - **Leituras**: as de cada dia, como as escolhem as caixas de Leituras e a
     configuração Festas; *com links*, cada uma abre onde dizem Bíblia e Abrir
     em, e o título de cada série abre todas as suas leituras juntas.
+    As caixas sob Leituras escolhem os tipos de leitura (no início como estão
+    as caixas de Leituras), e *com os próprios* acrescenta o intróito, o
+    gradual, etc.; marcar uma caixa por baixo marca também Leituras.
+    **Próprios** dá só os próprios e **Hinos**, onde a igreja tem hinos
+    (LSB), só os hinos: o hino do dia, ou esse e as sugestões de hinos da
+    LCMS Worship para o ano.
   - **Cores**: os domingos e dias principais (ou cada dia com nome, ou todos
     os dias) e a cor com que a roda pinta cada um; *outras cores* acrescenta
     as outras que a igreja permite e a cor da metade inferior.

@@ -235,6 +235,12 @@ de hasta 101:
   - **Lecturas**: las de cada día, según las elijan las casillas de Lecturas
     y el ajuste Fiestas; *con enlaces*, cada una se abre donde indican Biblia
     y Abrir en, y el título de cada serie abre todas sus lecturas juntas.
+    Las casillas bajo Lecturas eligen los tipos de lectura (al principio como
+    estén las casillas de Lecturas), y *con propios* añade el introito, el
+    gradual, etc.; marcar una casilla debajo marca también Lecturas.
+    **Propios** da los propios solos, y **Himnos**, donde la iglesia tiene
+    himnos (LSB), los himnos solos: el himno del día, o ese y las sugerencias
+    de himnos de LCMS Worship para el año.
   - **Colores**: los domingos y días principales (o cada día con nombre, o
     cada día) y el color con que la rueda pinta cada uno; *otros colores*
     añade los demás que la iglesia permite y el color de la mitad inferior.

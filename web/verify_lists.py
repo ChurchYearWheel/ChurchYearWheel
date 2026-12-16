@@ -100,6 +100,26 @@ def cases_for(key: str) -> list[dict]:
                 argv = [key] + span + sub + lat + ["--feasts", "all", "--bible", own, "--links", "biblegateway",
                                                    "--no-propers"]
                 out.append({"list": "readings", "fmt": fmt, "o": o, "argv": argv})
+            # With the hymns (reading_hymns): the Hymn of the Day, and with the year's suggestions.
+            if has_readings and str(settings.get("reading_hymns", "")).strip():
+                for site, which in (("none", "all"), ("biblegateway", "day")):
+                    o = dict(base, feastDetail="all", site=site, version=own, hymns=which)
+                    argv = [key] + span + sub + lat + ["--feasts", "all", "--bible", own, "--hymns", which]
+                    if site != "none":
+                        argv += ["--links", site]
+                    out.append({"list": "readings", "fmt": fmt, "o": o, "argv": argv})
+                # The hymns alone, as Download's Hymns list makes them.
+                o = dict(base, feastDetail="all", site="none", version=own, hymns="all", readings=False,
+                         propers=False, kinds=["day", "feasts", "dated"])
+                argv = [key] + span + sub + lat + ["--feasts", "all", "--bible", own, "--hymns", "all",
+                                                   "--no-readings", "--no-propers", "--readings", "day,feasts,dated"]
+                out.append({"list": "readings", "fmt": fmt, "o": o, "argv": argv})
+            # The propers alone, without the readings.
+            if has_readings and str(settings.get("reading_propers", "")).strip():
+                o = dict(base, feastDetail="all", site="biblegateway", version=own, readings=False)
+                argv = [key] + span + sub + lat + ["--feasts", "all", "--bible", own, "--links", "biblegateway",
+                                                   "--no-readings"]
+                out.append({"list": "readings", "fmt": fmt, "o": o, "argv": argv})
             for days, every, detail in (("principal", False, "all"), ("all", True, "festivals"),
                                         ("named", False, "principal")):
                 o = dict(base, feastDetail=detail, days=days, every=every)

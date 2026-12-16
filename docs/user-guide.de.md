@@ -238,6 +238,12 @@ oder eine Reihe von bis zu 101:
     Einstellung Feste sie wählen; *mit Links* öffnet jede dort, wo Bibel und
     Öffnen in es sagen, und die Überschrift jeder Reihe öffnet alle ihre
     Lesungen zusammen.
+    Die Kästchen unter Lesungen wählen die Arten von Lesung (zunächst wie die
+    Lesungen-Kästchen stehen), und *mit Proprium* fügt Introitus, Graduale
+    usw. hinzu; ein Häkchen darunter setzt auch Lesungen. **Proprium** gibt
+    das Proprium allein, und **Lieder**, wo die Kirche Lieder hat (LSB), die
+    Lieder allein: das Wochenlied oder dieses und die Liedvorschläge von LCMS
+    Worship für das Jahr.
   - **Farben**: die Sonntage und Hauptfeste (oder jeder benannte Tag oder
     jeder Tag) und die Farbe, in der das Rad jeden malt; *weitere Farben* fügt
     die anderen hinzu, die die Kirche erlaubt, und die Farbe der unteren Hälfte.

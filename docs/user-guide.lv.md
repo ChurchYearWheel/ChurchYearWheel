@@ -222,6 +222,11 @@ gadam:
   - **Lasījumi**: katras dienas, kā tos izvēlas Lasījumu rūtiņas un Svētku
     iestatījums; *ar saitēm* katrs atveras tur, kur norāda Bībele un Atvērt,
     un katras sērijas virsraksts atver visus tās lasījumus.
+    Rūtiņas zem Lasījumiem izvēlas lasījumu veidus (sākumā kā Lasījumu
+    rūtiņas), un *ar propriju* pievieno introitu, graduālu u. c.; atzīmējot
+    rūtiņu zem tā, atzīmējas arī Lasījumi. **Proprijs** dod tikai propriju,
+    un **Dziesmas**, kur baznīcai ir dziesmas (LSB), tikai dziesmas: dienas
+    dziesmu vai to un LCMS Worship gada dziesmu ieteikumus.
   - **Krāsas**: svētdienas un galvenās dienas (vai katra nosaukta diena, vai
     katra diena) un krāsa, ar kuru rats katru krāso; *citas krāsas* pievieno
     citas baznīcas atļautās krāsas un apakšējās puses krāsu.

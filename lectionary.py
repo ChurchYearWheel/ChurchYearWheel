@@ -650,6 +650,98 @@ def split_propers(items: list[dict], propers: set[str]) -> tuple[list[dict], lis
             [it for it in items if it["kind"] in propers])
 
 
+# Which hymns a readings list gives with each set (--hymns): none; the Hymn of
+# the Day (kind hymn_lsb: the LSB Hymn Selection Guide's); or that and the
+# year's list of LCMS Worship's Hymn Suggestions, the one the page shows for
+# the year (church_year.js: hymnListFor).
+HYMN_CHOICES = ("none", "day", "all")
+GUIDE_HYMN = "hymn_lsb"
+
+
+def hymn_list_year(source: str) -> int:
+    """"One-year 2025–26" -> 2025."""
+    m = re.search(r"(\d{4})", source or "")
+    return int(m.group(1)) if m else 0
+
+
+def hymn_lists(hymns: list[dict]) -> list[dict]:
+    """A set's lists of suggested hymns, one per year and series, oldest
+    first: [{source, year, also, items}].  A list printed again unchanged in a
+    later year is one list, the later year's, naming the earlier (page.js:
+    hymnLists)."""
+    lists: list[dict] = []
+    for it in hymns:
+        if it["kind"] == GUIDE_HYMN:
+            continue
+        lst = next((x for x in lists if x["source"] == it.get("source", "")), None)
+        if lst is None:
+            lst = {"source": it.get("source", ""), "year": hymn_list_year(it.get("source", "")),
+                   "also": [], "items": []}
+            lists.append(lst)
+        lst["items"].append(it)
+    lists.sort(key=lambda x: x["year"])
+
+    def services(lst: dict) -> list[tuple]:
+        order: list[str] = []
+        for it in lst["items"]:
+            if it.get("service", "") not in order:
+                order.append(it.get("service", ""))
+        return [(s, [(it["kind"], it["reading"]) for it in lst["items"] if it.get("service", "") == s])
+                for s in order]
+
+    out: list[dict] = []
+    for lst in lists:
+        twin = next((x for x in out if services(x) == services(lst)), None)
+        if twin:
+            twin["also"] = twin["also"] + [twin["source"]]
+            twin["source"], twin["year"], twin["items"] = lst["source"], lst["year"], lst["items"]
+        else:
+            out.append(lst)
+    return sorted(out, key=lambda x: x["year"])
+
+
+def hymn_list_for(lists: list[dict], year: int, one_year: bool) -> Optional[dict]:
+    """The list a year shows: its own when there is one, else the lists in
+    turn year by year from the first (the three-year series' every third
+    year).  A saint's day keeps both series' lists: the church's own first."""
+    mine = [x for x in lists if x["source"].startswith("One-year") == one_year]
+    if mine:
+        lists = mine
+    if not lists:
+        return None
+    for x in lists:
+        if x["year"] == year or any(hymn_list_year(s) == year for s in x["also"]):
+            return x
+    step = 3 if (len(lists) > 1 and all((x["year"] - lists[0]["year"]) % 3 == 0 for x in lists)
+                 and any(x["source"].startswith("Series ") for x in lists)) else 1
+    n = len(lists)
+    return lists[((year - lists[0]["year"]) // step) % n]
+
+
+def chosen_hymns(hymns: list[dict], which: str, year: int, one_year: bool) -> tuple[list[dict], str]:
+    """A set's hymns for a list (--hymns), and the list they come from: the
+    Hymn of the Day, then with `all` the year's suggestions in their order,
+    each named for its service where a day has two (Christmas Dawn ...)."""
+    if which == "none" or not hymns:
+        return [], ""
+    guide = [it for it in hymns if it["kind"] == GUIDE_HYMN]
+    lst = hymn_list_for(hymn_lists(hymns), year, one_year) if which == "all" else None
+    if not lst:
+        return guide, ""
+    several = len({it.get("service", "") for it in lst["items"]}) > 1
+    out = [dict(it, label=f"{it['service']}: {it['label']}") if several and it.get("service") else it
+           for it in lst["items"]]
+    # The Guide's Hymn of the Day after them, unless the list sings it (page.js: hymnLine).
+    sung = {n for it in lst["items"] for n in hymn_numbers(it["reading"])}
+    out += [it for it in guide if not any(n in sung for n in hymn_numbers(it["reading"]))]
+    return out, ", ".join([lst["source"]] + lst["also"])
+
+
+def hymn_numbers(text: str) -> list[str]:
+    """"343 Prepare the Royal Highway or 340/1 Lift Up ...": the numbers in a hymn's text (page.js: hymnNumbersIn)."""
+    return re.findall(r"\b(?:(?:TLH|LW|WS|ELH|WH) )?\d+", text)
+
+
 def plain(item: dict) -> dict:
     """A reading as the formats write it, without its link citation."""
     return {k: v for k, v in item.items() if k != "cite"}
@@ -657,14 +749,19 @@ def plain(item: dict) -> dict:
 
 def records(year: T.Year, index: dict, start: Optional[str], end: Optional[str],
             kinds=READING_CATEGORIES, site: str = "none", version: str = "ESV",
-            feasts: str = "all", with_propers: bool = True) -> list[dict]:
+            feasts: str = "all", with_propers: bool = True, hymns: str = "none",
+            with_readings: bool = True) -> list[dict]:
     """Each day's readings of the kinds asked for (READING_CATEGORIES), as the
     formats write them.  With a site, each reading also has `links`: its
     parts, and where each opens.  A set's parts of the service
     (`reading_propers`: an Introit, a Gradual ...) come apart from its
     readings, as `propers`, unless `with_propers` is false; the set's link
-    opens only its readings."""
+    opens only its readings.  With `hymns` (HYMN_CHOICES) a set also has its
+    `hymns`: the Hymn of the Day, or that and the year's suggestions.  Without
+    `with_readings` the readings themselves are left out, for a list of the
+    propers or the hymns alone; a set with nothing left is left out."""
     names = day_names(year, feasts)
+    one_year = year.tradition.key.endswith("one-year")
     numbering = bible.numbering_books(year.settings.get("verse_numbering", ""))
     own = propers_of(year.settings)
 
@@ -680,11 +777,18 @@ def records(year: T.Year, index: dict, start: Optional[str], end: Optional[str],
         readings, parts = split_propers(s["items"], own)
         if not with_propers:
             parts = []
+        if not with_readings:
+            readings = []
         out = {"title": title, **link(readings or parts), "readings": [item(it) for it in readings]}
         if parts:
             out["propers"] = [item(it) for it in parts]
             if site != "none" and readings:
                 out["propers_link"] = link(parts)["link"]
+        sung, source = chosen_hymns(s.get("hymns", []), hymns, year.year, one_year)
+        if sung:
+            out["hymns"] = [{k: it[k] for k in ("kind", "label", "reading")} for it in sung]
+            if source:
+                out["hymns_source"] = source
         return out
 
     recs = []
@@ -695,6 +799,10 @@ def records(year: T.Year, index: dict, start: Optional[str], end: Optional[str],
         sets = [s for s in index[day] if s["category"] in kinds]
         if not with_propers:
             sets = [s for s in sets if any(it["kind"] not in own for it in s["items"])]
+        if not with_readings:
+            sets = [s for s in sets
+                    if (with_propers and any(it["kind"] in own for it in s["items"]))
+                    or chosen_hymns(s.get("hymns", []), hymns, year.year, one_year)[0]]
         if not sets:
             continue
         # A day's own propers have no title of their own: they carry its name.
@@ -719,7 +827,7 @@ def as_csv(recs: list[dict], span: bool, linked: bool, **_) -> str:
     rows = []
     for r in recs:
         for s in r["sets"]:
-            for it in s["readings"] + s.get("propers", []):
+            for it in s["readings"] + s.get("propers", []) + s.get("hymns", []):
                 rows.append(([r["church_year"]] if span else []) + [r["date"], r["weekday"]]
                             + ([r.get("own_date", "")] if own else [])
                             + [" / ".join(r["names"]), s["title"], it["kind"], it["label"],
@@ -728,7 +836,8 @@ def as_csv(recs: list[dict], span: bool, linked: bool, **_) -> str:
     return out.csv_text(header, rows)
 
 
-def as_json(recs: list[dict], heading: str, key: str, linked: bool, version: str, **_) -> str:
+def as_json(recs: list[dict], heading: str, key: str, linked: bool, version: str,
+            readings: bool = True, **_) -> str:
     days = []
     for r in recs:
         sets = []
@@ -742,9 +851,12 @@ def as_json(recs: list[dict], heading: str, key: str, linked: bool, version: str
             parts = [{k: it[k] for k in ("kind", "label", "reading")} | ({"urls": _urls(it)} if linked else {})
                      for it in s.get("propers", [])]
             sets.append({"title": s["title"], **({"url": s["link"]} if "link" in s else {}),
-                         "readings": items,
+                         **({"readings": items} if readings else {}),
                          **({"propers": parts} if parts else {}),
-                         **({"propers_url": s["propers_link"]} if "propers_link" in s else {})})
+                         **({"propers_url": s["propers_link"]} if "propers_link" in s else {}),
+                         **({"hymns": [{k: it[k] for k in ("kind", "label", "reading")} for it in s["hymns"]]}
+                            if s.get("hymns") else {}),
+                         **({"hymns_source": s["hymns_source"]} if "hymns_source" in s else {})})
         day = {k: r[k] for k in ("date", "weekday", "own_date", "names") if k in r}
         day["sets"] = sets
         days.append(day)
@@ -758,6 +870,12 @@ def _set_heading(s: dict) -> str:
 
 # What a set's parts of the service (reading_propers) are headed.
 PROPERS = "Propers"
+# What a set's hymns (--hymns) are headed, with the list they come from.
+HYMNS = "Hymns"
+
+
+def _hymns_heading(s: dict) -> str:
+    return HYMNS + (f" ({s['hymns_source']})" if s.get("hymns_source") else "")
 
 
 def _notes(linked: bool, site: str, version: str) -> list[str]:
@@ -767,7 +885,7 @@ def _notes(linked: bool, site: str, version: str) -> list[str]:
 
 
 def as_md(recs: list[dict], heading: str, calendar: str, linked: bool, site: str,
-          version: str, **_) -> str:
+          version: str, readings: bool = True, **_) -> str:
     body = []
     for r in recs:
         body += [f"## {out.md_escape(out.long_date(r, calendar))}"
@@ -778,10 +896,14 @@ def as_md(recs: list[dict], heading: str, calendar: str, linked: bool, site: str
             line = lambda it: (f"- {out.md_escape(it['label'])}: "
                                + ("".join(out.md_link(t, u) for t, u in it["links"]) if linked
                                   else out.md_escape(it["reading"])))
-            body += [line(it) for it in s["readings"]] + [""]
+            if readings:
+                body += [line(it) for it in s["readings"]] + [""]
             if s.get("propers"):
                 head = out.md_link(PROPERS, s["propers_link"]) if "propers_link" in s else PROPERS
                 body += [f"*{head}*", ""] + [line(it) for it in s["propers"]] + [""]
+            if s.get("hymns"):
+                body += [f"*{out.md_escape(_hymns_heading(s))}*", ""]
+                body += [f"- {out.md_escape(it['label'])}: {out.md_escape(it['reading'])}" for it in s["hymns"]] + [""]
     return out.md_page(heading, _notes(linked, site, version), body, "lectionary.py")
 
 
@@ -810,6 +932,11 @@ def as_html(recs: list[dict], heading: str, calendar: str, linked: bool, site: s
                 body.append("<h4>" + (out.html_link(PROPERS, s["propers_link"]) if "propers_link" in s
                                       else e(PROPERS)) + "</h4>")
                 body.append(table(s["propers"], "readings propers"))
+            if s.get("hymns"):
+                body.append(f"<h4>{e(_hymns_heading(s))}</h4>")
+                body.append('<table class="readings hymns">' + "".join(
+                    f"<tr><td>{e(it['label'])}</td><td>{e(it['reading'])}</td></tr>" for it in s["hymns"])
+                    + "</table>")
     return out.html_page(heading, _notes(linked, site, version), body, "lectionary.py")
 
 
@@ -829,6 +956,9 @@ def as_ics(recs: list[dict], heading: str, key: str, **_) -> str:
                 for it in s["propers"]:
                     body.append(f"{it['label']}: {it['reading']}")
                     body += _urls(it)
+            if s.get("hymns"):
+                body.append(_hymns_heading(s) + ":")
+                body += [f"{it['label']}: {it['reading']}" for it in s["hymns"]]
         events.append(out.ics_event(f"{key}-{r['date'].replace('-', '')}@churchyearwheel",
                                     r["date"], stamp, " / ".join(r["names"]) or "Readings",
                                     "\n".join(body)))
@@ -872,6 +1002,14 @@ def main(argv: Optional[list[str]] = None) -> int:
                    help="leave out the parts of the service the church lists with its readings "
                         "(tradition.csv reading_propers: LCMS Introit, Gradual and Verse), for a "
                         "lector's list of the readings alone")
+    p.add_argument("--no-readings", dest="readings_too", action="store_false",
+                   help="leave the readings themselves out: a list of the propers (and hymns) alone, "
+                        "or with --no-propers and --hymns of the hymns alone")
+    p.add_argument("--hymns", choices=HYMN_CHOICES, default="none",
+                   help="the hymns to give with each set, where the church has them (tradition.csv "
+                        "reading_hymns: LSB's): none (the default); day, the Hymn of the Day the LSB "
+                        "Hymn Selection Guide appoints; all, that and the year's list of LCMS "
+                        "Worship's Hymn Suggestions, the one the web page shows for the year")
     out.add_feasts(p, T.FEAST_DETAIL)
     out.add_data(p)
     out.add_year_options(p)
@@ -888,6 +1026,8 @@ def main(argv: Optional[list[str]] = None) -> int:
         return out.list_churches(lambda t: "" if source_readings(T.Source(data, t))
                                  else "   (no readings yet)", data)
     fmt = out.output_format(p, a, FORMATS)
+    if not a.readings_too and not a.propers and a.hymns == "none":
+        p.error("--no-readings with --no-propers leaves nothing: add --hymns day or --hymns all")
     try:
         kinds = parse_categories(a.readings or "")
     except ValueError as exc:
@@ -937,13 +1077,16 @@ def main(argv: Optional[list[str]] = None) -> int:
         if not index:
             print(f"✗ {year.tradition.label} has no readings yet", file=sys.stderr)
             return 1
-        recs += records(year, index, start, end, kinds, a.links, version, feasts, a.propers)
-    heading = out.heading(year.tradition.label, "readings", first, last)
+        recs += records(year, index, start, end, kinds, a.links, version, feasts, a.propers, a.hymns,
+                        a.readings_too)
+    # A list without the readings is named for what it holds: propers, or hymns.
+    what = "readings" if a.readings_too else "propers" if a.propers else "hymns"
+    heading = out.heading(year.tradition.label, what, first, last)
     text = FORMATS[fmt](recs, heading=heading, key=year.tradition.key, span=first != last,
                         linked=a.links != "none", site=a.links, version=version,
-                        calendar=year.calendar)
+                        calendar=year.calendar, readings=a.readings_too)
     return out.write(text, a.output, out.default_name(key if named else None, first, last,
-                                                       "readings", fmt), f"{len(recs)} days")
+                                                       what, fmt), f"{len(recs)} days")
 
 
 if __name__ == "__main__":

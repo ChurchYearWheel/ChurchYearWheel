@@ -237,6 +237,12 @@ rangkaian hingga 101 tahun:
     pengaturan Hari raya; *dengan tautan*, masing-masing terbuka di tempat
     yang ditunjuk Alkitab dan Buka di, dan judul setiap seri membuka semua
     bacaannya.
+    Kotak di bawah Bacaan memilih jenis bacaan (mula-mula seperti kotak
+    Bacaan), dan *dengan propria* menambahkan introitus, graduale, dan
+    seterusnya; mencentang kotak di bawahnya juga mencentang Bacaan.
+    **Propria** memberi propria saja, dan **Nyanyian**, bila gereja memiliki
+    nyanyian (LSB), nyanyian saja: nyanyian hari ini, atau itu dan saran
+    nyanyian LCMS Worship untuk tahun itu.
   - **Warna**: hari-hari Minggu dan hari-hari utama (atau setiap hari bernama,
     atau setiap hari) dan warna yang dipakai roda untuk masing-masing; *warna
     lain* menambahkan warna lain yang diizinkan gereja dan warna paruh bawah.

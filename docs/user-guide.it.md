@@ -235,6 +235,12 @@ fino a 101:
   - **Letture**: quelle di ogni giorno, come le scelgono le caselle Letture e
     l'impostazione Feste; *con link*, ognuna si apre dove dicono Bibbia e Apri
     in, e il titolo di ogni serie apre tutte le sue letture insieme.
+    Le caselle sotto Letture scelgono i tipi di lettura (all'inizio come sono
+    le caselle Letture) e *con il proprio* aggiunge introito, graduale ecc.;
+    spuntare una casella sotto spunta anche Letture. **Proprio** dà il
+    proprio da solo e **Inni**, dove la chiesa ha inni (LSB), gli inni da
+    soli: l'inno del giorno, oppure questo e i suggerimenti di inni di LCMS
+    Worship per l'anno.
   - **Colori**: le domeniche e i giorni principali (o ogni giorno con nome, o
     ogni giorno) e il colore con cui la ruota dipinge ciascuno; *altri colori*
     aggiunge gli altri che la chiesa permette e il colore della metà inferiore.

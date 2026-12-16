@@ -4249,6 +4249,24 @@ const listReadings = $('listReadings'), listLinks = $('listLinks'), listColors =
 const listDays = $('listDays'), listEvery = $('listEvery'), listFeasts = $('listFeasts');
 const listMajor = $('listMajor'), listFeastLinks = $('listFeastLinks'), listFormat = $('listFormat');
 const listOverview = $('listOverview');
+// The readings list's own choices: its kinds of reading (as the Readings
+// boxes, which they start from), the propers, and the hymns.
+const listKindBoxes = Array.from($('listKinds').querySelectorAll('input[data-list-reading]'));
+const listPropers = $('listPropers'), listHymns = $('listHymns');
+const listPropersList = $('listPropersList'), listHymnsList = $('listHymnsList');
+// A choice under a list (its kinds, its options) picks the list too, and the
+// last kind of reading unticked puts the readings list away.
+for (const [parent, row] of [[listReadings, 'listKinds'], [listReadings, 'listPropersRow'], [listReadings, 'listReadingsOpts'],
+                             [listHymnsList, 'listHymnsOpts']]) {
+  $(row).addEventListener('change', ev => {
+    if (row === 'listKinds' && !listKindsOn().length) { listReadings.checked = false; return; }
+    if (ev.target.checked !== false) parent.checked = true;
+  });
+}
+for (const [parent, ids] of [[listColors, ['listDays', 'listEvery']], [listFeasts, ['listMajor', 'listFeastLinks']]]) {
+  for (const id of ids) $(id).addEventListener('change', ev => { if (ev.target.checked !== false) parent.checked = true; });
+}
+const listKindsOn = () => listKindBoxes.filter(b => b.checked && !b.parentElement.hidden).map(b => b.dataset.listReading);
 const LISTS = window.ChurchYearLists;
 // The page's own link makers, for the lists' links (as the readout makes them).
 const LIST_LINKS = { parts: readingParts, group: groupUrl, feast: feastUrlFor, numbering: numberingBooks };
@@ -4298,6 +4316,28 @@ $('filesBtn').addEventListener('click', () => {
   if (!bibleLinks) listLinks.checked = false;
   if (!feastLinks) listFeastLinks.checked = false;
   if (!hasReadings()) listReadings.checked = false;
+  // The kinds this church has, ticked as the Readings boxes are; its propers
+  // as the Propers box is; the hymns where it has them (reading_hymns).
+  const kinds = hasReadings() ? readingKindsOf(currentTradition()) : [];
+  for (const b of listKindBoxes) {
+    const main = readingBoxes.find(m => m.dataset.reading === b.dataset.listReading);
+    b.parentElement.hidden = kinds.indexOf(b.dataset.listReading) < 0;
+    b.checked = !!main && main.checked;
+  }
+  $('listKinds').hidden = !hasReadings() || kinds.length < 2;
+  if (kinds.length === 1) for (const b of listKindBoxes) b.checked = !b.parentElement.hidden;
+  // The propers: with the readings (as the Propers box is), or a list of their own.
+  const parts = hasReadings() ? propersOf(currentTradition()) : [];
+  const partNames = parts.length ? '(' + parts.map(k => kindLabel(currentTradition(), k)).join(', ') + ')' : '';
+  $('listPropersRow').hidden = $('listPropersOwn').hidden = !parts.length;
+  $('listPropersName').textContent = $('listPropersListName').textContent = partNames;
+  listPropers.checked = propersBox.checked;
+  if (!parts.length) listPropersList.checked = false;
+  // The hymns, a list of their own where the church has them (reading_hymns).
+  const hymnsHere = hasReadings()
+    && !!String(((DATA.profiles[currentTradition()] || {}).settings || {}).reading_hymns || '').trim();
+  $('listHymnsOwn').hidden = $('listHymnsOpts').hidden = !hymnsHere;
+  if (!hymnsHere) listHymnsList.checked = false;
   filesYearsNote();
   if (filesDialog.showModal) filesDialog.showModal(); else filesDialog.setAttribute('open', '');
 });
@@ -4406,8 +4446,11 @@ filesMake.addEventListener('click', async () => {
   const from = Math.round(+filesFrom.value), to = Math.round(+filesTo.value);
   const width = Math.max(500, Math.min(16000, Math.round(+filesWidth.value) || 5000));
   if (!(to >= from) || to - from + 1 > MAX_FILE_YEARS || from < FIRST_YEAR || to > LAST_YEAR) { filesYearsNote(); return; }
-  const lists = [listReadings, listColors, listFeasts, listOverview].filter(b => b.checked && !b.closest('[hidden]'));
+  const lists = [listReadings, listPropersList, listHymnsList, listColors, listFeasts, listOverview].filter(b => b.checked && !b.closest('[hidden]'));
   if (!filesSvg.checked && !filesPng.checked && !lists.length) { filesStatus.textContent = T('Choose the wheel, a list, or both.'); return; }
+  if (listReadings.checked && !listReadings.closest('[hidden]') && !listKindsOn().length) {
+    filesStatus.textContent = T('Choose at least one kind of reading for the readings list.'); return;
+  }
   if (listFeasts.checked && feastBox.value === 'none' && !listMajor.checked) {
     filesStatus.textContent = T('The Feasts setting is None: choose another, or “with major days”, for a feasts list.'); return;
   }
@@ -4432,12 +4475,20 @@ filesMake.addEventListener('click', async () => {
     const type = { csv: 'text/csv', html: 'text/html', ics: 'text/calendar', json: 'application/json', md: 'text/markdown' }[fmt];
     const add = (made, t) => files.push({ name: made.name, blob: new Blob([made.text], { type: (t || type) + ';charset=utf-8' }) });
     for (const box of lists) {
-      filesStatus.textContent = box === listReadings ? T('Listing the readings…') : box === listColors ? T('Listing the colors…')
+      filesStatus.textContent = box === listReadings ? T('Listing the readings…') : box === listPropersList ? T('Listing the propers…')
+        : box === listHymnsList ? T('Listing the hymns…') : box === listColors ? T('Listing the colors…')
         : box === listOverview ? T('Listing the years…') : T('Listing the feasts…');
       await new Promise(r => setTimeout(r));
       if (box === listReadings) {
-        add(LISTS.readingsList(DATA, Object.assign({}, o, { kinds: readingsOn(), propers: propersBox.checked,
+        add(LISTS.readingsList(DATA, Object.assign({}, o, { kinds: listKindsOn(),
+          propers: $('listPropersRow').hidden ? propersBox.checked : listPropers.checked,
           site: listLinks.checked ? siteBox.value : 'none', version: bibleBox.value || bibleDefault() }), fmt, LIST_LINKS));
+      } else if (box === listPropersList || box === listHymnsList) {
+        // The propers or the hymns alone, for the day's own sets, the feasts' and other dated days'.
+        const kinds = ['day', 'feasts', 'dated'].filter(k => readingKindsOf(key).indexOf(k) >= 0);
+        add(LISTS.readingsList(DATA, Object.assign({}, o, { kinds: kinds, readings: false,
+          propers: box === listPropersList, hymns: box === listHymnsList ? listHymns.value : 'none',
+          site: 'none', version: bibleBox.value || bibleDefault() }), fmt, LIST_LINKS));
       } else if (box === listOverview) {
         // One row a year has no calendar form (colors.py refuses it): with iCalendar it comes as CSV.
         if (fmt === 'ics') add(LISTS.overviewList(DATA, o, 'csv'), 'text/csv');

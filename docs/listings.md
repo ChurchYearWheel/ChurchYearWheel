@@ -261,6 +261,25 @@ set's heading opens only its readings. `--no-propers` leaves them out: a
 lector's list, which `--format html --links` makes printable, each heading
 opening that day's readings at Bible Gateway.
 
+A church with hymns kept with its readings (`reading_hymns`: LSB's, in
+`data/readings/lsb-hymns.csv`) can have them listed too, under *Hymns*, after
+each set's propers. `--hymns day` gives the Hymn of the Day the LSB Hymn
+Selection Guide appoints; `--hymns all` gives the year's list of LCMS
+Worship's Hymn Suggestions, the one the web page shows for the year (its own
+year's list, else the lists in turn), each hymn after the part of the service
+it is for, with the Guide's Hymn of the Day after them when the list does not
+sing it; the heading names the list. The default is `--hymns none`.
+
+`--no-readings` leaves the readings themselves out, for a list of the
+propers alone, or with `--no-propers` and `--hymns` of the hymns alone (the
+page's Propers and Hymns lists); the file is named and headed for what it
+holds (`..._propers.csv`, `..._hymns.csv`).
+
+```
+python lectionary.py lcms-one-year 2026 --hymns all -o hymns.html --readings day,feasts
+python lectionary.py lcms-one-year 2026 --no-readings --no-propers --hymns all --readings day,feasts,dated
+```
+
 `--feasts` (all, festivals, principal, none; default: config.csv's
 `feast_detail`) works as the page's Feasts menu: a feast it leaves off has
 its readings left off too, and so does one outranked, moved to another day,

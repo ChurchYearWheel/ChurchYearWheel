@@ -387,6 +387,9 @@ html:not(.cy-page) .cy-app .stage:not(.grabbable) { touch-action: pan-x pan-y; }
 .cy-app dialog.files #filesWidth { width: 4.8rem; }
 .cy-app dialog.files select { width: auto; max-width: 100%; }
 .cy-app dialog.files .row.sub { margin-left: 1.6rem; align-items: center; }
+.cy-app dialog.files #listHymnsRow label { display: flex; gap: .4rem; align-items: center; min-width: 0; flex: 1; }
+.cy-app dialog.files #listHymnsRow select { flex: 1; min-width: 0; }
+.cy-app dialog.files .row.sub.kinds { display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: 0 .8rem; align-items: baseline; }
 /* Make a page: its long menu choices wrap or shrink rather than widen the window. */
 .cy-app dialog.files form > *, .cy-app dialog.files .group > * { min-width: 0; }
 .cy-app dialog.files .group label { white-space: normal; }

@@ -9,8 +9,8 @@ day,offset,when,cycle,variant,title,kind,reading,service,source
 #     (LCMS-Worship-Hymn-Of-The-Day-List-By-LSB-Number.pdf).  Occasions that are
 "#     not days of the calendar (Mission Observance, Christian Education ...) are left out."
 "#   the other hymn_ kinds: LCMS Worship's yearly ""Hymn Suggestions"" for the"
-#     one-year series (2020-21 to 2025-26) and the three-year series (A 2022-23
-"#     and 2025-26, B 2020-21 and 2023-24, C 2021-22 and 2024-25), each by a"
+#     one-year series (2020-21 to 2026-27) and the three-year series (A 2022-23
+"#     and 2025-26, B 2020-21, 2023-24 and 2026-27, C 2021-22 and 2024-25), each by a"
 "#     pastor or cantor (tradition.csv hymn_credits), with the part of the service each hymn"
 "#     is for (Entrance, Of the Day, Distribution, Closing, Offertory ...)."
 "#     A list is a year's (`source`), and every list is kept every year: the page"
@@ -5812,3 +5812,864 @@ trinity,,,C,three-year,,hymn_distribution,"505 Triune God, Be Thou Our Stay",The
 trinity,,,C,three-year,,hymn_distribution,506 Glory Be to God the Father,The Holy Trinity,Series C 2024–25
 trinity,,,C,three-year,,hymn_distribution,504 Father Most Holy,The Holy Trinity,Series C 2024–25
 trinity,,,C,three-year,,hymn_closing,"941 We Praise You and Acknowledge You, O God",The Holy Trinity,Series C 2024–25
+"# LCMS Worship's Hymn Suggestions for 2026-27 (one-year series; Series B), added December 2026: read as the"
+"#   others (each column apart), headings matched to the day by their dates.  Vigil of Easter (Series B):"
+"#   the hymn printed ""After last OT Reading"" is kind hymn_after_ot.  Mended: a hymn title printed twice"
+"#   in part (598 ""Baptismal Baptismal Waters"") and a URL broken over two lines."
+advent:1,,,,one-year,,hymn_entrance,331 The Advent of Our King,First Sunday in Advent,One-year 2026–27
+advent:1,,,,one-year,,hymn_day,"332 Savior of the Nations, Come",First Sunday in Advent,One-year 2026–27
+advent:1,,,,one-year,,hymn_distribution,"634 The Death of Jesus Christ, Our Lord",First Sunday in Advent,One-year 2026–27
+advent:1,,,,one-year,,hymn_distribution,"350 Come, Thou Precious Ransom, Come",First Sunday in Advent,One-year 2026–27
+advent:1,,,,one-year,,hymn_distribution,"335 O Bride of Christ, Rejoice",First Sunday in Advent,One-year 2026–27
+advent:1,,,,one-year,,hymn_closing,"334 O Lord, How Shall I Meet You",First Sunday in Advent,One-year 2026–27
+advent:2,,,,one-year,,hymn_entrance,659 Lord of Our Life,Second Sunday in Advent,One-year 2026–27
+advent:2,,,,one-year,,hymn_day,514 The Bridegroom Soon Will Call Us,Second Sunday in Advent,One-year 2026–27
+advent:2,,,,one-year,,hymn_distribution,639 Wide Open Stand the Gates,Second Sunday in Advent,One-year 2026–27
+advent:2,,,,one-year,,hymn_distribution,508 The Day is Surely Drawing Near,Second Sunday in Advent,One-year 2026–27
+advent:2,,,,one-year,,hymn_distribution,336 Lo! He Comes with Clouds Descending,Second Sunday in Advent,One-year 2026–27
+advent:2,,,,one-year,,hymn_closing,333 Once He Came in Blessing,Second Sunday in Advent,One-year 2026–27
+advent:3,,,,one-year,,hymn_entrance,"347 Comfort, Comfort Ye My People",Third Sunday in Advent,One-year 2026–27
+advent:3,,,,one-year,,hymn_day,"354 Arise, O Christian People",Third Sunday in Advent,One-year 2026–27
+advent:3,,,,one-year,,hymn_distribution,345 Hark! A Thrilling Voice Is Sounding,Third Sunday in Advent,One-year 2026–27
+advent:3,,,,one-year,,hymn_distribution,"636 Soul, Adorn Yourself with Gladness",Third Sunday in Advent,One-year 2026–27
+advent:3,,,,one-year,,hymn_distribution,344 On Jordan's Bank the Baptist's Cry,Third Sunday in Advent,One-year 2026–27
+advent:3,,,,one-year,,hymn_closing,349 Hark the Glad Sound,Third Sunday in Advent,One-year 2026–27
+advent:4,,,,one-year,,hymn_entrance,"355 O Savior, Rend the Heavens Wide",Fourth Sunday in Advent,One-year 2026–27
+advent:4,,,,one-year,,hymn_day,"357 O Come, O Come, Emmanuel",Fourth Sunday in Advent,One-year 2026–27
+advent:4,,,,one-year,,hymn_distribution,343 Prepare the Royal Highway,Fourth Sunday in Advent,One-year 2026–27
+advent:4,,,,one-year,,hymn_distribution,"623 Lord Jesus Christ, We Humbly Pray",Fourth Sunday in Advent,One-year 2026–27
+advent:4,,,,one-year,,hymn_distribution,352 Let the Earth Now Praise the Lord,Fourth Sunday in Advent,One-year 2026–27
+advent:4,,,,one-year,,hymn_closing,346 When All the World Was Cursed,Fourth Sunday in Advent,One-year 2026–27
+christmas_eve,,,,one-year,,hymn_day,358 From Heaven Above to Earth I Come,Christmas Eve,One-year 2026–27
+christmas,,,,one-year,,hymn_day,"382 We Praise You, Jesus, at Your Birth or 384 Of the Father's Love Begotten or 375 Come, Your Hearts and Voices Raising",Christmas Day,One-year 2026–27
+after_christmas:1,,,,one-year,,hymn_entrance,390 Let Us All with Gladsome Voice,First Sunday after Christmas,One-year 2026–27
+after_christmas:1,,,,one-year,,hymn_day,389 Let All Together Praise our God,First Sunday after Christmas,One-year 2026–27
+after_christmas:1,,,,one-year,,hymn_distribution,"618 I Come, O Savior, to Thy Table",First Sunday after Christmas,One-year 2026–27
+after_christmas:1,,,,one-year,,hymn_distribution,"619 Thy Body, Given for Me, O Savior",First Sunday after Christmas,One-year 2026–27
+after_christmas:1,,,,one-year,,hymn_distribution,938 In Peace and Joy I Now Depart (Nunc Dimittis),First Sunday after Christmas,One-year 2026–27
+after_christmas:1,,,,one-year,,hymn_closing,"897 O Rejoice, Ye Christians, Loudly",First Sunday after Christmas,One-year 2026–27
+12-27,,,,,"St. John, Apostle and Evangelist",hymn_entrance,381 Let Our Gladness Have No End,St. John,One-year 2026–27
+12-27,,,,,"St. John, Apostle and Evangelist",hymn_day,523 O Word of God Incarnate,St. John,One-year 2026–27
+12-27,,,,,"St. John, Apostle and Evangelist",hymn_distribution,403 O Savior of Our Fallen Race,St. John,One-year 2026–27
+12-27,,,,,"St. John, Apostle and Evangelist",hymn_distribution,621 Let All Mortal Flesh Keep Silence,St. John,One-year 2026–27
+12-27,,,,,"St. John, Apostle and Evangelist",hymn_closing,578 Thy Strong Word,St. John,One-year 2026–27
+12-31,,,,,Eve of the Circumcision and Name of Jesus (New Year's Eve),hymn_entrance,"733 O God, Our Help in Ages Past",Eve of the Circumcision and Name of Jesus,One-year 2026–27
+12-31,,,,,Eve of the Circumcision and Name of Jesus (New Year's Eve),hymn_day,896 Now Greet the Swiftly Changing Year,Eve of the Circumcision and Name of Jesus,One-year 2026–27
+12-31,,,,,Eve of the Circumcision and Name of Jesus (New Year's Eve),hymn_distribution,899 Across the Sky the Shades of Night,Eve of the Circumcision and Name of Jesus,One-year 2026–27
+12-31,,,,,Eve of the Circumcision and Name of Jesus (New Year's Eve),hymn_closing,747 No Saint on Earth Lives Life to Self Alone,Eve of the Circumcision and Name of Jesus,One-year 2026–27
+01-01,,,,,Circumcision and Name of Jesus,hymn_entrance,898 The Ancient Law Departs,Circumcision and Name of Jesus,One-year 2026–27
+01-01,,,,,Circumcision and Name of Jesus,hymn_day,TLH 115 O Blessed Day When First Was Poured,Circumcision and Name of Jesus,One-year 2026–27
+01-01,,,,,Circumcision and Name of Jesus,hymn_distribution,390 Let Us All with Gladsome Voice,Circumcision and Name of Jesus,One-year 2026–27
+01-01,,,,,Circumcision and Name of Jesus,hymn_distribution,746 Through Jesus' Blood and Merit,Circumcision and Name of Jesus,One-year 2026–27
+01-01,,,,,Circumcision and Name of Jesus,hymn_closing,"897 O Rejoice, Ye Christians, Loudly",Circumcision and Name of Jesus,One-year 2026–27
+after_christmas:2,,,,one-year,,hymn_entrance,"897 O Rejoice Ye Christians, Loudly",Second Sunday after Christmas,One-year 2026–27
+after_christmas:2,,,,one-year,,hymn_day,385 From East to West,Second Sunday after Christmas,One-year 2026–27
+after_christmas:2,,,,one-year,,hymn_distribution,367 Angels from the Realms of Glory,Second Sunday after Christmas,One-year 2026–27
+after_christmas:2,,,,one-year,,hymn_distribution,"618 I Come, O Savior, to Thy Table",Second Sunday after Christmas,One-year 2026–27
+after_christmas:2,,,,one-year,,hymn_distribution,"619 Thy Body, Given for Me, O Savior",Second Sunday after Christmas,One-year 2026–27
+after_christmas:2,,,,one-year,,hymn_closing,389 Let All Together Praise Our God,Second Sunday after Christmas,One-year 2026–27
+epiphany,,,,one-year,,hymn_entrance,396 Arise and Shine in Splendor or 367 Angels from the Realms of Glory,The Epiphany of Our Lord,One-year 2026–27
+epiphany,,,,one-year,,hymn_day,"395 O Morning Star, How Fair and Bright",The Epiphany of Our Lord,One-year 2026–27
+epiphany,,,,one-year,,hymn_distribution,397 As with Gladness Men of Old,The Epiphany of Our Lord,One-year 2026–27
+epiphany,,,,one-year,,hymn_distribution,"617 O Lord, We Praise Thee",The Epiphany of Our Lord,One-year 2026–27
+epiphany,,,,one-year,,hymn_distribution,"401 From God the Father, Virgin-Born",The Epiphany of Our Lord,One-year 2026–27
+epiphany,,,,one-year,,hymn_closing,399 The Star Proclaims the King Is Here,The Epiphany of Our Lord,One-year 2026–27
+baptism,,,,one-year,,hymn_entrance,"403 O Savior of our Fallen Race or 395 O Morning Star, How Fair and Bright (st. 1–3)",First Sunday after the Epiphany,One-year 2026–27
+baptism,,,,one-year,,hymn_day,"839 O Christ, Our True and Only Light",First Sunday after the Epiphany,One-year 2026–27
+baptism,,,,one-year,,hymn_distribution,394 Songs of Thankfulness and Praise,First Sunday after the Epiphany,One-year 2026–27
+baptism,,,,one-year,,hymn_distribution,384 Of the Father's Love Begotten,First Sunday after the Epiphany,One-year 2026–27
+baptism,,,,one-year,,hymn_distribution,410 Within the Father's House,First Sunday after the Epiphany,One-year 2026–27
+baptism,,,,one-year,,hymn_closing,"370 What Child Is This or 395 O Morning Star, How Fair and Bright (st. 4–6)",First Sunday after the Epiphany,One-year 2026–27
+baptism,,,,one-year,,hymn_entrance,601 All Who Believe and Are Baptized,The Baptism of Our Lord,One-year 2026–27
+baptism,,,,one-year,,hymn_day,"406 To Jordan Came the Christ, Our Lord",The Baptism of Our Lord,One-year 2026–27
+baptism,,,,one-year,,hymn_distribution,598 Once in the Blest Baptismal Waters,The Baptism of Our Lord,One-year 2026–27
+baptism,,,,one-year,,hymn_distribution,394 Songs of Thankfulness and Praise,The Baptism of Our Lord,One-year 2026–27
+baptism,,,,one-year,,hymn_distribution,384 Of the Father's Love Begotten,The Baptism of Our Lord,One-year 2026–27
+baptism,,,,one-year,,hymn_closing,"594 God's Own Child, I Gladly Say It",The Baptism of Our Lord,One-year 2026–27
+transfiguration,,,,one-year,,hymn_entrance,413 O Wondrous Type! O Vision Fair,The Transfiguration of Our Lord,One-year 2026–27
+transfiguration,,,,one-year,,hymn_day,"395 O Morning Star, How Fair and Bright",The Transfiguration of Our Lord,One-year 2026–27
+transfiguration,,,,one-year,,hymn_distribution,"414 'Tis Good, Lord, to Be Here",The Transfiguration of Our Lord,One-year 2026–27
+transfiguration,,,,one-year,,hymn_distribution,621 Let All Mortal Flesh Keep Silence,The Transfiguration of Our Lord,One-year 2026–27
+transfiguration,,,,one-year,,hymn_distribution,537 Beautiful Savior,The Transfiguration of Our Lord,One-year 2026–27
+transfiguration,,,,one-year,,hymn_closing,"417 Alleluia, Song of Gladness (or at the last service before Septuagesima)",The Transfiguration of Our Lord,One-year 2026–27
+septuagesima,,,,one-year,,hymn_entrance,"693 O Holy Spirit, Grant Us Grace or 761 Rock of Ages, Cleft for Me",Septuagesima,One-year 2026–27
+septuagesima,,,,one-year,,hymn_day,555 Salvation unto Us Has Come,Septuagesima,One-year 2026–27
+septuagesima,,,,one-year,,hymn_distribution,744 Amazing Grace,Septuagesima,One-year 2026–27
+septuagesima,,,,one-year,,hymn_distribution,566 By Grace I'm Saved,Septuagesima,One-year 2026–27
+septuagesima,,,,one-year,,hymn_distribution,746 Through Jesus' Blood and Merit,Septuagesima,One-year 2026–27
+septuagesima,,,,one-year,,hymn_closing,"553 O Christ, Our Hope, Our Hearts' Desire",Septuagesima,One-year 2026–27
+sexagesima,,,,one-year,,hymn_entrance,"589 Speak, O Lord, Your Servant Listens",Sexagesima,One-year 2026–27
+sexagesima,,,,one-year,,hymn_day,823 May God Bestow on Us His Grace or 586 Preach You the Word,Sexagesima,One-year 2026–27
+sexagesima,,,,one-year,,hymn_distribution,587 I Know My Faith Is Founded,Sexagesima,One-year 2026–27
+sexagesima,,,,one-year,,hymn_distribution,642 O Living Bread from Heaven,Sexagesima,One-year 2026–27
+sexagesima,,,,one-year,,hymn_distribution,"585 Lord Jesus Christ, with Us Abide",Sexagesima,One-year 2026–27
+sexagesima,,,,one-year,,hymn_closing,921 On What Has Now Been Sown,Sexagesima,One-year 2026–27
+quinquagesima,,,,one-year,,hymn_entrance,438 A Lamb Goes Uncomplaining Forth,Quinquagesima,One-year 2026–27
+quinquagesima,,,,one-year,,hymn_day,689 Let Me Be Thine Forever or 685 Let Us Ever Walk with Jesus,Quinquagesima,One-year 2026–27
+quinquagesima,,,,one-year,,hymn_distribution,"548 Thanks to Thee, O Christ, Victorious",Quinquagesima,One-year 2026–27
+quinquagesima,,,,one-year,,hymn_distribution,637 Draw Near and Take the Body of the Lord,Quinquagesima,One-year 2026–27
+quinquagesima,,,,one-year,,hymn_distribution,"729 I Am Trusting Thee, Lord Jesus",Quinquagesima,One-year 2026–27
+quinquagesima,,,,one-year,,hymn_closing,"454 Sing, My Tongue, the Glorious Battle",Quinquagesima,One-year 2026–27
+ash_wednesday,,,,one-year,,hymn_day,607 From Depths of Woe I Cry to Thee,Ash Wednesday,One-year 2026–27
+ash_wednesday,,,,one-year,,hymn_distribution,611 Chief of Sinners Though I Be,Ash Wednesday,One-year 2026–27
+ash_wednesday,,,,one-year,,hymn_distribution,"625 Lord Jesus Christ, Life-Giving Bread",Ash Wednesday,One-year 2026–27
+ash_wednesday,,,,one-year,,hymn_distribution,609 Jesus Sinners Doth Receive,Ash Wednesday,One-year 2026–27
+ash_wednesday,,,,one-year,,hymn_closing,616 Baptismal Waters Cover Me,Ash Wednesday,One-year 2026–27
+lent:1,,,,one-year,,hymn_entrance,"505 Triune God, Be Thou Our Stay or 421 Jesus, Grant That Balm and Healing",First Sunday in Lent,One-year 2026–27
+lent:1,,,,one-year,,hymn_day,656 A Mighty Fortress Is Our God,First Sunday in Lent,One-year 2026–27
+lent:1,,,,one-year,,hymn_distribution,"421 Jesus, Grant That Balm and Healing",First Sunday in Lent,One-year 2026–27
+lent:1,,,,one-year,,hymn_distribution,659 Lord of Our Life,First Sunday in Lent,One-year 2026–27
+lent:1,,,,one-year,,hymn_distribution,"655 Lord, Keep Us Steadfast in Your Word",First Sunday in Lent,One-year 2026–27
+lent:1,,,,one-year,,hymn_closing,724 If God Himself Be for Me,First Sunday in Lent,One-year 2026–27
+lent:2,,,,one-year,,hymn_entrance,"571 God Loved the World So That He Gave or 761 Rock of Ages, Cleft for Me",Second Sunday in Lent,One-year 2026–27
+lent:2,,,,one-year,,hymn_day,615 When in the Hour of Deepest Need,Second Sunday in Lent,One-year 2026–27
+lent:2,,,,one-year,,hymn_distribution,435 Come to Calvary's Holy Mountain,Second Sunday in Lent,One-year 2026–27
+lent:2,,,,one-year,,hymn_distribution,"449/50 O Sacred Head, Now Wounded",Second Sunday in Lent,One-year 2026–27
+lent:2,,,,one-year,,hymn_distribution,"734 I Trust, O Lord, Your Holy Name",Second Sunday in Lent,One-year 2026–27
+lent:2,,,,one-year,,hymn_closing,760 What God Ordains Is Always Good,Second Sunday in Lent,One-year 2026–27
+lent:3,,,,one-year,,hymn_entrance,"521 Christ, the Lord of Hosts, Unshaken",Third Sunday in Lent,One-year 2026–27
+lent:3,,,,one-year,,hymn_day,659 Lord of Our Life,Third Sunday in Lent,One-year 2026–27
+lent:3,,,,one-year,,hymn_distribution,714 Who Trusts in God a Strong Abode,Third Sunday in Lent,One-year 2026–27
+lent:3,,,,one-year,,hymn_distribution,602 The Gifts Christ Freely Gives,Third Sunday in Lent,One-year 2026–27
+lent:3,,,,one-year,,hymn_distribution,433 Glory Be to Jesus,Third Sunday in Lent,One-year 2026–27
+lent:3,,,,one-year,,hymn_closing,"594 God's Own Child, I Gladly Say It",Third Sunday in Lent,One-year 2026–27
+lent:4,,,,one-year,,hymn_entrance,642 O Living Bread from Heaven,Fourth Sunday in Lent,One-year 2026–27
+lent:4,,,,one-year,,hymn_day,"743 Jesus, Priceless Treasure",Fourth Sunday in Lent,One-year 2026–27
+lent:4,,,,one-year,,hymn_distribution,"622 Lord Jesus Christ, You Have Prepared",Fourth Sunday in Lent,One-year 2026–27
+lent:4,,,,one-year,,hymn_distribution,"618 I Come, O Savior, to Thy Table",Fourth Sunday in Lent,One-year 2026–27
+lent:4,,,,one-year,,hymn_distribution,"619 Thy Body, Given for Me, O Savior",Fourth Sunday in Lent,One-year 2026–27
+lent:4,,,,one-year,,hymn_closing,"897 O Rejoice, Ye Christians, Loudly (st. 1–3)",Fourth Sunday in Lent,One-year 2026–27
+lent:5,,,,one-year,,hymn_entrance,431 Not All the Blood of Beasts or 547 The Lamb,Fifth Sunday in Lent,One-year 2026–27
+lent:5,,,,one-year,,hymn_day,"ELH 272 O Sinner, Come Thy Sin to Mourn or 420 Christ, the Life of All the Living",Fifth Sunday in Lent,One-year 2026–27
+lent:5,,,,one-year,,hymn_distribution,429 We Sing the Praise of Him Who Died,Fifth Sunday in Lent,One-year 2026–27
+lent:5,,,,one-year,,hymn_distribution,"640 Thee We Adore, O Hidden Savior",Fifth Sunday in Lent,One-year 2026–27
+lent:5,,,,one-year,,hymn_distribution,574 Before the Throne of God Above,Fifth Sunday in Lent,One-year 2026–27
+lent:5,,,,one-year,,hymn_closing,430 My Song Is Love Unknown,Fifth Sunday in Lent,One-year 2026–27
+palm_sunday,,,,one-year,,hymn_procession,"442 All Glory, Laud, and Honor",Palm Sunday,One-year 2026–27
+palm_sunday,,,,one-year,,hymn_passion,"440 Jesus, I Will Ponder Now or 450 O Sacred Head, Now Wounded",Palm Sunday,One-year 2026–27
+palm_sunday,,,,one-year,,hymn_day,438 A Lamb Goes Uncomplaining Forth,Palm Sunday,One-year 2026–27
+palm_sunday,,,,one-year,,hymn_distribution,"443 Hosanna, Loud Hosanna",Palm Sunday,One-year 2026–27
+palm_sunday,,,,one-year,,hymn_distribution,"334 O Lord, How Shall I Meet You",Palm Sunday,One-year 2026–27
+palm_sunday,,,,one-year,,hymn_distribution,455 The Royal Banners Forward Go,Palm Sunday,One-year 2026–27
+palm_sunday,,,,one-year,,hymn_closing,"441 Ride On, Ride On in Majesty",Palm Sunday,One-year 2026–27
+maundy_thursday,,,,one-year,,hymn_entrance,"623 Lord Jesus Christ, We Humbly Pray or 774 Feed Thy Children, God Most Holy",Holy (Maundy) Thursday,One-year 2026–27
+maundy_thursday,,,,one-year,,hymn_day,"627 Jesus Christ, Our Blessed Savior or 617 O Lord, We Praise Thee",Holy (Maundy) Thursday,One-year 2026–27
+maundy_thursday,,,,one-year,,hymn_distribution,"634 The Death of Jesus Christ, Our Lord",Holy (Maundy) Thursday,One-year 2026–27
+maundy_thursday,,,,one-year,,hymn_distribution,598 Once in the Blest Baptismal Waters,Holy (Maundy) Thursday,One-year 2026–27
+maundy_thursday,,,,one-year,,hymn_distribution,"617 O Lord, We Praise Thee",Holy (Maundy) Thursday,One-year 2026–27
+maundy_thursday,,,,one-year,,hymn_altar,Psalm 22,Holy (Maundy) Thursday,One-year 2026–27
+good_friday,,,,one-year,,hymn_before_passion,"453 Upon the Cross Extended or 440 Jesus, I Will Ponder Now",Good Friday,One-year 2026–27
+good_friday,,,,one-year,,hymn_day,448 O Darkest Woe,Good Friday,One-year 2026–27
+good_friday,,,,one-year,,hymn_bidding_prayer,"449 O Sacred Head, Now Wounded",Good Friday,One-year 2026–27
+good_friday,,,,one-year,,hymn_reproaches,"434 Lamb of God, Pure and Holy",Good Friday,One-year 2026–27
+good_friday,,,,one-year,,hymn_cross,"454 Sing, My Tongue, the Glorious Battle",Good Friday,One-year 2026–27
+good_friday,,,,one-year,,hymn_distribution,"439 O Dearest Jesus, What Law Hast Thou Broken",Good Friday,One-year 2026–27
+easter,,,,one-year,,hymn_entrance,457 Jesus Christ is Risen Today,The Resurrection of Our Lord,One-year 2026–27
+easter,,,,one-year,,hymn_day,"458 Christ Jesus Lay in Death's Strong Bands or 467 Awake, My Heart, with Gladness",The Resurrection of Our Lord,One-year 2026–27
+easter,,,,one-year,,hymn_distribution,478 The Day of Resurrection,The Resurrection of Our Lord,One-year 2026–27
+easter,,,,one-year,,hymn_distribution,633 At the Lamb's High Feast We Sing,The Resurrection of Our Lord,One-year 2026–27
+easter,,,,one-year,,hymn_distribution,469 Christ the Lord Is Risen Today,The Resurrection of Our Lord,One-year 2026–27
+easter,,,,one-year,,hymn_closing,461 I Know That My Redeemer Lives,The Resurrection of Our Lord,One-year 2026–27
+after_easter:2,,,,one-year,,hymn_entrance,"464 The Strife Is O'er, the Battle Done",Second Sunday of Easter,One-year 2026–27
+after_easter:2,,,,one-year,,hymn_day,470 O Sons and Daughters of the King or 471 O Sons and Daughters of the King,Second Sunday of Easter,One-year 2026–27
+after_easter:2,,,,one-year,,hymn_distribution,"480 He's Risen, He's Risen",Second Sunday of Easter,One-year 2026–27
+after_easter:2,,,,one-year,,hymn_distribution,490 Jesus Lives! The Victory's Won,Second Sunday of Easter,One-year 2026–27
+after_easter:2,,,,one-year,,hymn_distribution,"421 Jesus, Grant That Balm and Healing",Second Sunday of Easter,One-year 2026–27
+after_easter:2,,,,one-year,,hymn_closing,"487 Come, You Faithful, Raise the Strain",Second Sunday of Easter,One-year 2026–27
+after_easter:3,,,,one-year,,hymn_entrance,"710 The Lord's My Shepherd, I'll Not Want",Third Sunday of Easter,One-year 2026–27
+after_easter:3,,,,one-year,,hymn_day,"666 O Little Flock, Fear Not the Foe or 709 The King of Love My Shepherd Is",Third Sunday of Easter,One-year 2026–27
+after_easter:3,,,,one-year,,hymn_distribution,488 He Is Arisen! Glorious Word,Third Sunday of Easter,One-year 2026–27
+after_easter:3,,,,one-year,,hymn_distribution,"625 Lord Jesus Christ, Life-Giving Bread",Third Sunday of Easter,One-year 2026–27
+after_easter:3,,,,one-year,,hymn_distribution,709 The King of Love My Shepherd Is,Third Sunday of Easter,One-year 2026–27
+after_easter:3,,,,one-year,,hymn_closing,740 I am Jesus' Little Lamb,Third Sunday of Easter,One-year 2026–27
+after_easter:4,,,,one-year,,hymn_entrance,"897 O Rejoice, Ye Christians, Loudly (st. 1–3)",Fourth Sunday of Easter,One-year 2026–27
+after_easter:4,,,,one-year,,hymn_day,"483 With High Delight Let Us Unite or 737 Rejoice, My Heart, Be Glad and Sing",Fourth Sunday of Easter,One-year 2026–27
+after_easter:4,,,,one-year,,hymn_distribution,760 What God Ordains Is Always Good,Fourth Sunday of Easter,One-year 2026–27
+after_easter:4,,,,one-year,,hymn_distribution,633 At the Lamb's High Feast We Sing,Fourth Sunday of Easter,One-year 2026–27
+after_easter:4,,,,one-year,,hymn_distribution,459 Christ is Arisen,Fourth Sunday of Easter,One-year 2026–27
+after_easter:4,,,,one-year,,hymn_closing,"585 Lord Jesus Christ, with Us Abide",Fourth Sunday of Easter,One-year 2026–27
+04-25,,,,,"St. Mark, Evangelist",hymn_entrance,525 Crown Him with Many Crowns,St. Mark,One-year 2026–27
+04-25,,,,,"St. Mark, Evangelist",hymn_day,836 O God of Light,St. Mark,One-year 2026–27
+04-25,,,,,"St. Mark, Evangelist",hymn_distribution,633 At the Lamb's High Feast We Sing,St. Mark,One-year 2026–27
+04-25,,,,,"St. Mark, Evangelist",hymn_distribution,"825 Rise, Shine, You People",St. Mark,One-year 2026–27
+04-25,,,,,"St. Mark, Evangelist",hymn_closing,490 Jesus Lives! The Victory's Won,St. Mark,One-year 2026–27
+after_easter:5,,,,one-year,,hymn_entrance,579 The Law of God Is Good and Wise,Fifth Sunday of Easter,One-year 2026–27
+after_easter:5,,,,one-year,,hymn_day,"556 Dear Christians, One and All, Rejoice",Fifth Sunday of Easter,One-year 2026–27
+after_easter:5,,,,one-year,,hymn_distribution,580 The Gospel Shows the Father's Grace,Fifth Sunday of Easter,One-year 2026–27
+after_easter:5,,,,one-year,,hymn_distribution,462 All the Earth with Joy is Sounding,Fifth Sunday of Easter,One-year 2026–27
+after_easter:5,,,,one-year,,hymn_distribution,482 This Joyful Eastertide,Fifth Sunday of Easter,One-year 2026–27
+after_easter:5,,,,one-year,,hymn_closing,797 Praise the Almighty,Fifth Sunday of Easter,One-year 2026–27
+after_easter:6,,,,one-year,,hymn_entrance,668 Rise! To Arms! With Prayer Employ You,Sixth Sunday of Easter,One-year 2026–27
+after_easter:6,,,,one-year,,hymn_day,"766 Our Father, Who from Heaven Above",Sixth Sunday of Easter,One-year 2026–27
+after_easter:6,,,,one-year,,hymn_prayer,"Litany (sung, where possible)",Sixth Sunday of Easter,One-year 2026–27
+after_easter:6,,,,one-year,,hymn_distribution,"773 Hear Us, Father, When We Pray",Sixth Sunday of Easter,One-year 2026–27
+after_easter:6,,,,one-year,,hymn_distribution,656 A Mighty Fortress Is Our God,Sixth Sunday of Easter,One-year 2026–27
+after_easter:6,,,,one-year,,hymn_distribution,746 Through Jesus' Blood and Merit,Sixth Sunday of Easter,One-year 2026–27
+after_easter:6,,,,one-year,,hymn_closing,"548 Thanks to Thee, O Christ, Victorious",Sixth Sunday of Easter,One-year 2026–27
+ascension,,,,one-year,,hymn_entrance,"553 O Christ, Our Hope, Our Hearts' Desire",The Ascension of Our Lord,One-year 2026–27
+ascension,,,,one-year,,hymn_day,"TLH 223 We Thank Thee, Jesus, Dearest Friend or 492 On Christ's Ascension I Now Build",The Ascension of Our Lord,One-year 2026–27
+ascension,,,,one-year,,hymn_distribution,639 Wide Open Stand the Gates,The Ascension of Our Lord,One-year 2026–27
+ascension,,,,one-year,,hymn_distribution,491 Up through Endless Ranks of Angels,The Ascension of Our Lord,One-year 2026–27
+ascension,,,,one-year,,hymn_distribution,525 Crown Him with Many Crowns,The Ascension of Our Lord,One-year 2026–27
+ascension,,,,one-year,,hymn_closing,"494 See, the Lord Ascends in Triumph",The Ascension of Our Lord,One-year 2026–27
+after_easter:7,,,,one-year,,hymn_entrance,728 How Firm a Foundation,Seventh Sunday of Easter,One-year 2026–27
+after_easter:7,,,,one-year,,hymn_day,TLH 267 If God Had Not Been on Our Side or 724 If God Himself Be for Me,Seventh Sunday of Easter,One-year 2026–27
+after_easter:7,,,,one-year,,hymn_distribution,"622 Lord Jesus Christ, You Have Prepared",Seventh Sunday of Easter,One-year 2026–27
+after_easter:7,,,,one-year,,hymn_distribution,539 Christ Is the World's Redeemer,Seventh Sunday of Easter,One-year 2026–27
+after_easter:7,,,,one-year,,hymn_distribution,701 Draw Us to Thee,Seventh Sunday of Easter,One-year 2026–27
+after_easter:7,,,,one-year,,hymn_closing,492 On Christ's Ascension I Now Build,Seventh Sunday of Easter,One-year 2026–27
+pentecost,,,,one-year,,hymn_entrance,"498 Come, Holy Ghost, Creator Blest",The Day of Pentecost,One-year 2026–27
+pentecost,,,,one-year,,hymn_day,"497 Come, Holy Ghost, God and Lord",The Day of Pentecost,One-year 2026–27
+pentecost,,,,one-year,,hymn_distribution,"500 Creator Spirit, by Whose Aid",The Day of Pentecost,One-year 2026–27
+pentecost,,,,one-year,,hymn_distribution,503 O Day Full of Grace,The Day of Pentecost,One-year 2026–27
+pentecost,,,,one-year,,hymn_distribution,598 Once in the Blest Baptismal Waters,The Day of Pentecost,One-year 2026–27
+pentecost,,,,one-year,,hymn_closing,"913 O Holy Spirit, Enter In",The Day of Pentecost,One-year 2026–27
+trinity,,,,one-year,,hymn_entrance,947 All Glory Be to God on High,The Holy Trinity,One-year 2026–27
+trinity,,,,one-year,,hymn_creed,319 Athanasian Creed (sung responsively) lcms.org/resources/post/confess-the-holy-trinity-with-the-athanasian-creed,The Holy Trinity,One-year 2026–27
+trinity,,,,one-year,,hymn_day,"505 Triune God, Be Thou Our Stay or 954 We All Believe in One True God",The Holy Trinity,One-year 2026–27
+trinity,,,,one-year,,hymn_distribution,"507 Holy, Holy, Holy",The Holy Trinity,One-year 2026–27
+trinity,,,,one-year,,hymn_distribution,633 At the Lamb's High Feast We Sing,The Holy Trinity,One-year 2026–27
+trinity,,,,one-year,,hymn_distribution,822 Alleluia! Let Praises Ring,The Holy Trinity,One-year 2026–27
+trinity,,,,one-year,,hymn_closing,223 Te Deum Laudamus,The Holy Trinity,One-year 2026–27
+after_trinity:1,,,,one-year,,hymn_entrance,732 All Depends on our Possessing,First Sunday after Trinity,One-year 2026–27
+after_trinity:1,,,,one-year,,hymn_day,"708 Lord, Thee I Love with All My Heart",First Sunday after Trinity,One-year 2026–27
+after_trinity:1,,,,one-year,,hymn_distribution,689 Let Me Be Thine Forever,First Sunday after Trinity,One-year 2026–27
+after_trinity:1,,,,one-year,,hymn_distribution,"618 I Come, O Savior, to Thy Table",First Sunday after Trinity,One-year 2026–27
+after_trinity:1,,,,one-year,,hymn_distribution,"619 Thy Body, Given for Me, O Savior",First Sunday after Trinity,One-year 2026–27
+after_trinity:1,,,,one-year,,hymn_closing,"919 Abide, O Dearest Jesus",First Sunday after Trinity,One-year 2026–27
+after_trinity:2,,,,one-year,,hymn_entrance,571 God Loved the World So That He Gave,Second Sunday after Trinity,One-year 2026–27
+after_trinity:2,,,,one-year,,hymn_day,"TLH 260 O Lord, Look Down from Heaven or 622 Lord Jesus Christ, You Have Prepared",Second Sunday after Trinity,One-year 2026–27
+after_trinity:2,,,,one-year,,hymn_distribution,561 The Tree of Life,Second Sunday after Trinity,One-year 2026–27
+after_trinity:2,,,,one-year,,hymn_distribution,"559 Oh, How Great is Your Compassion",Second Sunday after Trinity,One-year 2026–27
+after_trinity:2,,,,one-year,,hymn_distribution,"617 O Lord, We Praise Thee",Second Sunday after Trinity,One-year 2026–27
+after_trinity:2,,,,one-year,,hymn_closing,514 The Bridegroom Soon Will Call Us,Second Sunday after Trinity,One-year 2026–27
+after_trinity:3,,,,one-year,,hymn_entrance,"614 “As Surely as I Live,” God Said",Third Sunday after Trinity,One-year 2026–27
+after_trinity:3,,,,one-year,,hymn_day,609 Jesus Sinners Doth Receive,Third Sunday after Trinity,One-year 2026–27
+after_trinity:3,,,,one-year,,hymn_distribution,"623 Lord Jesus Christ, We Humbly Pray",Third Sunday after Trinity,One-year 2026–27
+after_trinity:3,,,,one-year,,hymn_distribution,"839 O Christ, Our True and Only Light",Third Sunday after Trinity,One-year 2026–27
+after_trinity:3,,,,one-year,,hymn_distribution,639 Wide Open Stand the Gates,Third Sunday after Trinity,One-year 2026–27
+after_trinity:3,,,,one-year,,hymn_closing,709 The King of Love My Shepherd Is,Third Sunday after Trinity,One-year 2026–27
+after_trinity:4,,,,one-year,,hymn_entrance,"500 Creator Spirit, by Whose Aid",Fourth Sunday after Trinity,One-year 2026–27
+after_trinity:4,,,,one-year,,hymn_day,"696 O God, My Faithful God",Fourth Sunday after Trinity,One-year 2026–27
+after_trinity:4,,,,one-year,,hymn_distribution,"704 Renew Me, O Eternal Light",Fourth Sunday after Trinity,One-year 2026–27
+after_trinity:4,,,,one-year,,hymn_distribution,719 I Leave All Things to God's Direction,Fourth Sunday after Trinity,One-year 2026–27
+after_trinity:4,,,,one-year,,hymn_distribution,"632 O Jesus, Blessed Lord, to Thee",Fourth Sunday after Trinity,One-year 2026–27
+after_trinity:4,,,,one-year,,hymn_closing,656 A Mighty Fortress Is Our God,Fourth Sunday after Trinity,One-year 2026–27
+after_trinity:5,,,,one-year,,hymn_entrance,869 With the Lord Begin Your Task,Fifth Sunday after Trinity,One-year 2026–27
+after_trinity:5,,,,one-year,,hymn_day,750 If Thou But Trust in God to Guide Thee,Fifth Sunday after Trinity,One-year 2026–27
+after_trinity:5,,,,one-year,,hymn_distribution,621 Let All Mortal Flesh Keep Silence,Fifth Sunday after Trinity,One-year 2026–27
+after_trinity:5,,,,one-year,,hymn_distribution,"885 I Lie, O Lord, within Your Care",Fifth Sunday after Trinity,One-year 2026–27
+after_trinity:5,,,,one-year,,hymn_distribution,685 Let Us Ever Walk with Jesus,Fifth Sunday after Trinity,One-year 2026–27
+after_trinity:5,,,,one-year,,hymn_closing,"718 Jesus, Lead Thou On",Fifth Sunday after Trinity,One-year 2026–27
+after_trinity:6,,,,one-year,,hymn_entrance,579 The Law of God Is Good and Wise,Sixth Sunday after Trinity,One-year 2026–27
+after_trinity:6,,,,one-year,,hymn_day,562 All Mankind Fell in Adam's Fall,Sixth Sunday after Trinity,One-year 2026–27
+after_trinity:6,,,,one-year,,hymn_distribution,581 These Are the Holy Ten Commands,Sixth Sunday after Trinity,One-year 2026–27
+after_trinity:6,,,,one-year,,hymn_distribution,590 Baptized into Your Name Most Holy,Sixth Sunday after Trinity,One-year 2026–27
+after_trinity:6,,,,one-year,,hymn_distribution,"563 Jesus, Thy Blood and Righteousness",Sixth Sunday after Trinity,One-year 2026–27
+after_trinity:6,,,,one-year,,hymn_closing,580 The Gospel Shows the Father's Grace,Sixth Sunday after Trinity,One-year 2026–27
+after_trinity:7,,,,one-year,,hymn_entrance,"709 The King of Love My Shepherd Is or 708 Lord, Thee I Love with All My Heart",Seventh Sunday after Trinity,One-year 2026–27
+after_trinity:7,,,,one-year,,hymn_day,"819 Sing Praise to God, the Highest Good",Seventh Sunday after Trinity,One-year 2026–27
+after_trinity:7,,,,one-year,,hymn_distribution,633 At the Lamb's High Feast We Sing,Seventh Sunday after Trinity,One-year 2026–27
+after_trinity:7,,,,one-year,,hymn_distribution,"618 I Come, O Savior, to Thy Table",Seventh Sunday after Trinity,One-year 2026–27
+after_trinity:7,,,,one-year,,hymn_distribution,"619 Thy Body, Given for Me, O Savior",Seventh Sunday after Trinity,One-year 2026–27
+after_trinity:7,,,,one-year,,hymn_closing,642 O Living Bread from Heaven,Seventh Sunday after Trinity,One-year 2026–27
+after_trinity:8,,,,one-year,,hymn_entrance,"913 O Holy Spirit, Enter In or 578 Thy Strong Word",Eighth Sunday after Trinity,One-year 2026–27
+after_trinity:8,,,,one-year,,hymn_day,"745 In God, My Faithful God",Eighth Sunday after Trinity,One-year 2026–27
+after_trinity:8,,,,one-year,,hymn_distribution,"681 Send, O Lord, Your Holy Spirit",Eighth Sunday after Trinity,One-year 2026–27
+after_trinity:8,,,,one-year,,hymn_distribution,"865 Lord, Help Us Ever to Retain",Eighth Sunday after Trinity,One-year 2026–27
+after_trinity:8,,,,one-year,,hymn_distribution,598 Once in the Blest Baptismal Waters,Eighth Sunday after Trinity,One-year 2026–27
+after_trinity:8,,,,one-year,,hymn_closing,"585 Lord Jesus Christ, with Us Abide or 834 O God, O Lord of Heaven and Earth",Eighth Sunday after Trinity,One-year 2026–27
+07-25,,,,,"St. James the Elder, Apostle",hymn_entrance,"667 Saints, See the Cloud of Witnesses",St. James the Elder,One-year 2026–27
+07-25,,,,,"St. James the Elder, Apostle",hymn_day,"420 Christ, the Life of All the Living",St. James the Elder,One-year 2026–27
+07-25,,,,,"St. James the Elder, Apostle",hymn_distribution,"617 O Lord, We Praise Thee",St. James the Elder,One-year 2026–27
+07-25,,,,,"St. James the Elder, Apostle",hymn_distribution,"647 Lord Jesus Christ, the Church's Head",St. James the Elder,One-year 2026–27
+07-25,,,,,"St. James the Elder, Apostle",hymn_closing,760 What God Ordains Is Always Good,St. James the Elder,One-year 2026–27
+after_trinity:9,,,,one-year,,hymn_entrance,536 One Thing's Needful,Ninth Sunday after Trinity,One-year 2026–27
+after_trinity:9,,,,one-year,,hymn_day,730 What Is the World to Me,Ninth Sunday after Trinity,One-year 2026–27
+after_trinity:9,,,,one-year,,hymn_distribution,"617 O Lord, We Praise Thee",Ninth Sunday after Trinity,One-year 2026–27
+after_trinity:9,,,,one-year,,hymn_distribution,"761 Rock of Ages, Cleft for Me",Ninth Sunday after Trinity,One-year 2026–27
+after_trinity:9,,,,one-year,,hymn_distribution,797 Praise the Almighty,Ninth Sunday after Trinity,One-year 2026–27
+after_trinity:9,,,,one-year,,hymn_closing,"559 Oh, How Great is Your Compassion",Ninth Sunday after Trinity,One-year 2026–27
+after_trinity:10,,,,one-year,,hymn_entrance,645 Built on the Rock,Tenth Sunday after Trinity,One-year 2026–27
+after_trinity:10,,,,one-year,,hymn_day,"614 “As Surely as I Live,” God Said",Tenth Sunday after Trinity,One-year 2026–27
+after_trinity:10,,,,one-year,,hymn_distribution,644 The Church's One Foundation,Tenth Sunday after Trinity,One-year 2026–27
+after_trinity:10,,,,one-year,,hymn_distribution,508 The Day is Surely Drawing Near,Tenth Sunday after Trinity,One-year 2026–27
+after_trinity:10,,,,one-year,,hymn_distribution,"674 Jerusalem, O City Fair and High",Tenth Sunday after Trinity,One-year 2026–27
+after_trinity:10,,,,one-year,,hymn_closing,"693 O Holy Spirit, Grant Us Grace",Tenth Sunday after Trinity,One-year 2026–27
+after_trinity:11,,,,one-year,,hymn_entrance,607 From Depths of Woe I Cry to Thee,Eleventh Sunday after Trinity,One-year 2026–27
+after_trinity:11,,,,one-year,,hymn_day,"559 Oh, How Great is Your Compassion",Eleventh Sunday after Trinity,One-year 2026–27
+after_trinity:11,,,,one-year,,hymn_distribution,571 God Loved the World So That He Gave,Eleventh Sunday after Trinity,One-year 2026–27
+after_trinity:11,,,,one-year,,hymn_distribution,555 Salvation unto Us Has Come,Eleventh Sunday after Trinity,One-year 2026–27
+after_trinity:11,,,,one-year,,hymn_closing,746 Through Jesus' Blood and Merit,Eleventh Sunday after Trinity,One-year 2026–27
+08-15,,,,,"St. Mary, Mother of Our Lord",hymn_entrance,933 My Soul Rejoices,"St. Mary, Mother of Our Lord",One-year 2026–27
+08-15,,,,,"St. Mary, Mother of Our Lord",hymn_day,670 Ye Watchers and Ye Holy Ones,"St. Mary, Mother of Our Lord",One-year 2026–27
+08-15,,,,,"St. Mary, Mother of Our Lord",hymn_distribution,"636 Soul, Adorn Yourself with Gladness","St. Mary, Mother of Our Lord",One-year 2026–27
+08-15,,,,,"St. Mary, Mother of Our Lord",hymn_distribution,895 Now Thank We All Our God,"St. Mary, Mother of Our Lord",One-year 2026–27
+08-15,,,,,"St. Mary, Mother of Our Lord",hymn_closing,"820 My Soul, Now Praise Your Maker","St. Mary, Mother of Our Lord",One-year 2026–27
+after_trinity:12,,,,one-year,,hymn_entrance,"908 Lord, Open Now My Heart to Hear",Twelfth Sunday after Trinity,One-year 2026–27
+after_trinity:12,,,,one-year,,hymn_day,"820 My Soul, Now Praise Your Maker",Twelfth Sunday after Trinity,One-year 2026–27
+after_trinity:12,,,,one-year,,hymn_distribution,"545 Word of God, Come Down on Earth",Twelfth Sunday after Trinity,One-year 2026–27
+after_trinity:12,,,,one-year,,hymn_distribution,620 Jesus Comes Today with Healing,Twelfth Sunday after Trinity,One-year 2026–27
+after_trinity:12,,,,one-year,,hymn_distribution,"790 Praise to the Lord, the Almighty",Twelfth Sunday after Trinity,One-year 2026–27
+after_trinity:12,,,,one-year,,hymn_closing,818 In Thee is Gladness,Twelfth Sunday after Trinity,One-year 2026–27
+after_trinity:13,,,,one-year,,hymn_entrance,"553 O Christ, Our Hope, Our Hearts' Desire or 579 The Law of God Is Good and Wise",Thirteenth Sunday after Trinity,One-year 2026–27
+after_trinity:13,,,,one-year,,hymn_day,"972 I Trust, O Christ, in You Alone",Thirteenth Sunday after Trinity,One-year 2026–27
+after_trinity:13,,,,one-year,,hymn_distribution,726 Evening and Morning,Thirteenth Sunday after Trinity,One-year 2026–27
+after_trinity:13,,,,one-year,,hymn_distribution,620 Jesus Comes Today with Healing,Thirteenth Sunday after Trinity,One-year 2026–27
+after_trinity:13,,,,one-year,,hymn_distribution,566 By Grace I'm Saved,Thirteenth Sunday after Trinity,One-year 2026–27
+after_trinity:13,,,,one-year,,hymn_closing,"683 Jesus, Thy Boundless Love to Me or 580 The Gospel Shows the Father's Grace",Thirteenth Sunday after Trinity,One-year 2026–27
+08-29,,,,,The Martyrdom of St. John the Baptist,hymn_entrance,"594 God's Own Child, I Gladly Say It",The Martyrdom of St. John the Baptist,One-year 2026–27
+08-29,,,,,The Martyrdom of St. John the Baptist,hymn_day,750 If Thou But Trust in God to Guide Thee,The Martyrdom of St. John the Baptist,One-year 2026–27
+08-29,,,,,The Martyrdom of St. John the Baptist,hymn_distribution,"619 Thy Body, Given for Me, O Savior",The Martyrdom of St. John the Baptist,One-year 2026–27
+08-29,,,,,The Martyrdom of St. John the Baptist,hymn_distribution,598 Once in the Blest Baptismal Waters,The Martyrdom of St. John the Baptist,One-year 2026–27
+08-29,,,,,The Martyrdom of St. John the Baptist,hymn_closing,483 With High Delight Let Us Unite,The Martyrdom of St. John the Baptist,One-year 2026–27
+after_trinity:14,,,,one-year,,hymn_entrance,"568 If Your Beloved Son, O God",Fourteenth Sunday after Trinity,One-year 2026–27
+after_trinity:14,,,,one-year,,hymn_day,713 From God Can Nothing Move Me,Fourteenth Sunday after Trinity,One-year 2026–27
+after_trinity:14,,,,one-year,,hymn_distribution,"421 Jesus, Grant That Balm and Healing",Fourteenth Sunday after Trinity,One-year 2026–27
+after_trinity:14,,,,one-year,,hymn_distribution,642 O Living Bread from Heaven,Fourteenth Sunday after Trinity,One-year 2026–27
+after_trinity:14,,,,one-year,,hymn_distribution,587 I Know My Faith is Founded,Fourteenth Sunday after Trinity,One-year 2026–27
+after_trinity:14,,,,one-year,,hymn_closing,895 Now Thank We All Our God,Fourteenth Sunday after Trinity,One-year 2026–27
+after_trinity:15,,,,one-year,,hymn_entrance,732 All Depends on Our Possessing,Fifteenth Sunday after Trinity,One-year 2026–27
+after_trinity:15,,,,one-year,,hymn_day,760 What God Ordains Is Always Good,Fifteenth Sunday after Trinity,One-year 2026–27
+after_trinity:15,,,,one-year,,hymn_distribution,598 Once in the Blest Baptismal Waters,Fifteenth Sunday after Trinity,One-year 2026–27
+after_trinity:15,,,,one-year,,hymn_distribution,"733 O God, Our Help in Ages Past",Fifteenth Sunday after Trinity,One-year 2026–27
+after_trinity:15,,,,one-year,,hymn_distribution,725 Children of the Heavenly Father,Fifteenth Sunday after Trinity,One-year 2026–27
+after_trinity:15,,,,one-year,,hymn_closing,754 Entrust Your Days and Burdens,Fifteenth Sunday after Trinity,One-year 2026–27
+after_trinity:16,,,,one-year,,hymn_entrance,742 For Me to Live is Jesus,Sixteenth Sunday after Trinity,One-year 2026–27
+after_trinity:16,,,,one-year,,hymn_day,758 The Will of God Is Always Best,Sixteenth Sunday after Trinity,One-year 2026–27
+after_trinity:16,,,,one-year,,hymn_distribution,490 Jesus Lives! The Victory's Won,Sixteenth Sunday after Trinity,One-year 2026–27
+after_trinity:16,,,,one-year,,hymn_distribution,461 I Know That My Redeemer Lives,Sixteenth Sunday after Trinity,One-year 2026–27
+after_trinity:16,,,,one-year,,hymn_distribution,938 In Peace and Joy I Now Depart,Sixteenth Sunday after Trinity,One-year 2026–27
+after_trinity:16,,,,one-year,,hymn_closing,"594 God's Own Child, I Gladly Say It",Sixteenth Sunday after Trinity,One-year 2026–27
+after_trinity:17,,,,one-year,,hymn_entrance,954 We All Believe in One True God or 644 The Church's One Foundation,Seventeenth Sunday after Trinity,One-year 2026–27
+after_trinity:17,,,,one-year,,hymn_day,557 Seek Where You May to Find a Way,Seventeenth Sunday after Trinity,One-year 2026–27
+after_trinity:17,,,,one-year,,hymn_distribution,536 One Thing's Needful,Seventeenth Sunday after Trinity,One-year 2026–27
+after_trinity:17,,,,one-year,,hymn_distribution,"774 Feed Thy Children, God Most Holy",Seventeenth Sunday after Trinity,One-year 2026–27
+after_trinity:17,,,,one-year,,hymn_distribution,"544 O Love, How Deep or 977 I Will Sing My Maker's Praises",Seventeenth Sunday after Trinity,One-year 2026–27
+after_trinity:17,,,,one-year,,hymn_closing,"585 Lord Jesus Christ, with Us Abide",Seventeenth Sunday after Trinity,One-year 2026–27
+after_trinity:18,,,,one-year,,hymn_entrance,579 The Law of God Is Good and Wise or 549 All Hail the Power of Jesus' Name (st. 1–4),Eighteenth Sunday after Trinity,One-year 2026–27
+after_trinity:18,,,,one-year,,hymn_day,402 The Only Son from Heaven,Eighteenth Sunday after Trinity,One-year 2026–27
+after_trinity:18,,,,one-year,,hymn_distribution,"568 If Your Beloved Son, O God",Eighteenth Sunday after Trinity,One-year 2026–27
+after_trinity:18,,,,one-year,,hymn_distribution,637 Draw Near and Take the Body of the Lord,Eighteenth Sunday after Trinity,One-year 2026–27
+after_trinity:18,,,,one-year,,hymn_distribution,580 The Gospel Shows the Father's Grace,Eighteenth Sunday after Trinity,One-year 2026–27
+after_trinity:18,,,,one-year,,hymn_closing,"913 O Holy Spirit, Enter In or 395 O Morning Star, How Fair and Bright (st. 1–4)",Eighteenth Sunday after Trinity,One-year 2026–27
+09-29,,,,,St. Michael and All Angels,hymn_entrance,465 Now All the Vault of Heaven Resounds,St. Michael and All Angels,One-year 2026–27
+09-29,,,,,St. Michael and All Angels,hymn_day,"522 Lord, God, to Thee We Give All Praise",St. Michael and All Angels,One-year 2026–27
+09-29,,,,,St. Michael and All Angels,hymn_distribution,"622 Lord Jesus Christ, You Have Prepared",St. Michael and All Angels,One-year 2026–27
+09-29,,,,,St. Michael and All Angels,hymn_distribution,"594 God's Own Child, I Gladly Say It",St. Michael and All Angels,One-year 2026–27
+09-29,,,,,St. Michael and All Angels,hymn_closing,402 The Only Son from Heaven,St. Michael and All Angels,One-year 2026–27
+after_trinity:19,,,,one-year,,hymn_entrance,746 Through Jesus' Blood and Merit or 611 Chief of Sinners Though I Be,Nineteenth Sunday after Trinity,One-year 2026–27
+after_trinity:19,,,,one-year,,hymn_day,977 I Will Sing My Maker's Praises or 797 Praise the Almighty,Nineteenth Sunday after Trinity,One-year 2026–27
+after_trinity:19,,,,one-year,,hymn_distribution,"614 “As Surely as I Live,” God Said",Nineteenth Sunday after Trinity,One-year 2026–27
+after_trinity:19,,,,one-year,,hymn_distribution,"610 Lord Jesus, Think on Me",Nineteenth Sunday after Trinity,One-year 2026–27
+after_trinity:19,,,,one-year,,hymn_distribution,609 Jesus Sinners Doth Receive,Nineteenth Sunday after Trinity,One-year 2026–27
+after_trinity:19,,,,one-year,,hymn_closing,"708 Lord, Thee I Love with All My Heart",Nineteenth Sunday after Trinity,One-year 2026–27
+after_trinity:20,,,,one-year,,hymn_entrance,"568 If Your Beloved Son, O God or 516 Wake, Awake, for Night is Flying",Twentieth Sunday after Trinity,One-year 2026–27
+after_trinity:20,,,,one-year,,hymn_day,"636 Soul, Adorn Yourself with Gladness",Twentieth Sunday after Trinity,One-year 2026–27
+after_trinity:20,,,,one-year,,hymn_distribution,642 O Living Bread from Heaven,Twentieth Sunday after Trinity,One-year 2026–27
+after_trinity:20,,,,one-year,,hymn_distribution,"672 Jerusalem the Golden or 563 Jesus, Thy Blood and Righteousness",Twentieth Sunday after Trinity,One-year 2026–27
+after_trinity:20,,,,one-year,,hymn_distribution,"919 Abide, O Dearest Jesus",Twentieth Sunday after Trinity,One-year 2026–27
+after_trinity:20,,,,one-year,,hymn_closing,828 We Are Called to Stand Together,Twentieth Sunday after Trinity,One-year 2026–27
+after_trinity:21,,,,one-year,,hymn_entrance,"516 Wake, Awake, for Night is Flying",Twenty-First Sunday after Trinity,One-year 2026–27
+after_trinity:21,,,,one-year,,hymn_day,"ELH 255 Lord, Hear the Voice of My Complaint or 726 Evening and Morning",Twenty-First Sunday after Trinity,One-year 2026–27
+after_trinity:21,,,,one-year,,hymn_distribution,"521 Christ, the Lord of Hosts, Unshaken",Twenty-First Sunday after Trinity,One-year 2026–27
+after_trinity:21,,,,one-year,,hymn_distribution,"745 In God, My Faithful God",Twenty-First Sunday after Trinity,One-year 2026–27
+after_trinity:21,,,,one-year,,hymn_distribution,"619 Thy Body, Given for Me, O Savior",Twenty-First Sunday after Trinity,One-year 2026–27
+after_trinity:21,,,,one-year,,hymn_closing,724 If God Himself Be For Me,Twenty-First Sunday after Trinity,One-year 2026–27
+after_trinity:22,,,,one-year,,hymn_entrance,611 Chief of Sinners Though I Be,Twenty-Second Sunday after Trinity,One-year 2026–27
+after_trinity:22,,,,one-year,,hymn_day,"TLH 321 O Faithful God, Thanks Be to Thee or 562 All Mankind Fell in Adam's Fall",Twenty-Second Sunday after Trinity,One-year 2026–27
+after_trinity:22,,,,one-year,,hymn_distribution,621 Let All Mortal Flesh Keep Silence,Twenty-Second Sunday after Trinity,One-year 2026–27
+after_trinity:22,,,,one-year,,hymn_distribution,572 In the Shattered Bliss of Eden,Twenty-Second Sunday after Trinity,One-year 2026–27
+after_trinity:22,,,,one-year,,hymn_distribution,"622 Lord Jesus Christ, You Have Prepared",Twenty-Second Sunday after Trinity,One-year 2026–27
+after_trinity:22,,,,one-year,,hymn_closing,"647 Lord Jesus Christ, the Church's Head",Twenty-Second Sunday after Trinity,One-year 2026–27
+reformation_day,,,,,,hymn_entrance,656 A Mighty Fortress Is Our God,Reformation Day,One-year 2026–27
+reformation_day,,,,,,hymn_day,"TLH 260 O Lord, Look Down from Heaven or 555 Salvation unto Us Has Come",Reformation Day,One-year 2026–27
+reformation_day,,,,,,hymn_distribution,"585 Lord Jesus Christ, with Us Abide",Reformation Day,One-year 2026–27
+reformation_day,,,,,,hymn_distribution,"556 Dear Christians, One and All, Rejoice or 555 Salvation unto Us Has Come",Reformation Day,One-year 2026–27
+reformation_day,,,,,,hymn_distribution,"617 O Lord, We Praise Thee",Reformation Day,One-year 2026–27
+reformation_day,,,,,,hymn_closing,"655 Lord, Keep Us Steadfast in Your Word and/or 778/77 Grant Peace, We Pray, in Mercy, Lord",Reformation Day,One-year 2026–27
+10-31,,date nwd sun,,,Reformation Day,hymn_entrance,656 A Mighty Fortress Is Our God,Reformation Day,One-year 2026–27
+10-31,,date nwd sun,,,Reformation Day,hymn_day,"TLH 260 O Lord, Look Down from Heaven or 555 Salvation unto Us Has Come",Reformation Day,One-year 2026–27
+10-31,,date nwd sun,,,Reformation Day,hymn_distribution,"585 Lord Jesus Christ, with Us Abide",Reformation Day,One-year 2026–27
+10-31,,date nwd sun,,,Reformation Day,hymn_distribution,"556 Dear Christians, One and All, Rejoice or 555 Salvation unto Us Has Come",Reformation Day,One-year 2026–27
+10-31,,date nwd sun,,,Reformation Day,hymn_distribution,"617 O Lord, We Praise Thee",Reformation Day,One-year 2026–27
+10-31,,date nwd sun,,,Reformation Day,hymn_closing,"655 Lord, Keep Us Steadfast in Your Word and/or 778/77 Grant Peace, We Pray, in Mercy, Lord",Reformation Day,One-year 2026–27
+reformation,,,,,,hymn_entrance,656 A Mighty Fortress Is Our God,Reformation Day,One-year 2026–27
+reformation,,,,,,hymn_day,"TLH 260 O Lord, Look Down from Heaven or 555 Salvation unto Us Has Come",Reformation Day,One-year 2026–27
+reformation,,,,,,hymn_distribution,"585 Lord Jesus Christ, with Us Abide",Reformation Day,One-year 2026–27
+reformation,,,,,,hymn_distribution,"556 Dear Christians, One and All, Rejoice or 555 Salvation unto Us Has Come",Reformation Day,One-year 2026–27
+reformation,,,,,,hymn_distribution,"617 O Lord, We Praise Thee",Reformation Day,One-year 2026–27
+reformation,,,,,,hymn_closing,"655 Lord, Keep Us Steadfast in Your Word and/or 778/77 Grant Peace, We Pray, in Mercy, Lord",Reformation Day,One-year 2026–27
+all_saints,,,,,,hymn_entrance,"677 For All the Saints or 487 Come, You Faithful, Raise the Strain",All Saints' Day (observed),One-year 2026–27
+all_saints,,,,,,hymn_day,"679 Oh, How Blest Are They",All Saints' Day (observed),One-year 2026–27
+all_saints,,,,,,hymn_distribution,639 Wide Open Stand the Gates,All Saints' Day (observed),One-year 2026–27
+all_saints,,,,,,hymn_distribution,633 At the Lamb's High Feast We Sing,All Saints' Day (observed),One-year 2026–27
+all_saints,,,,,,hymn_distribution,672 Jerusalem the Golden,All Saints' Day (observed),One-year 2026–27
+all_saints,,,,,,hymn_closing,"676 Behold a Host, Arrayed in White",All Saints' Day (observed),One-year 2026–27
+11-01,,date nwd sun,,,All Saints' Day,hymn_entrance,"677 For All the Saints or 487 Come, You Faithful, Raise the Strain",All Saints' Day (observed),One-year 2026–27
+11-01,,date nwd sun,,,All Saints' Day,hymn_day,"679 Oh, How Blest Are They",All Saints' Day (observed),One-year 2026–27
+11-01,,date nwd sun,,,All Saints' Day,hymn_distribution,639 Wide Open Stand the Gates,All Saints' Day (observed),One-year 2026–27
+11-01,,date nwd sun,,,All Saints' Day,hymn_distribution,633 At the Lamb's High Feast We Sing,All Saints' Day (observed),One-year 2026–27
+11-01,,date nwd sun,,,All Saints' Day,hymn_distribution,672 Jerusalem the Golden,All Saints' Day (observed),One-year 2026–27
+11-01,,date nwd sun,,,All Saints' Day,hymn_closing,"676 Behold a Host, Arrayed in White",All Saints' Day (observed),One-year 2026–27
+all_saints_day,,,,,,hymn_entrance,"677 For All the Saints or 487 Come, You Faithful, Raise the Strain",All Saints' Day (observed),One-year 2026–27
+all_saints_day,,,,,,hymn_day,"679 Oh, How Blest Are They",All Saints' Day (observed),One-year 2026–27
+all_saints_day,,,,,,hymn_distribution,639 Wide Open Stand the Gates,All Saints' Day (observed),One-year 2026–27
+all_saints_day,,,,,,hymn_distribution,633 At the Lamb's High Feast We Sing,All Saints' Day (observed),One-year 2026–27
+all_saints_day,,,,,,hymn_distribution,672 Jerusalem the Golden,All Saints' Day (observed),One-year 2026–27
+all_saints_day,,,,,,hymn_closing,"676 Behold a Host, Arrayed in White",All Saints' Day (observed),One-year 2026–27
+after_trinity:24,,,,one-year,,hymn_entrance,584 Faith and Truth and Life Bestowing,Twenty-Fourth Sunday after Trinity,One-year 2026–27
+after_trinity:24,,,,one-year,,hymn_day,"755 In the Very Midst of Life or 741 Jesus Christ, My Sure Defense",Twenty-Fourth Sunday after Trinity,One-year 2026–27
+after_trinity:24,,,,one-year,,hymn_distribution,"757 Lord, It Belongs Not to My Care",Twenty-Fourth Sunday after Trinity,One-year 2026–27
+after_trinity:24,,,,one-year,,hymn_distribution,659 Lord of Our Life,Twenty-Fourth Sunday after Trinity,One-year 2026–27
+after_trinity:24,,,,one-year,,hymn_distribution,"625 Lord Jesus Christ, Life-Giving Bread",Twenty-Fourth Sunday after Trinity,One-year 2026–27
+after_trinity:24,,,,one-year,,hymn_closing,"594 God's Own Child, I Gladly Say It",Twenty-Fourth Sunday after Trinity,One-year 2026–27
+after_trinity:25,,,,one-year,,hymn_entrance,659 Lord of Our Life,Twenty-Fifth Sunday after Trinity,One-year 2026–27
+after_trinity:25,,,,one-year,,hymn_day,TLH 407 Farewell I Gladly Bid Thee,Twenty-Fifth Sunday after Trinity,One-year 2026–27
+after_trinity:25,,,,one-year,,hymn_distribution,333 Once He Came in Blessing,Twenty-Fifth Sunday after Trinity,One-year 2026–27
+after_trinity:25,,,,one-year,,hymn_distribution,"658 Preserve Your Word, O Savior",Twenty-Fifth Sunday after Trinity,One-year 2026–27
+after_trinity:25,,,,one-year,,hymn_distribution,"655 Lord, Keep Us Steadfast in Your Word",Twenty-Fifth Sunday after Trinity,One-year 2026–27
+after_trinity:25,,,,one-year,,hymn_closing,"585 Lord Jesus Christ, with Us Abide",Twenty-Fifth Sunday after Trinity,One-year 2026–27
+last_sunday,,,,one-year,,hymn_entrance,"515 Rejoice, Rejoice, Believers",Last Sunday of the Church Year,One-year 2026–27
+last_sunday,,,,one-year,,hymn_day,"516 Wake, Awake, for Night is Flying",Last Sunday of the Church Year,One-year 2026–27
+last_sunday,,,,one-year,,hymn_distribution,"663 Rise, My Soul, to Watch and Pray",Last Sunday of the Church Year,One-year 2026–27
+last_sunday,,,,one-year,,hymn_distribution,621 Let All Mortal Flesh Keep Silence,Last Sunday of the Church Year,One-year 2026–27
+last_sunday,,,,one-year,,hymn_distribution,"617 O Lord, We Praise Thee",Last Sunday of the Church Year,One-year 2026–27
+last_sunday,,,,one-year,,hymn_closing,514 The Bridegroom Soon Will Call Us,Last Sunday of the Church Year,One-year 2026–27
+thanksgiving,,,,,,hymn_entrance,"785 We Praise You, O God",Thanksgiving Day,One-year 2026–27
+thanksgiving,,,,,,hymn_day,895 Now Thank We All our God,Thanksgiving Day,One-year 2026–27
+thanksgiving,,,,,,hymn_closing,"892 Come, Ye Thankful People, Come or 223 Te Deum Laudamus",Thanksgiving Day,One-year 2026–27
+advent:1,,,B,three-year,,hymn_entrance,343 Prepare the Royal Highway,First Sunday in Advent,Series B 2026–27
+advent:1,,,B,three-year,,hymn_day,"332 Savior of the Nations, Come",First Sunday in Advent,Series B 2026–27
+advent:1,,,B,three-year,,hymn_offertory,333 Once He Came in Blessing,First Sunday in Advent,Series B 2026–27
+advent:1,,,B,three-year,,hymn_distribution,"334 O Lord, How Shall I Meet You",First Sunday in Advent,Series B 2026–27
+advent:1,,,B,three-year,,hymn_distribution,"340 Lift Up Your Heads, Ye Mighty Gates",First Sunday in Advent,Series B 2026–27
+advent:1,,,B,three-year,,hymn_closing,"339 Lift Up Your Heads, You Everlasting Doors",First Sunday in Advent,Series B 2026–27
+advent:2,,,B,three-year,,hymn_entrance,331 The Advent of Our King,Second Sunday in Advent,Series B 2026–27
+advent:2,,,B,three-year,,hymn_day,344 On Jordan's Bank the Baptist's Cry,Second Sunday in Advent,Series B 2026–27
+advent:2,,,B,three-year,,hymn_offertory,"347 Comfort, Comfort Ye My People",Second Sunday in Advent,Series B 2026–27
+advent:2,,,B,three-year,,hymn_distribution,348 The King Shall Come When Morning Dawns,Second Sunday in Advent,Series B 2026–27
+advent:2,,,B,three-year,,hymn_distribution,346 When All the World Was Cursed,Second Sunday in Advent,Series B 2026–27
+advent:2,,,B,three-year,,hymn_closing,"515 Rejoice, Rejoice, Believers y 2026–2027 — Series B)",Second Sunday in Advent,Series B 2026–27
+advent:3,,,B,three-year,,hymn_entrance,349 Hark the Glad Sound,Third Sunday in Advent,Series B 2026–27
+advent:3,,,B,three-year,,hymn_day,345 Hark! A Thrilling Voice Is Sounding,Third Sunday in Advent,Series B 2026–27
+advent:3,,,B,three-year,,hymn_offertory,"511 Herald, Sound the Note of Judgment",Third Sunday in Advent,Series B 2026–27
+advent:3,,,B,three-year,,hymn_distribution,"347 Comfort, Comfort Ye My People",Third Sunday in Advent,Series B 2026–27
+advent:3,,,B,three-year,,hymn_distribution,"354 Arise, O Christian People",Third Sunday in Advent,Series B 2026–27
+advent:3,,,B,three-year,,hymn_closing,"338 Come, Thou Long-Expected Jesus",Third Sunday in Advent,Series B 2026–27
+advent:4,,,B,three-year,,hymn_entrance,900 Jesus! Name of Wondrous Love,Fourth Sunday in Advent,Series B 2026–27
+advent:4,,,B,three-year,,hymn_day,356 The Angel Gabriel from Heaven Came,Fourth Sunday in Advent,Series B 2026–27
+advent:4,,,B,three-year,,hymn_offertory,"353 Jesus Came, the Heavens Adoring",Fourth Sunday in Advent,Series B 2026–27
+advent:4,,,B,three-year,,hymn_distribution,"357 O Come, O Come, Emmanuel",Fourth Sunday in Advent,Series B 2026–27
+advent:4,,,B,three-year,,hymn_distribution,"332 Savior of the Nations, Come",Fourth Sunday in Advent,Series B 2026–27
+advent:4,,,B,three-year,,hymn_closing,387 Joy to the World,Fourth Sunday in Advent,Series B 2026–27
+christmas_eve,,,,three-year,,hymn_entrance,376 Once in Royal David's City,Christmas Eve,Series B 2026–27
+christmas_eve,,,,three-year,,hymn_day,"359 Lo, How a Rose E'er Blooming",Christmas Eve,Series B 2026–27
+christmas_eve,,,,three-year,,hymn_distribution,"332 Savior of the Nations, Come",Christmas Eve,Series B 2026–27
+christmas_eve,,,,three-year,,hymn_distribution,383 A Great and Mighty Wonder,Christmas Eve,Series B 2026–27
+christmas_eve,,,,three-year,,hymn_distribution,"357 O Come, O Come, Emmanuel",Christmas Eve,Series B 2026–27
+christmas_eve,,,,three-year,,hymn_closing,377 On Christmas Night All Christians Sing,Christmas Eve,Series B 2026–27
+christmas,,,,three-year,,hymn_entrance,"379 O Come, All Ye Faithful",Christmas Day,Series B 2026–27
+christmas,,,,three-year,,hymn_day,"382 We Praise You, Jesus, at Your Birth",Christmas Day,Series B 2026–27
+christmas,,,,three-year,,hymn_distribution,387 Joy to the World,Christmas Day,Series B 2026–27
+christmas,,,,three-year,,hymn_distribution,384 Of the Father's Love Begotten,Christmas Day,Series B 2026–27
+christmas,,,,three-year,,hymn_distribution,380 Hark! The Herald Angels Sing,Christmas Day,Series B 2026–27
+christmas,,,,three-year,,hymn_closing,"386 Now Sing We, Now Rejoice",Christmas Day,Series B 2026–27
+after_christmas:1,,,B,three-year,,hymn_entrance,374 Gentle Mary Laid Her Child,First Sunday after Christmas,Series B 2026–27
+after_christmas:1,,,B,three-year,,hymn_day,389 Let All Together Praise Our God,First Sunday after Christmas,Series B 2026–27
+after_christmas:1,,,B,three-year,,hymn_distribution,384 Of the Father's Love Begotten,First Sunday after Christmas,Series B 2026–27
+after_christmas:1,,,B,three-year,,hymn_distribution,"937 Lord, Bid Your Servant Go in Peace",First Sunday after Christmas,Series B 2026–27
+after_christmas:1,,,B,three-year,,hymn_closing,"897 O Rejoice, Ye Christians, Loudly",First Sunday after Christmas,Series B 2026–27
+12-27,,,,,"St. John, Apostle and Evangelist",hymn_entrance,381 Let Our Gladness Have No End,St. John,Series B 2026–27
+12-27,,,,,"St. John, Apostle and Evangelist",hymn_day,523 O Word of God Incarnate,St. John,Series B 2026–27
+12-27,,,,,"St. John, Apostle and Evangelist",hymn_distribution,403 O Savior of Our Fallen Race,St. John,Series B 2026–27
+12-27,,,,,"St. John, Apostle and Evangelist",hymn_distribution,621 Let All Mortal Flesh Keep Silence,St. John,Series B 2026–27
+12-27,,,,,"St. John, Apostle and Evangelist",hymn_closing,578 Thy Strong Word,St. John,Series B 2026–27
+12-31,,,,,Eve of the Circumcision and Name of Jesus (New Year's Eve),hymn_entrance,"733 O God, Our Help in Ages Past",Eve of the Circumcision and Name of Jesus,Series B 2026–27
+12-31,,,,,Eve of the Circumcision and Name of Jesus (New Year's Eve),hymn_day,896 Now Greet the Swiftly Changing Year,Eve of the Circumcision and Name of Jesus,Series B 2026–27
+12-31,,,,,Eve of the Circumcision and Name of Jesus (New Year's Eve),hymn_distribution,899 Across the Sky the Shades of Night,Eve of the Circumcision and Name of Jesus,Series B 2026–27
+12-31,,,,,Eve of the Circumcision and Name of Jesus (New Year's Eve),hymn_closing,747 No Saint on Earth Lives Life to Self Alone,Eve of the Circumcision and Name of Jesus,Series B 2026–27
+01-01,,,,,Circumcision and Name of Jesus,hymn_entrance,818 In Thee Is Gladness,Circumcision and Name of Jesus,Series B 2026–27
+01-01,,,,,Circumcision and Name of Jesus,hymn_day,900 Jesus! Name of Wondrous Love,Circumcision and Name of Jesus,Series B 2026–27
+01-01,,,,,Circumcision and Name of Jesus,hymn_distribution,896 Now Greet the Swiftly Changing Year,Circumcision and Name of Jesus,Series B 2026–27
+01-01,,,,,Circumcision and Name of Jesus,hymn_distribution,362 O Sing of Christ,Circumcision and Name of Jesus,Series B 2026–27
+01-01,,,,,Circumcision and Name of Jesus,hymn_closing,"924 Lord, Dismiss Us with Your Blessing",Circumcision and Name of Jesus,Series B 2026–27
+after_christmas:2,,,,three-year,,hymn_entrance,"401 From God the Father, Virgin- Born",Second Sunday after Christmas,Series B 2026–27
+after_christmas:2,,,,three-year,,hymn_day,410 Within the Father's House,Second Sunday after Christmas,Series B 2026–27
+after_christmas:2,,,,three-year,,hymn_distribution,602 The Gifts Christ Freely Gives,Second Sunday after Christmas,Series B 2026–27
+after_christmas:2,,,,three-year,,hymn_distribution,"696 O God, My Faithful God",Second Sunday after Christmas,Series B 2026–27
+after_christmas:2,,,,three-year,,hymn_closing,360 All My Heart Again Rejoices,Second Sunday after Christmas,Series B 2026–27
+epiphany,,,,three-year,,hymn_entrance,367 Angels from the Realms of Glory,The Epiphany of Our Lord,Series B 2026–27
+epiphany,,,,three-year,,hymn_day,"395 O Morning Star, How Fair and Bright",The Epiphany of Our Lord,Series B 2026–27
+epiphany,,,,three-year,,hymn_offertory,400 Brightest and Best of the Stars of the Morning,The Epiphany of Our Lord,Series B 2026–27
+epiphany,,,,three-year,,hymn_distribution,399 The Star Proclaims the King Is Here,The Epiphany of Our Lord,Series B 2026–27
+epiphany,,,,three-year,,hymn_closing,397 As with Gladness Men of Old,The Epiphany of Our Lord,Series B 2026–27
+baptism,,,B,three-year,,hymn_entrance,405 To Jordan's River Came Our Lord,The Baptism of Our Lord,Series B 2026–27
+baptism,,,B,three-year,,hymn_day,"406 To Jordan Came the Christ, Our Lord",The Baptism of Our Lord,Series B 2026–27
+baptism,,,B,three-year,,hymn_offertory,601 All Who Believe and Are Baptized,The Baptism of Our Lord,Series B 2026–27
+baptism,,,B,three-year,,hymn_distribution,596 All Christians Who Have Been Baptized,The Baptism of Our Lord,Series B 2026–27
+baptism,,,B,three-year,,hymn_distribution,399 The Star Proclaims the King Is Here,The Baptism of Our Lord,Series B 2026–27
+baptism,,,B,three-year,,hymn_closing,"594 God's Own Child, I Gladly Say It",The Baptism of Our Lord,Series B 2026–27
+after_epiphany:2,,,B,three-year,,hymn_entrance,807 When Morning Gilds the Skies,Second Sunday after the Epiphany,Series B 2026–27
+after_epiphany:2,,,B,three-year,,hymn_day,402 The Only Son from Heaven,Second Sunday after the Epiphany,Series B 2026–27
+after_epiphany:2,,,B,three-year,,hymn_offertory,783 Take My Life and Let It Be,Second Sunday after the Epiphany,Series B 2026–27
+after_epiphany:2,,,B,three-year,,hymn_distribution,"589 Speak, O Lord, Your Servant Listens",Second Sunday after the Epiphany,Series B 2026–27
+after_epiphany:2,,,B,three-year,,hymn_distribution,"827 Hark, the Voice of Jesus Calling",Second Sunday after the Epiphany,Series B 2026–27
+after_epiphany:2,,,B,three-year,,hymn_closing,830 Spread the Reign of God the Lord,Second Sunday after the Epiphany,Series B 2026–27
+01-24,,,,,"St. Timothy, Pastor and Confessor",hymn_entrance,402 The Only Son from Heaven,St. Timothy,Series B 2026–27
+01-24,,,,,"St. Timothy, Pastor and Confessor",hymn_day,"682 God of the Prophets, Bless the Prophets' Sons",St. Timothy,Series B 2026–27
+01-24,,,,,"St. Timothy, Pastor and Confessor",hymn_offertory,"794 The Lord, My God, Be Praised",St. Timothy,Series B 2026–27
+01-24,,,,,"St. Timothy, Pastor and Confessor",hymn_distribution,"655 Lord, Keep Us Steadfast in Your Word",St. Timothy,Series B 2026–27
+01-24,,,,,"St. Timothy, Pastor and Confessor",hymn_distribution,"589 Speak, O Lord, Your Servant Listens",St. Timothy,Series B 2026–27
+01-24,,,,,"St. Timothy, Pastor and Confessor",hymn_closing,664 Fight the Good Fight,St. Timothy,Series B 2026–27
+after_epiphany:3,,,B,three-year,,hymn_entrance,836 O God of Light,Third Sunday after the Epiphany,Series B 2026–27
+after_epiphany:3,,,B,three-year,,hymn_day,"839 O Christ, Our True and Only Light",Third Sunday after the Epiphany,Series B 2026–27
+after_epiphany:3,,,B,three-year,,hymn_offertory,"688 “Come, Follow Me,” the Savior Spake",Third Sunday after the Epiphany,Series B 2026–27
+after_epiphany:3,,,B,three-year,,hymn_distribution,"856 O Christ, Who Called the Twelve",Third Sunday after the Epiphany,Series B 2026–27
+after_epiphany:3,,,B,three-year,,hymn_distribution,685 Let Us Ever Walk with Jesus,Third Sunday after the Epiphany,Series B 2026–27
+after_epiphany:3,,,B,three-year,,hymn_closing,"810 O God of God, O Light of Light",Third Sunday after the Epiphany,Series B 2026–27
+after_epiphany:4,,,B,three-year,,hymn_entrance,"528 Oh, for a Thousand Tongues to Sing",Fourth Sunday after the Epiphany,Series B 2026–27
+after_epiphany:4,,,B,three-year,,hymn_day,541 “Away from Us!” the Demon Cried,Fourth Sunday after the Epiphany,Series B 2026–27
+after_epiphany:4,,,B,three-year,,hymn_offertory,"842 Son of God, Eternal Savior",Fourth Sunday after the Epiphany,Series B 2026–27
+after_epiphany:4,,,B,three-year,,hymn_distribution,754 Entrust Your Days and Burdens,Fourth Sunday after the Epiphany,Series B 2026–27
+after_epiphany:4,,,B,three-year,,hymn_distribution,"698 May We Thy Precepts, Lord, Fulfill",Fourth Sunday after the Epiphany,Series B 2026–27
+after_epiphany:4,,,B,three-year,,hymn_closing,583 God Has Spoken by His Prophets,Fourth Sunday after the Epiphany,Series B 2026–27
+transfiguration,,,B,three-year,,hymn_entrance,415 Jesus on the Mountain Peak,The Transfiguration of Our Lord,Series B 2026–27
+transfiguration,,,B,three-year,,hymn_day,413 O Wondrous Type! O Vision Fair,The Transfiguration of Our Lord,Series B 2026–27
+transfiguration,,,B,three-year,,hymn_offertory,"414 'Tis Good, Lord, to Be Here",The Transfiguration of Our Lord,Series B 2026–27
+transfiguration,,,B,three-year,,hymn_distribution,416 Swiftly Pass the Clouds of Glory,The Transfiguration of Our Lord,Series B 2026–27
+transfiguration,,,B,three-year,,hymn_distribution,537 Beautiful Savior,The Transfiguration of Our Lord,Series B 2026–27
+transfiguration,,,B,three-year,,hymn_closing,"417 Alleluia, Song of Gladness",The Transfiguration of Our Lord,Series B 2026–27
+ash_wednesday,,,,three-year,,hymn_entrance,"419 Savior, When in Dust to Thee",Ash Wednesday,Series B 2026–27
+ash_wednesday,,,,three-year,,hymn_day,607 From Depths of Woe I Cry to Thee,Ash Wednesday,Series B 2026–27
+ash_wednesday,,,,three-year,,hymn_offertory,574 Before the Throne of God Above,Ash Wednesday,Series B 2026–27
+ash_wednesday,,,,three-year,,hymn_distribution,915 Today Your Mercy Calls Us,Ash Wednesday,Series B 2026–27
+ash_wednesday,,,,three-year,,hymn_distribution,"563 Jesus, Thy Blood and Righteousness",Ash Wednesday,Series B 2026–27
+ash_wednesday,,,,three-year,,hymn_closing,"610 Lord Jesus, Think on Me",Ash Wednesday,Series B 2026–27
+lent:1,,,B,three-year,,hymn_entrance,656 A Mighty Fortress Is Our God,First Sunday in Lent,Series B 2026–27
+lent:1,,,B,three-year,,hymn_day,714 Who Trusts in God a Strong Abode,First Sunday in Lent,Series B 2026–27
+lent:1,,,B,three-year,,hymn_offertory,"418 O Lord, throughout These Forty Days",First Sunday in Lent,Series B 2026–27
+lent:1,,,B,three-year,,hymn_distribution,"424 O Christ, You Walked the Road",First Sunday in Lent,Series B 2026–27
+lent:1,,,B,three-year,,hymn_distribution,"594 God's Own Child, I Gladly Say It",First Sunday in Lent,Series B 2026–27
+lent:1,,,B,three-year,,hymn_closing,"718 Jesus, Lead Thou On",First Sunday in Lent,Series B 2026–27
+lent:2,,,B,three-year,,hymn_entrance,837 Lift High the Cross,Second Sunday in Lent,Series B 2026–27
+lent:2,,,B,three-year,,hymn_day,"708 Lord, Thee I Love with All My Heart",Second Sunday in Lent,Series B 2026–27
+lent:2,,,B,three-year,,hymn_offertory,"734 I Trust, O Lord, Your Holy Name",Second Sunday in Lent,Series B 2026–27
+lent:2,,,B,three-year,,hymn_distribution,"763 When Peace, like a River",Second Sunday in Lent,Series B 2026–27
+lent:2,,,B,three-year,,hymn_distribution,753 All for Christ I Have Forsaken,Second Sunday in Lent,Series B 2026–27
+lent:2,,,B,three-year,,hymn_closing,"563 Jesus, Thy Blood and Righteousness",Second Sunday in Lent,Series B 2026–27
+lent:3,,,B,three-year,,hymn_entrance,823 May God Bestow on Us His Grace,Third Sunday in Lent,Series B 2026–27
+lent:3,,,B,three-year,,hymn_day,581 These Are the Holy Ten Commands,Third Sunday in Lent,Series B 2026–27
+lent:3,,,B,three-year,,hymn_offertory,429 We Sing the Praise of Him Who Died,Third Sunday in Lent,Series B 2026–27
+lent:3,,,B,three-year,,hymn_distribution,579 The Law of God Is Good and Wise,Third Sunday in Lent,Series B 2026–27
+lent:3,,,B,three-year,,hymn_distribution,426 When I Survey the Wondrous Cross,Third Sunday in Lent,Series B 2026–27
+lent:3,,,B,three-year,,hymn_closing,838 The Saints in Christ Are One in Every Place,Third Sunday in Lent,Series B 2026–27
+lent:4,,,B,three-year,,hymn_entrance,"420 Christ, the Life of All the Living",Fourth Sunday in Lent,Series B 2026–27
+lent:4,,,B,three-year,,hymn_day,"972 I Trust, O Christ, in You Alone (Lutheran Service Builder)",Fourth Sunday in Lent,Series B 2026–27
+lent:4,,,B,three-year,,hymn_offertory,571 God Loved the World So That He Gave,Fourth Sunday in Lent,Series B 2026–27
+lent:4,,,B,three-year,,hymn_distribution,702 My Faith Looks Up to Thee,Fourth Sunday in Lent,Series B 2026–27
+lent:4,,,B,three-year,,hymn_distribution,"847 Christ, Our Human Likeness Sharing",Fourth Sunday in Lent,Series B 2026–27
+lent:4,,,B,three-year,,hymn_closing,"918 Guide Me, O Thou Great Redeemer",Fourth Sunday in Lent,Series B 2026–27
+lent:5,,,B,three-year,,hymn_entrance,435 Come to Calvary's Holy Mountain,Fifth Sunday in Lent,Series B 2026–27
+lent:5,,,B,three-year,,hymn_day,430 My Song Is Love Unknown,Fifth Sunday in Lent,Series B 2026–27
+lent:5,,,B,three-year,,hymn_offertory,624 The Infant Priest Was Holy Born,Fifth Sunday in Lent,Series B 2026–27
+lent:5,,,B,three-year,,hymn_distribution,"847 Christ, Our Human Likeness Sharing",Fifth Sunday in Lent,Series B 2026–27
+lent:5,,,B,three-year,,hymn_distribution,756 Why Should Cross and Trial Grieve Me,Fifth Sunday in Lent,Series B 2026–27
+lent:5,,,B,three-year,,hymn_closing,433 Glory Be to Jesus,Fifth Sunday in Lent,Series B 2026–27
+palm_sunday,,,,three-year,,hymn_entrance,"442 All Glory, Laud, and Honor",Palm Sunday/Sunday of the Passion,Series B 2026–27
+palm_sunday,,,,three-year,,hymn_day,438 A Lamb Goes Uncomplaining Forth,Palm Sunday/Sunday of the Passion,Series B 2026–27
+palm_sunday,,,,three-year,,hymn_offertory,444 No Tramp of Soldiers' Marching Feet,Palm Sunday/Sunday of the Passion,Series B 2026–27
+palm_sunday,,,,three-year,,hymn_distribution,430 My Song Is Love Unknown,Palm Sunday/Sunday of the Passion,Series B 2026–27
+palm_sunday,,,,three-year,,hymn_distribution,"428 Cross of Jesus, Cross of Sorrow",Palm Sunday/Sunday of the Passion,Series B 2026–27
+palm_sunday,,,,three-year,,hymn_closing,"441 Ride On, Ride On in Majesty",Palm Sunday/Sunday of the Passion,Series B 2026–27
+maundy_thursday,,,B,three-year,,hymn_entrance,"563 Jesus, Thy Blood and Righteousness",Holy (Maundy) Thursday,Series B 2026–27
+maundy_thursday,,,B,three-year,,hymn_day,"630 Now, My Tongue, the Mystery Telling",Holy (Maundy) Thursday,Series B 2026–27
+maundy_thursday,,,B,three-year,,hymn_offertory,574 Before the Throne of God Above,Holy (Maundy) Thursday,Series B 2026–27
+maundy_thursday,,,B,three-year,,hymn_distribution,"617 O Lord, We Praise Thee",Holy (Maundy) Thursday,Series B 2026–27
+maundy_thursday,,,B,three-year,,hymn_distribution,445 When You Woke That Thursday Morning,Holy (Maundy) Thursday,Series B 2026–27
+good_friday,,,,three-year,,hymn_day,"454 Sing, My Tongue, the Glorious Battle",Good Friday,Series B 2026–27
+holy_saturday,,,,,Vigil of Easter,hymn_after_ot,"930 All You Works of God, Bless the Lord (Song of the Three Young Men) or 931 All You Works of the Lord",Vigil of Easter,Series B 2026–27
+holy_saturday,,,,,Vigil of Easter,hymn_closing,463 Christ the Lord Is Risen Today; Alleluia,Vigil of Easter,Series B 2026–27
+easter,,,B,three-year,,hymn_entrance,457 Jesus Christ Is Risen Today,The Resurrection of Our Lord,Series B 2026–27
+easter,,,B,three-year,,hymn_day,458 Christ Jesus Lay in Death's Strong Bands,The Resurrection of Our Lord,Series B 2026–27
+easter,,,B,three-year,,hymn_offertory,"459/460 Christ Is Arisen/Christians, to the Paschal Victim (Victimae Paschali)",The Resurrection of Our Lord,Series B 2026–27
+easter,,,B,three-year,,hymn_distribution,"467 Awake, My Heart, with Gladness",The Resurrection of Our Lord,Series B 2026–27
+easter,,,B,three-year,,hymn_distribution,474 Alleluia! Jesus Is Risen,The Resurrection of Our Lord,Series B 2026–27
+easter,,,B,three-year,,hymn_distribution,633 At the Lamb's High Feast We Sing,The Resurrection of Our Lord,Series B 2026–27
+easter,,,B,three-year,,hymn_closing,462 All the Earth with Joy Is Sounding,The Resurrection of Our Lord,Series B 2026–27
+after_easter:2,,,B,three-year,,hymn_entrance,"487 Come, You Faithful, Raise the Strain",Second Sunday of Easter,Series B 2026–27
+after_easter:2,,,B,three-year,,hymn_day,471 O Sons and Daughters of the King,Second Sunday of Easter,Series B 2026–27
+after_easter:2,,,B,three-year,,hymn_offertory,603 We Know That Christ Is Raised,Second Sunday of Easter,Series B 2026–27
+after_easter:2,,,B,three-year,,hymn_distribution,472 These Things Did Thomas Count as Real,Second Sunday of Easter,Series B 2026–27
+after_easter:2,,,B,three-year,,hymn_distribution,720 We Walk by Faith and Not by Sight,Second Sunday of Easter,Series B 2026–27
+after_easter:2,,,B,three-year,,hymn_closing,"917 Savior, Again to Thy Dear Name We Raise",Second Sunday of Easter,Series B 2026–27
+after_easter:3,,,B,three-year,,hymn_entrance,483 With High Delight Let Us Unite,Third Sunday of Easter,Series B 2026–27
+after_easter:3,,,B,three-year,,hymn_day,"479 Christ Is Risen, Christ Is Living",Third Sunday of Easter,Series B 2026–27
+after_easter:3,,,B,three-year,,hymn_offertory,720 We Walk by Faith and Not by Sight,Third Sunday of Easter,Series B 2026–27
+after_easter:3,,,B,three-year,,hymn_distribution,633 At the Lamb's High Feast We Sing,Third Sunday of Easter,Series B 2026–27
+after_easter:3,,,B,three-year,,hymn_distribution,482 This Joyful Eastertide,Third Sunday of Easter,Series B 2026–27
+after_easter:3,,,B,three-year,,hymn_closing,"464 The Strife Is O'er, the Battle Done",Third Sunday of Easter,Series B 2026–27
+after_easter:4,,,B,three-year,,hymn_entrance,"475 Good Christian Friends, Rejoice and Sing",Fourth Sunday of Easter,Series B 2026–27
+after_easter:4,,,B,three-year,,hymn_day,709 The King of Love My Shepherd Is,Fourth Sunday of Easter,Series B 2026–27
+after_easter:4,,,B,three-year,,hymn_offertory,588 Jesus Loves Me,Fourth Sunday of Easter,Series B 2026–27
+after_easter:4,,,B,three-year,,hymn_distribution,740 I Am Jesus' Little Lamb,Fourth Sunday of Easter,Series B 2026–27
+after_easter:4,,,B,three-year,,hymn_distribution,"711 Savior, like a Shepherd Lead Us",Fourth Sunday of Easter,Series B 2026–27
+after_easter:4,,,B,three-year,,hymn_closing,"473 Our Paschal Lamb, That Sets Us Free",Fourth Sunday of Easter,Series B 2026–27
+04-25,,,,,"St. Mark, Evangelist",hymn_entrance,525 Crown Him with Many Crowns,St. Mark,Series B 2026–27
+04-25,,,,,"St. Mark, Evangelist",hymn_day,836 O God of Light,St. Mark,Series B 2026–27
+04-25,,,,,"St. Mark, Evangelist",hymn_offertory,784 Take My Life and Let It Be,St. Mark,Series B 2026–27
+04-25,,,,,"St. Mark, Evangelist",hymn_distribution,633 At the Lamb's High Feast We Sing,St. Mark,Series B 2026–27
+04-25,,,,,"St. Mark, Evangelist",hymn_distribution,"825 Rise, Shine, You People",St. Mark,Series B 2026–27
+04-25,,,,,"St. Mark, Evangelist",hymn_closing,490 Jesus Lives! The Victory's Won,St. Mark,Series B 2026–27
+after_easter:5,,,B,three-year,,hymn_entrance,837 Lift High the Cross,Fifth Sunday of Easter,Series B 2026–27
+after_easter:5,,,B,three-year,,hymn_day,474 Alleluia! Jesus Is Risen,Fifth Sunday of Easter,Series B 2026–27
+after_easter:5,,,B,three-year,,hymn_offertory,611 Chief of Sinners Though I Be,Fifth Sunday of Easter,Series B 2026–27
+after_easter:5,,,B,three-year,,hymn_distribution,633 At the Lamb's High Feast We Sing,Fifth Sunday of Easter,Series B 2026–27
+after_easter:5,,,B,three-year,,hymn_distribution,706 Love in Christ Is Strong and Living,Fifth Sunday of Easter,Series B 2026–27
+after_easter:5,,,B,three-year,,hymn_closing,768 To God the Holy Spirit Let Us Pray,Fifth Sunday of Easter,Series B 2026–27
+after_easter:6,,,B,three-year,,hymn_entrance,490 Jesus Lives! The Victory's Won,Sixth Sunday of Easter,Series B 2026–27
+after_easter:6,,,B,three-year,,hymn_day,"556 Dear Christians, One and All, Rejoice",Sixth Sunday of Easter,Series B 2026–27
+after_easter:6,,,B,three-year,,hymn_offertory,"597 Water, Blood, and Spirit Crying",Sixth Sunday of Easter,Series B 2026–27
+after_easter:6,,,B,three-year,,hymn_distribution,"683 Jesus, Thy Boundless Love to Me",Sixth Sunday of Easter,Series B 2026–27
+after_easter:6,,,B,three-year,,hymn_distribution,542 When I Behold Jesus Christ,Sixth Sunday of Easter,Series B 2026–27
+after_easter:6,,,B,three-year,,hymn_closing,"548 Thanks to Thee, O Christ, Victorious",Sixth Sunday of Easter,Series B 2026–27
+ascension,,,,three-year,,hymn_entrance,532 The Head That Once Was Crowned with Thorns,The Ascension of Our Lord,Series B 2026–27
+ascension,,,,three-year,,hymn_day,491 Up through Endless Ranks of Angels,The Ascension of Our Lord,Series B 2026–27
+ascension,,,,three-year,,hymn_offertory,"529 Since Our Great High Priest, Christ Jesus",The Ascension of Our Lord,Series B 2026–27
+ascension,,,,three-year,,hymn_distribution,493 A Hymn of Glory Let Us Sing,The Ascension of Our Lord,Series B 2026–27
+ascension,,,,three-year,,hymn_distribution,"494 See, the Lord Ascends in Triumph",The Ascension of Our Lord,Series B 2026–27
+ascension,,,,three-year,,hymn_closing,"339 Lift Up Your Heads, You Everlasting Doors",The Ascension of Our Lord,Series B 2026–27
+after_easter:7,,,B,three-year,,hymn_entrance,491 Up through Endless Ranks of Angels,Seventh Sunday of Easter,Series B 2026–27
+after_easter:7,,,B,three-year,,hymn_day,539 Christ Is the World's Redeemer,Seventh Sunday of Easter,Series B 2026–27
+after_easter:7,,,B,three-year,,hymn_offertory,"771 Be Still, My Soul, before the Lord",Seventh Sunday of Easter,Series B 2026–27
+after_easter:7,,,B,three-year,,hymn_distribution,"708 Lord, Thee I Love with All My Heart",Seventh Sunday of Easter,Series B 2026–27
+after_easter:7,,,B,three-year,,hymn_distribution,821 Alleluia! Sing to Jesus,Seventh Sunday of Easter,Series B 2026–27
+after_easter:7,,,B,three-year,,hymn_closing,"842 Son of God, Eternal Savior",Seventh Sunday of Easter,Series B 2026–27
+pentecost,,,B,three-year,,hymn_entrance,"497 Come, Holy Ghost, God and Lord",The Day of Pentecost,Series B 2026–27
+pentecost,,,B,three-year,,hymn_day,"502 Holy Spirit, the Dove Sent from Heaven",The Day of Pentecost,Series B 2026–27
+pentecost,,,B,three-year,,hymn_offertory,"650 Holy Spirit, Ever Dwelling",The Day of Pentecost,Series B 2026–27
+pentecost,,,B,three-year,,hymn_distribution,"700 Love Divine, All Loves Excelling",The Day of Pentecost,Series B 2026–27
+pentecost,,,B,three-year,,hymn_distribution,768 To God the Holy Spirit Let Us Pray,The Day of Pentecost,Series B 2026–27
+pentecost,,,B,three-year,,hymn_closing,503 O Day Full of Grace,The Day of Pentecost,Series B 2026–27
+trinity,,,B,three-year,,hymn_entrance,"507 Holy, Holy, Holy",The Holy Trinity,Series B 2026–27
+trinity,,,B,three-year,,hymn_day,"498 Come, Holy Ghost, Creator Blest",The Holy Trinity,Series B 2026–27
+trinity,,,B,three-year,,hymn_offertory,"960 Isaiah, Mighty Seer in Days of Old",The Holy Trinity,Series B 2026–27
+trinity,,,B,three-year,,hymn_distribution,"565 Thy Works, Not Mine, O Christ",The Holy Trinity,Series B 2026–27
+trinity,,,B,three-year,,hymn_distribution,571 God Loved the World So That He Gave,The Holy Trinity,Series B 2026–27
+trinity,,,B,three-year,,hymn_closing,822 Alleluia! Let Praises Ring,The Holy Trinity,Series B 2026–27
+sun>=05-29,,date le 06-04 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_entrance,906 O Day of Rest and Gladness,Second Sunday after Pentecost; Proper 4,Series B 2026–27
+sun>=05-29,,date le 06-04 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_day,566 By Grace I'm Saved,Second Sunday after Pentecost; Proper 4,Series B 2026–27
+sun>=05-29,,date le 06-04 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_offertory,"757 Lord, It Belongs Not to My Care",Second Sunday after Pentecost; Proper 4,Series B 2026–27
+sun>=05-29,,date le 06-04 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,"627 Jesus Christ, Our Blessed Savior",Second Sunday after Pentecost; Proper 4,Series B 2026–27
+sun>=05-29,,date le 06-04 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,639 Wide Open Stand the Gates,Second Sunday after Pentecost; Proper 4,Series B 2026–27
+sun>=05-29,,date le 06-04 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_closing,849 Praise the One Who Breaks the Darkness,Second Sunday after Pentecost; Proper 4,Series B 2026–27
+sun>=06-05,,date le 06-11 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_entrance,"825 Rise, Shine, You People",Third Sunday after Pentecost; Proper 5,Series B 2026–27
+sun>=06-05,,date le 06-11 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_day,668 Rise! To Arms! With Prayer Employ You,Third Sunday after Pentecost; Proper 5,Series B 2026–27
+sun>=06-05,,date le 06-11 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_offertory,569 In Adam We Have All Been One,Third Sunday after Pentecost; Proper 5,Series B 2026–27
+sun>=06-05,,date le 06-11 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,461 I Know That My Redeemer Lives,Third Sunday after Pentecost; Proper 5,Series B 2026–27
+sun>=06-05,,date le 06-11 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,714 Who Trusts in God a Strong Abode,Third Sunday after Pentecost; Proper 5,Series B 2026–27
+sun>=06-05,,date le 06-11 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_closing,672 Jerusalem the Golden,Third Sunday after Pentecost; Proper 5,Series B 2026–27
+sun>=06-12,,date le 06-18 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_entrance,"790 Praise to the Lord, the Almighty",Fourth Sunday after Pentecost; Proper 6,Series B 2026–27
+sun>=06-12,,date le 06-18 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_day,"834 O God, O Lord of Heaven and Earth",Fourth Sunday after Pentecost; Proper 6,Series B 2026–27
+sun>=06-12,,date le 06-18 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_offertory,"500 Creator Spirit, by Whose Aid",Fourth Sunday after Pentecost; Proper 6,Series B 2026–27
+sun>=06-12,,date le 06-18 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,"625 Lord Jesus Christ, Life-Giving Bread",Fourth Sunday after Pentecost; Proper 6,Series B 2026–27
+sun>=06-12,,date le 06-18 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,742 For Me to Live Is Jesus,Fourth Sunday after Pentecost; Proper 6,Series B 2026–27
+sun>=06-12,,date le 06-18 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_closing,"863 Our Father, by Whose Name",Fourth Sunday after Pentecost; Proper 6,Series B 2026–27
+sun>=06-19,,date le 06-25 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_entrance,"819 Sing Praise to God, the Highest Good",Fifth Sunday after Pentecost; Proper 7,Series B 2026–27
+sun>=06-19,,date le 06-25 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_day,726 Evening and Morning,Fifth Sunday after Pentecost; Proper 7,Series B 2026–27
+sun>=06-19,,date le 06-25 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_offertory,818 In Thee Is Gladness,Fifth Sunday after Pentecost; Proper 7,Series B 2026–27
+sun>=06-19,,date le 06-25 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,"715 Jesus, Savior, Pilot Me",Fifth Sunday after Pentecost; Proper 7,Series B 2026–27
+sun>=06-19,,date le 06-25 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,714 Who Trusts in God a Strong Abode,Fifth Sunday after Pentecost; Proper 7,Series B 2026–27
+sun>=06-19,,date le 06-25 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_closing,"717 Eternal Father, Strong to Save",Fifth Sunday after Pentecost; Proper 7,Series B 2026–27
+sun>=06-26,,date le 07-02 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_entrance,809 Great Is Thy Faithfulness,Sixth Sunday after Pentecost; Proper 8,Series B 2026–27
+sun>=06-26,,date le 07-02 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_day,"552 O Christ, Who Shared Our Mortal Life",Sixth Sunday after Pentecost; Proper 8,Series B 2026–27
+sun>=06-26,,date le 07-02 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_offertory,"846 Your Hand, O Lord, in Days of Old",Sixth Sunday after Pentecost; Proper 8,Series B 2026–27
+sun>=06-26,,date le 07-02 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,750 If Thou But Trust in God to Guide Thee,Sixth Sunday after Pentecost; Proper 8,Series B 2026–27
+sun>=06-26,,date le 07-02 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,755 In the Very Midst of Life,Sixth Sunday after Pentecost; Proper 8,Series B 2026–27
+sun>=06-26,,date le 07-02 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_closing,"548 Thanks to Thee, O Christ, Victorious",Sixth Sunday after Pentecost; Proper 8,Series B 2026–27
+sun>=07-03,,date le 07-09 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_entrance,836 O God of Light,Seventh Sunday after Pentecost; Proper 9,Series B 2026–27
+sun>=07-03,,date le 07-09 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_day,"839 O Christ, Our True and Only Light",Seventh Sunday after Pentecost; Proper 9,Series B 2026–27
+sun>=07-03,,date le 07-09 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_offertory,"612 As Rebels, Lord, Who Foolishly Have Wandered",Seventh Sunday after Pentecost; Proper 9,Series B 2026–27
+sun>=07-03,,date le 07-09 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,"856 O Christ, Who Called the Twelve",Seventh Sunday after Pentecost; Proper 9,Series B 2026–27
+sun>=07-03,,date le 07-09 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,728 How Firm a Foundation,Seventh Sunday after Pentecost; Proper 9,Series B 2026–27
+sun>=07-03,,date le 07-09 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_closing,965 God Bless Our Native Land,Seventh Sunday after Pentecost; Proper 9,Series B 2026–27
+sun>=07-10,,date le 07-16 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_entrance,"913 O Holy Spirit, Enter In",Eighth Sunday after Pentecost; Proper 10,Series B 2026–27
+sun>=07-10,,date le 07-16 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_day,"743 Jesus, Priceless Treasure",Eighth Sunday after Pentecost; Proper 10,Series B 2026–27
+sun>=07-10,,date le 07-16 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_offertory,"529 Since Our Great High Priest, Christ Jesus",Eighth Sunday after Pentecost; Proper 10,Series B 2026–27
+sun>=07-10,,date le 07-16 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,713 From God Can Nothing Move Me,Eighth Sunday after Pentecost; Proper 10,Series B 2026–27
+sun>=07-10,,date le 07-16 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,716 I Walk in Danger All the Way,Eighth Sunday after Pentecost; Proper 10,Series B 2026–27
+sun>=07-10,,date le 07-16 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_closing,518 By All Your Saints in Warfare,Eighth Sunday after Pentecost; Proper 10,Series B 2026–27
+sun>=07-17,,date le 07-23 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_entrance,909 Christ Is Made the Sure Foundation,Ninth Sunday after Pentecost; Proper 11,Series B 2026–27
+sun>=07-17,,date le 07-23 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_day,644 The Church's One Foundation,Ninth Sunday after Pentecost; Proper 11,Series B 2026–27
+sun>=07-17,,date le 07-23 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_offertory,"710 The Lord's My Shepherd, I'll Not Want",Ninth Sunday after Pentecost; Proper 11,Series B 2026–27
+sun>=07-17,,date le 07-23 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,"625 Lord Jesus Christ, Life-Giving Bread",Ninth Sunday after Pentecost; Proper 11,Series B 2026–27
+sun>=07-17,,date le 07-23 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,709 The King of Love My Shepherd Is,Ninth Sunday after Pentecost; Proper 11,Series B 2026–27
+sun>=07-17,,date le 07-23 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_closing,"646 Church of God, Elect and Glorious",Ninth Sunday after Pentecost; Proper 11,Series B 2026–27
+07-25,,,,,"St. James the Elder, Apostle",hymn_entrance,"667 Saints, See the Cloud of Witnesses",St. James the Elder,Series B 2026–27
+07-25,,,,,"St. James the Elder, Apostle",hymn_day,"420 Christ, the Life of All the Living",St. James the Elder,Series B 2026–27
+07-25,,,,,"St. James the Elder, Apostle",hymn_offertory,747 No Saint on Earth Lives Life to Self Alone,St. James the Elder,Series B 2026–27
+07-25,,,,,"St. James the Elder, Apostle",hymn_distribution,"617 O Lord, We Praise Thee",St. James the Elder,Series B 2026–27
+07-25,,,,,"St. James the Elder, Apostle",hymn_distribution,"647 Lord Jesus Christ, the Church's Head",St. James the Elder,Series B 2026–27
+07-25,,,,,"St. James the Elder, Apostle",hymn_closing,760 What God Ordains Is Always Good,St. James the Elder,Series B 2026–27
+sun>=07-24,,date le 07-30 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_entrance,849 Praise the One Who Breaks the Darkness,Tenth Sunday after Pentecost; Proper 12,Series B 2026–27
+sun>=07-24,,date le 07-30 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_day,754 Entrust Your Days and Burdens,Tenth Sunday after Pentecost; Proper 12,Series B 2026–27
+sun>=07-24,,date le 07-30 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_offertory,535 How Wide the Love of Christ,Tenth Sunday after Pentecost; Proper 12,Series B 2026–27
+sun>=07-24,,date le 07-30 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,809 Great Is Thy Faithfulness,Tenth Sunday after Pentecost; Proper 12,Series B 2026–27
+sun>=07-24,,date le 07-30 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,"715 Jesus, Savior, Pilot Me",Tenth Sunday after Pentecost; Proper 12,Series B 2026–27
+sun>=07-24,,date le 07-30 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_closing,"717 Eternal Father, Strong to Save",Tenth Sunday after Pentecost; Proper 12,Series B 2026–27
+sun>=07-31,,date le 08-06 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_entrance,816 From All That Dwell Below the Skies,Eleventh Sunday after Pentecost; Proper 13,Series B 2026–27
+sun>=07-31,,date le 08-06 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_day,699 I Heard the Voice of Jesus Say,Eleventh Sunday after Pentecost; Proper 13,Series B 2026–27
+sun>=07-31,,date le 08-06 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_offertory,"774 Feed Thy Children, God Most Holy",Eleventh Sunday after Pentecost; Proper 13,Series B 2026–27
+sun>=07-31,,date le 08-06 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,633 At the Lamb's High Feast We Sing,Eleventh Sunday after Pentecost; Proper 13,Series B 2026–27
+sun>=07-31,,date le 08-06 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,641 You Satisfy the Hungry Heart,Eleventh Sunday after Pentecost; Proper 13,Series B 2026–27
+sun>=07-31,,date le 08-06 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_closing,"918 Guide Me, O Thou Great Redeemer",Eleventh Sunday after Pentecost; Proper 13,Series B 2026–27
+sun>=08-07,,date le 08-13 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_entrance,"684 Come unto Me, Ye Weary",Twelfth Sunday after Pentecost; Proper 14,Series B 2026–27
+sun>=08-07,,date le 08-13 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_day,"534 Lord, Enthroned in Heavenly Splendor",Twelfth Sunday after Pentecost; Proper 14,Series B 2026–27
+sun>=08-07,,date le 08-13 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_offertory,"774 Feed Thy Children, God Most Holy",Twelfth Sunday after Pentecost; Proper 14,Series B 2026–27
+sun>=08-07,,date le 08-13 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,"625 Lord Jesus Christ, Life-Giving Bread",Twelfth Sunday after Pentecost; Proper 14,Series B 2026–27
+sun>=08-07,,date le 08-13 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,641 You Satisfy the Hungry Heart,Twelfth Sunday after Pentecost; Proper 14,Series B 2026–27
+sun>=08-07,,date le 08-13 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_closing,"610 Lord Jesus, Think on Me",Twelfth Sunday after Pentecost; Proper 14,Series B 2026–27
+08-15,,,,,"St. Mary, Mother of Our Lord",hymn_entrance,933 My Soul Rejoices,"St. Mary, Mother of Our Lord",Series B 2026–27
+08-15,,,,,"St. Mary, Mother of Our Lord",hymn_day,670 Ye Watchers and Ye Holy Ones,"St. Mary, Mother of Our Lord",Series B 2026–27
+08-15,,,,,"St. Mary, Mother of Our Lord",hymn_offertory,387 Joy to the World,"St. Mary, Mother of Our Lord",Series B 2026–27
+08-15,,,,,"St. Mary, Mother of Our Lord",hymn_distribution,"636 Soul, Adorn Yourself with Gladness","St. Mary, Mother of Our Lord",Series B 2026–27
+08-15,,,,,"St. Mary, Mother of Our Lord",hymn_distribution,895 Now Thank We All Our God,"St. Mary, Mother of Our Lord",Series B 2026–27
+08-15,,,,,"St. Mary, Mother of Our Lord",hymn_closing,"820 My Soul, Now Praise Your Maker","St. Mary, Mother of Our Lord",Series B 2026–27
+sun>=08-14,,date le 08-20 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_entrance,"825 Rise, Shine, You People",Thirteenth Sunday after Pentecost; Proper 15,Series B 2026–27
+sun>=08-14,,date le 08-20 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_day,"696 O God, My Faithful God",Thirteenth Sunday after Pentecost; Proper 15,Series B 2026–27
+sun>=08-14,,date le 08-20 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_offertory,411 I Want to Walk as a Child of the Light,Thirteenth Sunday after Pentecost; Proper 15,Series B 2026–27
+sun>=08-14,,date le 08-20 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,"811 Oh, That I Had a Thousand Voices",Thirteenth Sunday after Pentecost; Proper 15,Series B 2026–27
+sun>=08-14,,date le 08-20 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,"625 Lord Jesus Christ, Life-Giving Bread",Thirteenth Sunday after Pentecost; Proper 15,Series B 2026–27
+sun>=08-14,,date le 08-20 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_closing,818 In Thee Is Gladness,Thirteenth Sunday after Pentecost; Proper 15,Series B 2026–27
+sun>=08-21,,date le 08-27 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_entrance,822 Alleluia! Let Praises Ring,Fourteenth Sunday after Pentecost; Proper 16,Series B 2026–27
+sun>=08-21,,date le 08-27 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_day,"585 Lord Jesus Christ, with Us Abide",Fourteenth Sunday after Pentecost; Proper 16,Series B 2026–27
+sun>=08-21,,date le 08-27 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_offertory,582 God's Word Is Our Great Heritage,Fourteenth Sunday after Pentecost; Proper 16,Series B 2026–27
+sun>=08-21,,date le 08-27 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,"655 Lord, Keep Us Steadfast in Your Word",Fourteenth Sunday after Pentecost; Proper 16,Series B 2026–27
+sun>=08-21,,date le 08-27 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,689 Let Me Be Thine Forever,Fourteenth Sunday after Pentecost; Proper 16,Series B 2026–27
+sun>=08-21,,date le 08-27 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_closing,"865 Lord, Help Us Ever to Retain",Fourteenth Sunday after Pentecost; Proper 16,Series B 2026–27
+08-29,,,,,The Martyrdom of St. John the Baptist,hymn_entrance,"594 God's Own Child, I Gladly Say It",The Martyrdom of St. John the Baptist,Series B 2026–27
+08-29,,,,,The Martyrdom of St. John the Baptist,hymn_day,750 If Thou But Trust in God to Guide Thee,The Martyrdom of St. John the Baptist,Series B 2026–27
+08-29,,,,,The Martyrdom of St. John the Baptist,hymn_offertory,590 Baptized into Your Name Most Holy,The Martyrdom of St. John the Baptist,Series B 2026–27
+08-29,,,,,The Martyrdom of St. John the Baptist,hymn_distribution,"619 Thy Body, Given for Me, O Savior",The Martyrdom of St. John the Baptist,Series B 2026–27
+08-29,,,,,The Martyrdom of St. John the Baptist,hymn_distribution,598 Once in the Blest Baptismal Waters,The Martyrdom of St. John the Baptist,Series B 2026–27
+08-29,,,,,The Martyrdom of St. John the Baptist,hymn_closing,483 With High Delight Let Us Unite,The Martyrdom of St. John the Baptist,Series B 2026–27
+sun>=08-28,,date le 09-03 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_entrance,"905 Come, Thou Almighty King",Fifteenth Sunday after Pentecost; Proper 17,Series B 2026–27
+sun>=08-28,,date le 09-03 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_day,566 By Grace I'm Saved,Fifteenth Sunday after Pentecost; Proper 17,Series B 2026–27
+sun>=08-28,,date le 09-03 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_offertory,665 Be Strong in the Lord,Fifteenth Sunday after Pentecost; Proper 17,Series B 2026–27
+sun>=08-28,,date le 09-03 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,"565 Thy Works, Not Mine, O Christ",Fifteenth Sunday after Pentecost; Proper 17,Series B 2026–27
+sun>=08-28,,date le 09-03 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,"559 Oh, How Great Is Your Compassion",Fifteenth Sunday after Pentecost; Proper 17,Series B 2026–27
+sun>=08-28,,date le 09-03 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_closing,664 Fight the Good Fight,Fifteenth Sunday after Pentecost; Proper 17,Series B 2026–27
+sun>=09-04,,date le 09-10 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_entrance,797 Praise the Almighty,Sixteenth Sunday after Pentecost; Proper 18,Series B 2026–27
+sun>=09-04,,date le 09-10 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_day,768 To God the Holy Spirit Let Us Pray,Sixteenth Sunday after Pentecost; Proper 18,Series B 2026–27
+sun>=09-04,,date le 09-10 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_offertory,"545 Word of God, Come Down on Earth",Sixteenth Sunday after Pentecost; Proper 18,Series B 2026–27
+sun>=09-04,,date le 09-10 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,524 How Sweet the Name of Jesus Sounds,Sixteenth Sunday after Pentecost; Proper 18,Series B 2026–27
+sun>=09-04,,date le 09-10 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,"848 Lord, Whose Love through Humble Service",Sixteenth Sunday after Pentecost; Proper 18,Series B 2026–27
+sun>=09-04,,date le 09-10 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_closing,"528 Oh, for a Thousand Tongues to Sing",Sixteenth Sunday after Pentecost; Proper 18,Series B 2026–27
+sun>=09-11,,date le 09-17 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_entrance,"819 Sing Praise to God, the Highest Good",Seventeenth Sunday after Pentecost; Proper 19,Series B 2026–27
+sun>=09-11,,date le 09-17 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_day,713 From God Can Nothing Move Me,Seventeenth Sunday after Pentecost; Proper 19,Series B 2026–27
+sun>=09-11,,date le 09-17 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_offertory,"545 Word of God, Come Down on Earth",Seventeenth Sunday after Pentecost; Proper 19,Series B 2026–27
+sun>=09-11,,date le 09-17 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,533 Jesus Has Come and Brings Pleasure,Seventeenth Sunday after Pentecost; Proper 19,Series B 2026–27
+sun>=09-11,,date le 09-17 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,"846 Your Hand, O Lord, in Days of Old",Seventeenth Sunday after Pentecost; Proper 19,Series B 2026–27
+sun>=09-11,,date le 09-17 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_closing,849 Praise the One Who Breaks the Darkness,Seventeenth Sunday after Pentecost; Proper 19,Series B 2026–27
+sun>=09-18,,date le 09-24 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_entrance,"473 Our Paschal Lamb, That Sets Us Free",Eighteenth Sunday after Pentecost; Proper 20,Series B 2026–27
+sun>=09-18,,date le 09-24 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_day,"851 Lord of Glory, You Have Bought Us",Eighteenth Sunday after Pentecost; Proper 20,Series B 2026–27
+sun>=09-18,,date le 09-24 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_offertory,605 Father Welcomes,Eighteenth Sunday after Pentecost; Proper 20,Series B 2026–27
+sun>=09-18,,date le 09-24 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,706 Love in Christ Is Strong and Living,Eighteenth Sunday after Pentecost; Proper 20,Series B 2026–27
+sun>=09-18,,date le 09-24 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,725 Children of the Heavenly Father,Eighteenth Sunday after Pentecost; Proper 20,Series B 2026–27
+sun>=09-18,,date le 09-24 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_closing,661 The Son of God Goes Forth to War,Eighteenth Sunday after Pentecost; Proper 20,Series B 2026–27
+sun>=09-25,,date le 10-01 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_entrance,"802 Immortal, Invisible, God Only Wise",Nineteenth Sunday after Pentecost; Proper 21,Series B 2026–27
+sun>=09-25,,date le 10-01 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_day,"505 Triune God, Be Thou Our Stay",Nineteenth Sunday after Pentecost; Proper 21,Series B 2026–27
+sun>=09-25,,date le 10-01 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_offertory,843 “Forgive Our Sins as We Forgive”,Nineteenth Sunday after Pentecost; Proper 21,Series B 2026–27
+sun>=09-25,,date le 10-01 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,690 Hope of the World,Nineteenth Sunday after Pentecost; Proper 21,Series B 2026–27
+sun>=09-25,,date le 10-01 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,768 To God the Holy Spirit Let Us Pray,Nineteenth Sunday after Pentecost; Proper 21,Series B 2026–27
+sun>=09-25,,date le 10-01 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_closing,"854 Forth in Thy Name, O Lord, I Go",Nineteenth Sunday after Pentecost; Proper 21,Series B 2026–27
+09-29,,,,,St. Michael and All Angels,hymn_entrance,465 Now All the Vault of Heaven Resounds,St. Michael and All Angels,Series B 2026–27
+09-29,,,,,St. Michael and All Angels,hymn_day,"522 Lord God, to Thee We Give All Praise",St. Michael and All Angels,Series B 2026–27
+09-29,,,,,St. Michael and All Angels,hymn_offertory,"707 Oh, That the Lord Would Guide My Ways",St. Michael and All Angels,Series B 2026–27
+09-29,,,,,St. Michael and All Angels,hymn_distribution,"622 Lord Jesus Christ, You Have Prepared",St. Michael and All Angels,Series B 2026–27
+09-29,,,,,St. Michael and All Angels,hymn_distribution,"594 God's Own Child, I Gladly Say It",St. Michael and All Angels,Series B 2026–27
+09-29,,,,,St. Michael and All Angels,hymn_closing,402 The Only Son from Heaven,St. Michael and All Angels,Series B 2026–27
+sun>=10-02,,date le 10-08 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_entrance,532 The Head That Once Was Crowned with Thorns,Twentieth Sunday after Pentecost; Proper 22,Series B 2026–27
+sun>=10-02,,date le 10-08 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_day,"863 Our Father, by Whose Name",Twentieth Sunday after Pentecost; Proper 22,Series B 2026–27
+sun>=10-02,,date le 10-08 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_offertory,"594 God's Own Child, I Gladly Say It",Twentieth Sunday after Pentecost; Proper 22,Series B 2026–27
+sun>=10-02,,date le 10-08 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,"529 Since Our Great High Priest, Christ Jesus",Twentieth Sunday after Pentecost; Proper 22,Series B 2026–27
+sun>=10-02,,date le 10-08 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,706 Love in Christ Is Strong and Living,Twentieth Sunday after Pentecost; Proper 22,Series B 2026–27
+sun>=10-02,,date le 10-08 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_closing,"862 Oh, Blest the House",Twentieth Sunday after Pentecost; Proper 22,Series B 2026–27
+sun>=10-09,,date le 10-15 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_entrance,"700 Love Divine, All Loves Excelling",Twenty-First Sunday after Pentecost; Proper 23,Series B 2026–27
+sun>=10-09,,date le 10-15 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_day,"694 Thee Will I Love, My Strength, My Tower",Twenty-First Sunday after Pentecost; Proper 23,Series B 2026–27
+sun>=10-09,,date le 10-15 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_offertory,736 Consider How the Birds Above,Twenty-First Sunday after Pentecost; Proper 23,Series B 2026–27
+sun>=10-09,,date le 10-15 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,"788 Forgive Us, Lord, for Shallow Thankfulness",Twenty-First Sunday after Pentecost; Proper 23,Series B 2026–27
+sun>=10-09,,date le 10-15 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,"565 Thy Works, Not Mine, O Christ",Twenty-First Sunday after Pentecost; Proper 23,Series B 2026–27
+sun>=10-09,,date le 10-15 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_closing,"707 Oh, That the Lord Would Guide My Ways",Twenty-First Sunday after Pentecost; Proper 23,Series B 2026–27
+sun>=10-16,,date le 10-22 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_entrance,906 O Day of Rest and Gladness,Twenty-Second Sunday after Pentecost; Proper 24,Series B 2026–27
+sun>=10-16,,date le 10-22 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_day,690 Hope of the World,Twenty-Second Sunday after Pentecost; Proper 24,Series B 2026–27
+sun>=10-16,,date le 10-22 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_offertory,736 Consider How the Birds Above,Twenty-Second Sunday after Pentecost; Proper 24,Series B 2026–27
+sun>=10-16,,date le 10-22 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,770 What A Friend We Have in Jesus,Twenty-Second Sunday after Pentecost; Proper 24,Series B 2026–27
+sun>=10-16,,date le 10-22 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,753 All for Christ I Have Forsaken,Twenty-Second Sunday after Pentecost; Proper 24,Series B 2026–27
+sun>=10-16,,date le 10-22 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_closing,850 God of Grace and God of Glory,Twenty-Second Sunday after Pentecost; Proper 24,Series B 2026–27
+sun>=10-23,,date le 10-29 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_entrance,"819 Sing Praise to God, the Highest Good",Twenty-Third Sunday after Pentecost; Proper 25,Series B 2026–27
+sun>=10-23,,date le 10-29 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_day,713 From God Can Nothing Move Me,Twenty-Third Sunday after Pentecost; Proper 25,Series B 2026–27
+sun>=10-23,,date le 10-29 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_offertory,"942 Kyrie! God, Father",Twenty-Third Sunday after Pentecost; Proper 25,Series B 2026–27
+sun>=10-23,,date le 10-29 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,620 Jesus Comes Today with Healing,Twenty-Third Sunday after Pentecost; Proper 25,Series B 2026–27
+sun>=10-23,,date le 10-29 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,564 Christ Sits at God's Right Hand,Twenty-Third Sunday after Pentecost; Proper 25,Series B 2026–27
+sun>=10-23,,date le 10-29 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_closing,"825 Rise, Shine, You People",Twenty-Third Sunday after Pentecost; Proper 25,Series B 2026–27
+reformation_day,,,,,,hymn_entrance,656 A Mighty Fortress Is Our God,Reformation Day,Series B 2026–27
+reformation_day,,,,,,hymn_day,555 Salvation unto Us Has Come,Reformation Day,Series B 2026–27
+reformation_day,,,,,,hymn_offertory,580 The Gospel Shows the Father's Grace,Reformation Day,Series B 2026–27
+reformation_day,,,,,,hymn_distribution,574 Before the Throne of God Above,Reformation Day,Series B 2026–27
+reformation_day,,,,,,hymn_distribution,645 Built on the Rock,Reformation Day,Series B 2026–27
+reformation_day,,,,,,hymn_closing,"655 Lord, Keep Us Steadfast in Your Word",Reformation Day,Series B 2026–27
+10-31,,date nwd sun,,,Reformation Day,hymn_entrance,656 A Mighty Fortress Is Our God,Reformation Day,Series B 2026–27
+10-31,,date nwd sun,,,Reformation Day,hymn_day,555 Salvation unto Us Has Come,Reformation Day,Series B 2026–27
+10-31,,date nwd sun,,,Reformation Day,hymn_offertory,580 The Gospel Shows the Father's Grace,Reformation Day,Series B 2026–27
+10-31,,date nwd sun,,,Reformation Day,hymn_distribution,574 Before the Throne of God Above,Reformation Day,Series B 2026–27
+10-31,,date nwd sun,,,Reformation Day,hymn_distribution,645 Built on the Rock,Reformation Day,Series B 2026–27
+10-31,,date nwd sun,,,Reformation Day,hymn_closing,"655 Lord, Keep Us Steadfast in Your Word",Reformation Day,Series B 2026–27
+reformation,,,,,,hymn_entrance,656 A Mighty Fortress Is Our God,Reformation Day,Series B 2026–27
+reformation,,,,,,hymn_day,555 Salvation unto Us Has Come,Reformation Day,Series B 2026–27
+reformation,,,,,,hymn_offertory,580 The Gospel Shows the Father's Grace,Reformation Day,Series B 2026–27
+reformation,,,,,,hymn_distribution,574 Before the Throne of God Above,Reformation Day,Series B 2026–27
+reformation,,,,,,hymn_distribution,645 Built on the Rock,Reformation Day,Series B 2026–27
+reformation,,,,,,hymn_closing,"655 Lord, Keep Us Steadfast in Your Word",Reformation Day,Series B 2026–27
+all_saints,,,,,,hymn_entrance,950 Splendor and Honor,All Saints' Day (observed),Series B 2026–27
+all_saints,,,,,,hymn_day,677 For All the Saints,All Saints' Day (observed),Series B 2026–27
+all_saints,,,,,,hymn_offertory,949 Heavenly Hosts in Ceaseless Worship,All Saints' Day (observed),Series B 2026–27
+all_saints,,,,,,hymn_distribution,932 Jesus Sat with His Disciples,All Saints' Day (observed),Series B 2026–27
+all_saints,,,,,,hymn_distribution,"676 Behold a Host, Arrayed in White",All Saints' Day (observed),Series B 2026–27
+all_saints,,,,,,hymn_closing,671 Sing with All the Saints in Glory,All Saints' Day (observed),Series B 2026–27
+11-01,,date nwd sun,,,All Saints' Day,hymn_entrance,950 Splendor and Honor,All Saints' Day (observed),Series B 2026–27
+11-01,,date nwd sun,,,All Saints' Day,hymn_day,677 For All the Saints,All Saints' Day (observed),Series B 2026–27
+11-01,,date nwd sun,,,All Saints' Day,hymn_offertory,949 Heavenly Hosts in Ceaseless Worship,All Saints' Day (observed),Series B 2026–27
+11-01,,date nwd sun,,,All Saints' Day,hymn_distribution,932 Jesus Sat with His Disciples,All Saints' Day (observed),Series B 2026–27
+11-01,,date nwd sun,,,All Saints' Day,hymn_distribution,"676 Behold a Host, Arrayed in White",All Saints' Day (observed),Series B 2026–27
+11-01,,date nwd sun,,,All Saints' Day,hymn_closing,671 Sing with All the Saints in Glory,All Saints' Day (observed),Series B 2026–27
+all_saints_day,,,,,,hymn_entrance,950 Splendor and Honor,All Saints' Day (observed),Series B 2026–27
+all_saints_day,,,,,,hymn_day,677 For All the Saints,All Saints' Day (observed),Series B 2026–27
+all_saints_day,,,,,,hymn_offertory,949 Heavenly Hosts in Ceaseless Worship,All Saints' Day (observed),Series B 2026–27
+all_saints_day,,,,,,hymn_distribution,932 Jesus Sat with His Disciples,All Saints' Day (observed),Series B 2026–27
+all_saints_day,,,,,,hymn_distribution,"676 Behold a Host, Arrayed in White",All Saints' Day (observed),Series B 2026–27
+all_saints_day,,,,,,hymn_closing,671 Sing with All the Saints in Glory,All Saints' Day (observed),Series B 2026–27
+sun>=11-06,,date le 11-12 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_entrance,"529 Since Our Great High Priest, Christ Jesus",Twenty-Fifth Sunday after Pentecost; Proper 27,Series B 2026–27
+sun>=11-06,,date le 11-12 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_day,787 The Temple Rang with Golden Coins,Twenty-Fifth Sunday after Pentecost; Proper 27,Series B 2026–27
+sun>=11-06,,date le 11-12 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_offertory,736 Consider How the Birds Above,Twenty-Fifth Sunday after Pentecost; Proper 27,Series B 2026–27
+sun>=11-06,,date le 11-12 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,821 Alleluia! Sing to Jesus,Twenty-Fifth Sunday after Pentecost; Proper 27,Series B 2026–27
+sun>=11-06,,date le 11-12 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,"527 O Savior, Precious Savior",Twenty-Fifth Sunday after Pentecost; Proper 27,Series B 2026–27
+sun>=11-06,,date le 11-12 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_closing,738 Lord of All Hopefulness,Twenty-Fifth Sunday after Pentecost; Proper 27,Series B 2026–27
+sun>=11-13,,date le 11-19 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_entrance,"793 Praise, My Soul, the King of Heaven",Twenty-Sixth Sunday after Pentecost; Proper 28,Series B 2026–27
+sun>=11-13,,date le 11-19 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_day,508 The Day Is Surely Drawing Near,Twenty-Sixth Sunday after Pentecost; Proper 28,Series B 2026–27
+sun>=11-13,,date le 11-19 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_offertory,"697 Awake, O Sleeper, Rise from Death",Twenty-Sixth Sunday after Pentecost; Proper 28,Series B 2026–27
+sun>=11-13,,date le 11-19 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,"511 Herald, Sound the Note of Judgment",Twenty-Sixth Sunday after Pentecost; Proper 28,Series B 2026–27
+sun>=11-13,,date le 11-19 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_distribution,337 The Night Will Soon Be Ending,Twenty-Sixth Sunday after Pentecost; Proper 28,Series B 2026–27
+sun>=11-13,,date le 11-19 & date gt @trinity & date lt @last_sunday,B,three-year,,hymn_closing,336 Lo! He Comes with Clouds Descending,Twenty-Sixth Sunday after Pentecost; Proper 28,Series B 2026–27
+last_sunday,,,B,three-year,,hymn_entrance,"516 Wake, Awake, for Night Is Flying",Last Sunday of the Church Year,Series B 2026–27
+last_sunday,,,B,three-year,,hymn_day,336 Lo! He Comes with Clouds Descending,Last Sunday of the Church Year,Series B 2026–27
+last_sunday,,,B,three-year,,hymn_offertory,506 Glory Be to God the Father,Last Sunday of the Church Year,Series B 2026–27
+last_sunday,,,B,three-year,,hymn_distribution,513 The Clouds of Judgment Gather,Last Sunday of the Church Year,Series B 2026–27
+last_sunday,,,B,three-year,,hymn_distribution,"697 Awake, O Sleeper, Rise from Death",Last Sunday of the Church Year,Series B 2026–27
+last_sunday,,,B,three-year,,hymn_closing,509 Christ Is Surely Coming,Last Sunday of the Church Year,Series B 2026–27
+thanksgiving,,,,,,hymn_entrance,"892 Come, Ye Thankful People, Come",Thanksgiving Day,Series B 2026–27
+thanksgiving,,,,,,hymn_day,"785 We Praise You, O God",Thanksgiving Day,Series B 2026–27
+thanksgiving,,,,,,hymn_distribution,894 For the Fruits of His Creation,Thanksgiving Day,Series B 2026–27
+thanksgiving,,,,,,hymn_distribution,893 Sing to the Lord of Harvest,Thanksgiving Day,Series B 2026–27
+thanksgiving,,,,,,hymn_distribution,789 Praise and Thanksgiving,Thanksgiving Day,Series B 2026–27
+thanksgiving,,,,,,hymn_closing,895 Now Thank We All Our God,Thanksgiving Day,Series B 2026–27

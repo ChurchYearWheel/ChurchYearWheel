@@ -228,6 +228,11 @@ på opptil 101:
   - **Tekster**: hver dags, slik boksene under Tekster og innstillingen
     Helligdager velger dem; *med lenker* åpnes hver der Bibel og Åpne i sier,
     og hver rekkes overskrift åpner alle dens tekster.
+    Boksene under Lesninger velger typene lesning (først slik boksene
+    Lesninger står), og *med propriet* legger til introitus, graduale osv.; å
+    krysse av en boks under krysser også av Lesninger. **Propriet** gir
+    propriet alene, og **Salmer**, der kirken har salmer (LSB), salmene
+    alene: dagens salme, eller den og årets salmeforslag fra LCMS Worship.
   - **Farger**: søndagene og hoveddagene (eller hver navngitt dag, eller hver
     dag) og fargen hjulet maler hver med; *andre farger* legger til de andre
     fargene kirken tillater, og den nedre halvdelens farge.

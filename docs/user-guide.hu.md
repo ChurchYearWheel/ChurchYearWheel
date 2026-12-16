@@ -235,6 +235,13 @@ fájlokat ment, semmit sem telepítve, a keréken lévő egyházi évre vagy leg
     jelölőnégyzetei és az Ünnepek beállítás kiválasztják őket; *hivatkozásokkal*
     mindegyik ott nyílik meg, ahová a Biblia és a Megnyitás itt mutat, és minden
     sor címe megnyitja minden olvasmányát.
+    Az Olvasmányok alatti négyzetek választják ki az olvasmányfajtákat
+    (kezdetben ahogy az Olvasmányok négyzetei állnak), a *propriummal* pedig
+    hozzáadja az introitust, a graduálét stb.; egy alatta lévő négyzet
+    bejelölése az Olvasmányokat is bejelöli. A **Proprium** csak a
+    propriumokat adja, az **Énekek**, ahol az egyháznak énekei vannak (LSB),
+    csak az énekeket: a nap énekét, vagy azt és az LCMS Worship éves
+    énekjavaslatait.
   - **Színek**: a vasárnapok és a fő napok (vagy minden megnevezett nap, vagy
     minden nap) és a szín, amellyel a kerék mindegyiket festi; a *más színek*
     hozzáadja az egyház által megengedett többi színt és az alsó fél színét.

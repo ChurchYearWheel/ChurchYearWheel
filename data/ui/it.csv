@@ -181,7 +181,6 @@ Put every color back to the page's own,Riporta ogni colore a quello della pagina
 Print the whole wheel on one page,Stampa tutta la ruota su una pagina
 "Download the wheel (SVG, PNG) and lists of its readings, colors and feasts, for this year or a run of years","Scarica la ruota (SVG, PNG) ed elenchi delle sue letture, colori e feste, per quest'anno o una serie di anni"
 "The wheel and its lists as they are here, with these settings: the church, calendars, feasts, readings, rings, colors and artwork.","La ruota e i suoi elenchi come sono qui, con queste impostazioni: la chiesa, i calendari, le feste, le letture, gli anelli, i colori e l'immagine."
-"Each day's readings, as the Readings boxes and the Feasts setting choose them","Le letture di ogni giorno, come le scelgono le caselle Letture e l'impostazione Feste"
 Each reading opens where Open in and Bible say; each set's heading opens all its readings,Ogni lettura si apre dove dicono Apri in e Bibbia; il titolo di ogni serie apre tutte le sue letture
 The Sundays and principal days (or every day) with the color the wheel paints them,Le domeniche e i giorni principali (o ogni giorno) con il colore con cui la ruota li dipinge
 "The other colors the church allows, and the lower half's where the wheel splits a cell (in the feasts list too)","Gli altri colori che la chiesa permette, e quello della metà inferiore dove la ruota divide una cella (anche nell'elenco delle feste)"
@@ -503,3 +502,16 @@ Hymnal topics,Temi dell'innario
 "After the day's name, a hymnal mark for each section of the hymnal's index the day has (Advent, Reformation, a saint), opening its hymns","Dopo il nome del giorno, un segno dell'innario per ogni sezione dell'indice dell'innario che il giorno ha (Avvento, Riforma, un santo), che ne apre gli inni"
 The color of the words on these days,Il colore delle parole in questi giorni
 No color appointed: drawn in stripes,Nessun colore previsto: disegnato a strisce
+Hymn of the Day,Inno del giorno
+Choose at least one kind of reading for the readings list.,Scegli almeno un tipo di lettura per l'elenco delle letture.
+"Each day's readings, of the kinds chosen below, as the Feasts setting keeps the feasts","Le letture di ogni giorno, dei tipi scelti qui sotto, con le feste che l'impostazione Feste mantiene"
+Hymn of the Day and suggestions,Inno del giorno e suggerimenti
+with propers,con il proprio
+Which hymns,Quali inni
+propers,proprio
+hymns,inni
+Listing the propers…,Elenco del proprio…
+Listing the hymns…,Elenco degli inni…
+"The parts of the service the church lists with its readings (Introit, Gradual ...), after each set's readings","Le parti del servizio che la chiesa elenca con le sue letture (introito, graduale ...), dopo le letture di ogni gruppo"
+"The propers alone (Introit, Gradual ...), without the readings, for the day's propers and the feasts' (and other dated days')","Il proprio da solo (introito, graduale ...), senza le letture, per il proprio del giorno e delle feste (e di altri giorni con data)"
+"The hymns alone, for the day's propers and the feasts': the Hymn of the Day the LSB Hymn Selection Guide appoints, or that and the year's list of LCMS Worship's Hymn Suggestions (the one the readings show for the year)","Gli inni da soli, per il proprio del giorno e delle feste: l'inno del giorno indicato dalla LSB Hymn Selection Guide, oppure questo e l'elenco dei suggerimenti di inni di LCMS Worship per l'anno (quello che le letture mostrano per l'anno)"

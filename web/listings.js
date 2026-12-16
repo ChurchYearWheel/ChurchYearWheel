@@ -277,6 +277,59 @@ function plain(it) {
 /** The kinds that are parts of the service rather than readings (lectionary.py: propers_of). */
 const propersOf = cfg => String((cfg || {}).reading_propers || '').replace(/,/g, ' ').split(/\s+/).filter(Boolean);
 
+// Which hymns a readings list gives with each set (lectionary.py --hymns):
+// none; the Hymn of the Day (kind hymn_lsb, the LSB Hymn Selection Guide's);
+// or that and the year's list of LCMS Worship's Hymn Suggestions, the one the
+// page shows for the year (page.js: hymnListFor).
+const GUIDE_HYMN = 'hymn_lsb';
+const hymnListYear = source => parseInt((/(\d{4})/.exec(source || '') || [])[1], 10) || 0;
+const hymnNumbers = text => String(text).match(/\b(?:(?:TLH|LW|WS|ELH|WH) )?\d+/g) || [];
+/** A set's lists of suggested hymns, oldest first (lectionary.py: hymn_lists). */
+function hymnLists(hymns) {
+  const lists = [];
+  for (const it of hymns) {
+    if (it.kind === GUIDE_HYMN) continue;
+    let l = lists.find(x => x.source === (it.source || ''));
+    if (!l) lists.push(l = { source: it.source || '', year: hymnListYear(it.source), also: [], items: [] });
+    l.items.push(it);
+  }
+  lists.sort((a, b) => a.year - b.year);
+  const sig = l => {
+    const order = [];
+    for (const it of l.items) if (order.indexOf(it.service || '') < 0) order.push(it.service || '');
+    return JSON.stringify(order.map(s => [s, l.items.filter(it => (it.service || '') === s).map(it => [it.kind, it.reading])]));
+  };
+  const out = [];
+  for (const l of lists) {
+    const twin = out.find(x => sig(x) === sig(l));
+    if (twin) { twin.also = twin.also.concat(twin.source); twin.source = l.source; twin.year = l.year; twin.items = l.items; }
+    else out.push(l);
+  }
+  return out.sort((a, b) => a.year - b.year);
+}
+/** The list a year shows (lectionary.py: hymn_list_for). */
+function hymnListFor(lists, year, oneYear) {
+  const mine = lists.filter(l => /^One-year/.test(l.source) === oneYear);
+  if (mine.length) lists = mine;
+  if (!lists.length) return null;
+  const own = lists.find(l => l.year === year || l.also.some(src => hymnListYear(src) === year));
+  if (own) return own;
+  const step = lists.length > 1 && lists.every(l => (l.year - lists[0].year) % 3 === 0) && lists.some(l => /^Series /.test(l.source)) ? 3 : 1;
+  const n = lists.length;
+  return lists[((Math.floor((year - lists[0].year) / step) % n) + n) % n];
+}
+/** A set's hymns for a list, and the list they come from (lectionary.py: chosen_hymns). */
+function chosenHymns(hymns, which, year, oneYear) {
+  if (which === 'none' || !which || !hymns || !hymns.length) return [[], ''];
+  const guide = hymns.filter(it => it.kind === GUIDE_HYMN);
+  const list = which === 'all' ? hymnListFor(hymnLists(hymns), year, oneYear) : null;
+  if (!list) return [guide, ''];
+  const several = new Set(list.items.map(it => it.service || '')).size > 1;
+  const out = list.items.map(it => (several && it.service ? Object.assign({}, it, { label: it.service + ': ' + it.label }) : it));
+  const sung = new Set([].concat(...list.items.map(it => hymnNumbers(it.reading))));
+  return [out.concat(guide.filter(it => !hymnNumbers(it.reading).some(n => sung.has(n)))), [list.source].concat(list.also).join(', ')];
+}
+
 function readingRecords(cal, o, links) {
   const year = cal.year;
   const detail = cal.cfg.feast_detail;
@@ -286,6 +339,8 @@ function readingRecords(cal, o, links) {
   const kinds = o.kinds || CY.READING_CATEGORIES;
   const own = propersOf(year.settings);
   const withPropers = o.propers !== false;
+  const withReadings = o.readings !== false;
+  const oneYear = /one-year$/.test(cal.tradition.key);
   const item = it => (o.site !== 'none'
     ? Object.assign(plain(it), { links: links.parts(it.reading, o.version, o.site, numbering, it.cite) })
     : plain(it));
@@ -293,12 +348,17 @@ function readingRecords(cal, o, links) {
     ? { link: links.group(items.map(it => it.cite || it.reading), o.version, numbering) } : {});
   // A set's readings, then apart its parts of the service (lectionary.py: records).
   const one = (s, title) => {
-    const readings = s.items.filter(it => own.indexOf(it.kind) < 0);
+    const readings = withReadings ? s.items.filter(it => own.indexOf(it.kind) < 0) : [];
     const parts = withPropers ? s.items.filter(it => own.indexOf(it.kind) >= 0) : [];
     const out = Object.assign({ title: title }, link(readings.length ? readings : parts), { readings: readings.map(item) });
     if (parts.length) {
       out.propers = parts.map(item);
       if (o.site !== 'none' && readings.length) out.propers_link = link(parts).link;
+    }
+    const [sung, source] = chosenHymns(s.hymns, o.hymns, year.year, oneYear);
+    if (sung.length) {
+      out.hymns = sung.map(it => ({ kind: it.kind, label: it.label, reading: it.reading }));
+      if (source) out.hymns_source = source;
     }
     return out;
   };
@@ -309,6 +369,10 @@ function readingRecords(cal, o, links) {
     const fields = dayFields(day, year.reckoning);
     let sets = index[CY.iso(day)].filter(s => kinds.indexOf(s.category) >= 0);
     if (!withPropers) sets = sets.filter(s => s.items.some(it => own.indexOf(it.kind) < 0));
+    if (!withReadings) {
+      sets = sets.filter(s => (withPropers && s.items.some(it => own.indexOf(it.kind) >= 0))
+        || chosenHymns(s.hymns, o.hymns, year.year, oneYear)[0].length);
+    }
     if (!sets.length) continue;
     const first = (names[day] || [''])[0];
     recs.push(Object.assign({}, fields, {
@@ -323,6 +387,8 @@ const urls = it => (it.links || []).filter(p => p[1]).map(p => p[1]);
 const setHeading = s => s.title || TR('Readings');
 // What a set's parts of the service (reading_propers) are headed (lectionary.py: PROPERS).
 const propersWord = () => TR('Propers');
+// What a set's hymns are headed, with the list they come from (lectionary.py: _hymns_heading).
+const hymnsWord = s => TR('Hymns') + (s.hymns_source ? ' (' + s.hymns_source + ')' : '');
 
 function lectionaryNotes(linked, site, version) {
   const where = { biblegateway: 'Bible Gateway', youversion: 'Bible.com' }[site] || '';
@@ -335,7 +401,7 @@ const LECTIONARY = {
     const header = (a.span ? ['church_year'] : []).concat(['date', 'weekday'], own ? ['own_date'] : [],
       ['day', 'set', 'kind', 'label', 'reading'], a.linked ? ['url'] : []);
     const rows = [];
-    for (const r of recs) for (const s of r.sets) for (const it of s.readings.concat(s.propers || [])) {
+    for (const r of recs) for (const s of r.sets) for (const it of s.readings.concat(s.propers || [], s.hymns || [])) {
       rows.push((a.span ? [r.church_year] : []).concat([r.date, r.weekday], own ? [r.own_date || ''] : [],
         [r.names.join(' / '), s.title, it.kind, it.label, it.reading], a.linked ? [urls(it).join(' ')] : []));
     }
@@ -345,8 +411,10 @@ const LECTIONARY = {
     const days = recs.map(r => {
       const one = it => Object.assign({ kind: it.kind, label: it.label, reading: it.reading }, a.linked ? { urls: urls(it) } : {});
       const sets = r.sets.map(s => Object.assign({ title: s.title }, 'link' in s ? { url: s.link } : {},
-        { readings: s.readings.map(one) }, s.propers && s.propers.length ? { propers: s.propers.map(one) } : {},
-        'propers_link' in s ? { propers_url: s.propers_link } : {}));
+        a.readings !== false ? { readings: s.readings.map(one) } : {}, s.propers && s.propers.length ? { propers: s.propers.map(one) } : {},
+        'propers_link' in s ? { propers_url: s.propers_link } : {},
+        s.hymns && s.hymns.length ? { hymns: s.hymns.map(it => ({ kind: it.kind, label: it.label, reading: it.reading })) } : {},
+        'hymns_source' in s ? { hymns_source: s.hymns_source } : {}));
       const day = {};
       for (const k of ['date', 'weekday', 'own_date', 'names']) if (k in r) day[k] = r[k];
       day.sets = sets;
@@ -362,9 +430,13 @@ const LECTIONARY = {
         if (s.title || r.sets.length > 1) body.push('**' + mdEscape(setHeading(s)) + '**', '');
         const line = it => '- ' + mdEscape(it.label) + ': '
           + (a.linked ? it.links.map(p => mdLink(p[0], p[1])).join('') : mdEscape(it.reading));
-        body = body.concat(s.readings.map(line), ['']);
+        if (a.readings !== false) body = body.concat(s.readings.map(line), ['']);
         if (s.propers && s.propers.length) {
           body = body.concat(['*' + ('propers_link' in s ? mdLink(propersWord(), s.propers_link) : propersWord()) + '*', ''], s.propers.map(line), ['']);
+        }
+        if (s.hymns && s.hymns.length) {
+          body = body.concat(['*' + mdEscape(hymnsWord(s)) + '*', ''],
+            s.hymns.map(it => '- ' + mdEscape(it.label) + ': ' + mdEscape(it.reading)), ['']);
         }
       }
     }
@@ -384,6 +456,11 @@ const LECTIONARY = {
           body.push('<h4>' + ('propers_link' in s ? htmlLink(propersWord(), s.propers_link) : esc(propersWord())) + '</h4>');
           body.push(table(s.propers, 'readings propers'));
         }
+        if (s.hymns && s.hymns.length) {
+          body.push('<h4>' + esc(hymnsWord(s)) + '</h4>');
+          body.push('<table class="readings hymns">' + s.hymns.map(it => '<tr><td>' + esc(it.label) + '</td><td>'
+            + esc(it.reading) + '</td></tr>').join('') + '</table>');
+        }
       }
     }
     return htmlPage(a.heading, lectionaryNotes(a.linked, a.site, a.version), body, 'lectionary.py');
@@ -398,6 +475,10 @@ const LECTIONARY = {
         if (s.propers && s.propers.length) {
           body.push(propersWord() + ':');
           for (const it of s.propers) body = body.concat([it.label + ': ' + it.reading], urls(it));
+        }
+        if (s.hymns && s.hymns.length) {
+          body.push(hymnsWord(s) + ':');
+          for (const it of s.hymns) body.push(it.label + ': ' + it.reading);
         }
       }
       return icsEvent(a.key + '-' + r.date.replace(/-/g, '') + '@churchyearwheel', r.date, stamp,
@@ -420,11 +501,13 @@ function readingsList(data, o, fmt, links) {
     if (!(cal.source.readings || []).length) throw new Error(cal.tradition.label + ' has no readings yet');
     recs = recs.concat(readingRecords(cal, o, links));
   }
-  const h = heading(cal.tradition.label, 'readings', o.first, o.last);
+  // A list without the readings is named for what it holds: propers, or hymns.
+  const what = o.readings !== false ? 'readings' : o.propers !== false ? 'propers' : 'hymns';
+  const h = heading(cal.tradition.label, what, o.first, o.last);
   return { text: LECTIONARY[fmt](recs, { heading: h, key: cal.tradition.key, span: o.first !== o.last,
                                          linked: o.site !== 'none', site: o.site, version: o.version,
-                                         calendar: cal.year.calendar }),
-           name: defaultName(cal.tradition.key, o.first, o.last, 'readings', fmt), count: recs.length };
+                                         calendar: cal.year.calendar, readings: o.readings !== false }),
+           name: defaultName(cal.tradition.key, o.first, o.last, what, fmt), count: recs.length };
 }
 
 // ---------------------------------------------------------------------------

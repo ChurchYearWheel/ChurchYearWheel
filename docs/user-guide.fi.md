@@ -236,6 +236,12 @@ sarjalle:
     ja Juhlat-asetus ne valitsevat; *linkkien kanssa* kukin avautuu sinne,
     minne Raamattu ja Avaa palvelussa osoittavat, ja kunkin sarjan otsikko
     avaa kaikki sen luvut.
+    Lukukappaleiden alla olevat ruudut valitsevat lukukappaleiden lajit
+    (aluksi kuten Lukukappaleet-ruudut ovat), ja *propriumin kanssa* lisää
+    introituksen, graduaalin jne.; sen alla olevan ruudun valitseminen
+    valitsee myös Lukukappaleet. **Proprium** antaa pelkän propriumin ja
+    **Virret**, missä kirkolla on virsiä (LSB), pelkät virret: päivän virren
+    tai sen ja LCMS Worshipin vuoden virsiehdotukset.
   - **Värit**: sunnuntait ja pääpäivät (tai jokainen nimetty päivä tai
     jokainen päivä) ja väri, jolla pyörä kunkin maalaa; *muut värit* lisää
     kirkon sallimat muut värit ja alapuoliskon värin.

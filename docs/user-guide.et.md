@@ -225,6 +225,11 @@ faile, midagi paigaldamata, ratta kirikuaasta või kuni 101 aasta rea jaoks:
   - **Lugemised**: iga päeva omad, nagu Lugemiste ruudud ja Pühade seade need
     valivad; *linkidega* avaneb igaüks seal, kuhu Piibel ja Ava saidil
     osutavad, ning iga rea pealkiri avab kõik selle lugemised.
+    Lugemiste all olevad kastid valivad lugemise liigid (alguses nagu
+    Lugemiste kastid on) ja *koos propriumiga* lisab introituse, graduale
+    jne; kasti märkimine selle all märgib ka Lugemised. **Proprium** annab
+    ainult propriumi ja **Laulud**, kus kirikul on laulud (LSB), ainult
+    laulud: päeva laulu või selle ja LCMS Worshipi aasta laulusoovitused.
   - **Värvid**: pühapäevad ja peamised päevad (või iga nimega päev või iga
     päev) ja värv, millega ratas igaüht värvib; *muud värvid* lisab teised
     kiriku lubatud värvid ja alumise poole värvi.

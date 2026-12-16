@@ -226,6 +226,12 @@ allt að 101 árs:
     Ritningarlestrar og stillingin Hátíðir velja þá; *með tenglum* opnast
     hver þar sem Biblía og Opna í segja, og fyrirsögn hverrar raðar opnar
     alla lestra hennar.
+    Reitirnir undir Lestrum velja tegundir lestra (í fyrstu eins og reitir
+    Lestra standa) og *með sérefni dagsins* bætir við inngöngusálmi, graduale
+    o.s.frv.; að haka við reit þar undir hakar einnig við Lestra. **Sérefni
+    dagsins** gefur sérefnið eitt og **Sálmar**, þar sem kirkjan hefur sálma
+    (LSB), sálmana eina: sálm dagsins, eða hann og sálmatillögur LCMS Worship
+    fyrir árið.
   - **Litir**: sunnudagarnir og aðaldagarnir (eða hver nefndur dagur, eða
     hver dagur) og liturinn sem hjólið málar hvern með; *aðrir litir* bætir
     við hinum litunum sem kirkjan leyfir og lit neðri helmingsins.

@@ -237,6 +237,12 @@ gurudumu au mfululizo wa hadi miaka 101:
     vinavyoyachagua; *pamoja na viungo*, kila moja hufunguka mahali ambapo
     Biblia na Fungua katika vinaelekeza, na kichwa cha kila mfululizo
     hufungua masomo yake yote.
+    Visanduku chini ya Masomo huchagua aina za masomo (mwanzoni kama
+    visanduku vya Masomo vilivyo), na *pamoja na sehemu za ibada* huongeza
+    Introit, Gradual na kadhalika; kuweka alama kisanduku chini yake huweka
+    alama pia Masomo. **Sehemu za ibada** hutoa sehemu hizo peke yake, na
+    **Nyimbo**, mahali kanisa lina nyimbo (LSB), nyimbo peke yake: wimbo wa
+    siku, au huo na mapendekezo ya nyimbo ya LCMS Worship kwa mwaka.
   - **Rangi**: Jumapili na siku kuu (au kila siku yenye jina, au kila siku)
     na rangi ambayo gurudumu hupaka kila moja; *rangi nyingine* huongeza rangi
     nyingine ambazo kanisa linaruhusu na rangi ya nusu ya chini.

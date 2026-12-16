@@ -227,6 +227,11 @@ kolese alebo rad až 101 rokov:
   - **Čítania**: čítania každého dňa, ako ich vyberajú políčka Čítaní a
     nastavenie Sviatky; *s odkazmi* sa každé otvorí tam, kam ukazujú Biblia a
     Otvoriť v, a nadpis každého radu otvorí všetky jeho čítania.
+    Políčka pod Čítaniami vyberajú druhy čítaní (spočiatku ako políčka
+    Čítania) a *s propriami* pridá introit, graduál atď.; zaškrtnutie políčka
+    pod nimi zaškrtne aj Čítania. **Propriá** dajú len propriá a **Piesne**,
+    kde má cirkev piesne (LSB), len piesne: pieseň dňa, alebo ju a návrhy
+    piesní LCMS Worship na daný rok.
   - **Farby**: nedele a hlavné dni (alebo každý pomenovaný deň, alebo každý
     deň) a farba, ktorou koleso každý maľuje; *ďalšie farby* pridá ostatné
     farby, ktoré cirkev dovoľuje, a farbu dolnej polovice.

@@ -181,7 +181,6 @@ Put every color back to the page's own,Vrátiť každú farbu na farbu stránky
 Print the whole wheel on one page,Vytlačiť celé koleso na jednu stranu
 "Download the wheel (SVG, PNG) and lists of its readings, colors and feasts, for this year or a run of years","Stiahnuť koleso (SVG, PNG) a zoznamy jeho čítaní, farieb a sviatkov na tento rok alebo rad rokov"
 "The wheel and its lists as they are here, with these settings: the church, calendars, feasts, readings, rings, colors and artwork.","Koleso a jeho zoznamy tak, ako sú tu, s týmito nastaveniami: cirkev, kalendáre, sviatky, čítania, kruhy, farby a obrázok."
-"Each day's readings, as the Readings boxes and the Feasts setting choose them","Čítania každého dňa, ako ich vyberajú políčka Čítania a nastavenie Sviatky"
 Each reading opens where Open in and Bible say; each set's heading opens all its readings,"Každé čítanie sa otvorí tam, kde hovoria Otvoriť v a Biblia; nadpis každého radu otvorí všetky jeho čítania"
 The Sundays and principal days (or every day) with the color the wheel paints them,"Nedele a hlavné sviatky (alebo každý deň) s farbou, ktorou ich koleso maľuje"
 "The other colors the church allows, and the lower half's where the wheel splits a cell (in the feasts list too)","Ďalšie farby, ktoré cirkev dovoľuje, a farba dolnej polovice, kde koleso delí bunku (aj v zozname sviatkov)"
@@ -503,3 +502,16 @@ Hymnal topics,Témy spevníka
 "After the day's name, a hymnal mark for each section of the hymnal's index the day has (Advent, Reformation, a saint), opening its hymns","Za názvom dňa značka spevníka pre každú časť registra spevníka, ktorú deň má (advent, reformácia, svätý), ktorá otvorí jej piesne"
 The color of the words on these days,Farba písma v tieto dni
 No color appointed: drawn in stripes,Bez určenej farby: kreslené pruhovane
+Hymn of the Day,Pieseň dňa
+Choose at least one kind of reading for the readings list.,Pre zoznam čítaní vyberte aspoň jeden druh čítania.
+"Each day's readings, of the kinds chosen below, as the Feasts setting keeps the feasts","Čítania každého dňa, z druhov vybraných nižšie, so sviatkami, ktoré ponecháva nastavenie Sviatky"
+Hymn of the Day and suggestions,Pieseň dňa a návrhy
+with propers,s propriami
+Which hymns,Ktoré piesne
+propers,propriá
+hymns,piesne
+Listing the propers…,Vypisujú sa propriá…
+Listing the hymns…,Vypisujú sa piesne…
+"The parts of the service the church lists with its readings (Introit, Gradual ...), after each set's readings","Časti bohoslužby, ktoré cirkev uvádza so svojimi čítaniami (introit, graduál ...), po čítaniach každej sady"
+"The propers alone (Introit, Gradual ...), without the readings, for the day's propers and the feasts' (and other dated days')","Len propriá (introit, graduál ...), bez čítaní, pre propriá dňa a sviatkov (a iných dní s dátumom)"
+"The hymns alone, for the day's propers and the feasts': the Hymn of the Day the LSB Hymn Selection Guide appoints, or that and the year's list of LCMS Worship's Hymn Suggestions (the one the readings show for the year)","Len piesne, pre propriá dňa a sviatkov: pieseň dňa, ktorú určuje LSB Hymn Selection Guide, alebo tá a zoznam návrhov piesní LCMS Worship na daný rok (ten, ktorý čítania ukazujú na rok)"

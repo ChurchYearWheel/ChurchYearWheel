@@ -181,7 +181,6 @@ Put every color back to the page's own,Przywróć każdemu kolorowi kolor strony
 Print the whole wheel on one page,Wydrukuj całe koło na jednej stronie
 "Download the wheel (SVG, PNG) and lists of its readings, colors and feasts, for this year or a run of years","Pobierz koło (SVG, PNG) i listy jego czytań, kolorów i świąt na ten rok lub ciąg lat"
 "The wheel and its lists as they are here, with these settings: the church, calendars, feasts, readings, rings, colors and artwork.","Koło i jego listy takie, jak tutaj, z tymi ustawieniami: Kościół, kalendarze, święta, czytania, pierścienie, kolory i obraz."
-"Each day's readings, as the Readings boxes and the Feasts setting choose them","Czytania każdego dnia, tak jak wybierają je pola Czytania i ustawienie Święta"
 Each reading opens where Open in and Bible say; each set's heading opens all its readings,"Każde czytanie otwiera się tam, gdzie wskazują Otwórz w i Biblia; nagłówek każdej serii otwiera wszystkie jej czytania"
 The Sundays and principal days (or every day) with the color the wheel paints them,"Niedziele i główne święta (lub każdy dzień) z kolorem, którym maluje je koło"
 "The other colors the church allows, and the lower half's where the wheel splits a cell (in the feasts list too)","Inne kolory dozwolone przez Kościół oraz kolor dolnej połowy, gdzie koło dzieli komórkę (także w liście świąt)"
@@ -503,3 +502,16 @@ Hymnal topics,Tematy śpiewnika
 "After the day's name, a hymnal mark for each section of the hymnal's index the day has (Advent, Reformation, a saint), opening its hymns","Po nazwie dnia znak śpiewnika dla każdej części indeksu śpiewnika, którą ma ten dzień (Adwent, Reformacja, święty), otwierający jej pieśni"
 The color of the words on these days,Kolor napisów w te dni
 No color appointed: drawn in stripes,Bez wyznaczonego koloru: rysowane w paski
+Hymn of the Day,Pieśń dnia
+Choose at least one kind of reading for the readings list.,Wybierz co najmniej jeden rodzaj czytań do listy czytań.
+"Each day's readings, of the kinds chosen below, as the Feasts setting keeps the feasts","Czytania każdego dnia, wybranych niżej rodzajów, ze świętami, które zachowuje ustawienie Święta"
+Hymn of the Day and suggestions,Pieśń dnia i propozycje
+with propers,z proprium
+Which hymns,Które pieśni
+propers,proprium
+hymns,pieśni
+Listing the propers…,Wypisywanie proprium…
+Listing the hymns…,Wypisywanie pieśni…
+"The parts of the service the church lists with its readings (Introit, Gradual ...), after each set's readings","Części nabożeństwa, które Kościół podaje wraz z czytaniami (introit, graduał ...), po czytaniach każdego zestawu"
+"The propers alone (Introit, Gradual ...), without the readings, for the day's propers and the feasts' (and other dated days')","Samo proprium (introit, graduał ...), bez czytań, dla proprium dnia i świąt (oraz innych dni o stałej dacie)"
+"The hymns alone, for the day's propers and the feasts': the Hymn of the Day the LSB Hymn Selection Guide appoints, or that and the year's list of LCMS Worship's Hymn Suggestions (the one the readings show for the year)","Same pieśni, dla proprium dnia i świąt: pieśń dnia wyznaczona przez LSB Hymn Selection Guide albo ona i lista propozycji pieśni LCMS Worship na dany rok (ta, którą czytania pokazują na ten rok)"

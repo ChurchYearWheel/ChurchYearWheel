@@ -181,7 +181,6 @@ Put every color back to the page's own,Setja hvern lit aftur í lit síðunnar
 Print the whole wheel on one page,Prenta allt hjólið á eina síðu
 "Download the wheel (SVG, PNG) and lists of its readings, colors and feasts, for this year or a run of years","Sækja hjólið (SVG, PNG) og lista yfir lestra þess, liti og hátíðir, fyrir þetta ár eða röð ára"
 "The wheel and its lists as they are here, with these settings: the church, calendars, feasts, readings, rings, colors and artwork.","Hjólið og listar þess eins og þeir eru hér, með þessum stillingum: kirkjan, tímatölin, hátíðirnar, lestrarnir, hringirnir, litirnir og myndin."
-"Each day's readings, as the Readings boxes and the Feasts setting choose them","Lestrar hvers dags, eins og reitirnir undir Ritningarlestrar og stillingin Hátíðir velja þá"
 Each reading opens where Open in and Bible say; each set's heading opens all its readings,Hver lestur opnast þar sem Opna í og Biblía segja; fyrirsögn hverrar raðar opnar alla lestra hennar
 The Sundays and principal days (or every day) with the color the wheel paints them,Sunnudagarnir og stórhátíðirnar (eða hver dagur) með litnum sem hjólið málar þá
 "The other colors the church allows, and the lower half's where the wheel splits a cell (in the feasts list too)","Hinir litirnir sem kirkjan leyfir, og litur neðri helmings þar sem hjólið skiptir reit (einnig í hátíðalistanum)"
@@ -503,3 +502,16 @@ Hymnal topics,Efnisflokkar sálmabókar
 "After the day's name, a hymnal mark for each section of the hymnal's index the day has (Advent, Reformation, a saint), opening its hymns","Á eftir heiti dagsins sálmabókarmerki fyrir hvern hluta efnisskrár sálmabókarinnar sem dagurinn á (aðventa, siðbót, dýrlingur), sem opnar sálma hans"
 The color of the words on these days,Litur orðanna á þessum dögum
 No color appointed: drawn in stripes,Enginn litur ákveðinn: teiknað með röndum
+Hymn of the Day,Sálmur dagsins
+Choose at least one kind of reading for the readings list.,Veldu að minnsta kosti eina tegund lestrar fyrir lestralistann.
+"Each day's readings, of the kinds chosen below, as the Feasts setting keeps the feasts","Lestrar hvers dags, af þeim tegundum sem valdar eru hér fyrir neðan, með þeim hátíðum sem stillingin Hátíðir heldur"
+Hymn of the Day and suggestions,Sálmur dagsins og tillögur
+with propers,með sérefni dagsins
+Which hymns,Hvaða sálmar
+propers,sérefni dagsins
+hymns,sálmar
+Listing the propers…,Sérefni dagsins listað…
+Listing the hymns…,Sálmar listaðir…
+"The parts of the service the church lists with its readings (Introit, Gradual ...), after each set's readings","Þeir hlutar guðsþjónustunnar sem kirkjan telur upp með lestrum sínum (inngöngusálmur, graduale ...), á eftir lestrum hvers safns"
+"The propers alone (Introit, Gradual ...), without the readings, for the day's propers and the feasts' (and other dated days')","Sérefni dagsins eitt (inngöngusálmur, graduale ...), án lestranna, fyrir sérefni dagsins og hátíðanna (og annarra dagsettra daga)"
+"The hymns alone, for the day's propers and the feasts': the Hymn of the Day the LSB Hymn Selection Guide appoints, or that and the year's list of LCMS Worship's Hymn Suggestions (the one the readings show for the year)","Sálmarnir einir, fyrir sérefni dagsins og hátíðanna: sálmur dagsins sem LSB Hymn Selection Guide tilgreinir, eða hann og listi ársins yfir sálmatillögur LCMS Worship (sá sem lestrarnir sýna fyrir árið)"

@@ -181,7 +181,6 @@ Put every color back to the page's own,Palauta jokainen väri sivun omaksi
 Print the whole wheel on one page,Tulosta koko pyörä yhdelle sivulle
 "Download the wheel (SVG, PNG) and lists of its readings, colors and feasts, for this year or a run of years","Lataa pyörä (SVG, PNG) ja luettelot sen lukukappaleista, väreistä ja juhlista tälle vuodelle tai vuosijaksolle"
 "The wheel and its lists as they are here, with these settings: the church, calendars, feasts, readings, rings, colors and artwork.","Pyörä ja sen luettelot sellaisina kuin ne ovat tässä, näillä asetuksilla: kirkko, kalenterit, juhlat, lukukappaleet, renkaat, värit ja kuva."
-"Each day's readings, as the Readings boxes and the Feasts setting choose them","Kunkin päivän lukukappaleet, sellaisina kuin Raamatunluvut-valinnat ja Juhlat-asetus ne valitsevat"
 Each reading opens where Open in and Bible say; each set's heading opens all its readings,"Jokainen lukukappale avautuu sinne, minne Avaa palvelussa ja Raamattu osoittavat; jokaisen sarjan otsikko avaa kaikki sen lukukappaleet"
 The Sundays and principal days (or every day) with the color the wheel paints them,"Sunnuntait ja pääjuhlat (tai joka päivä) värillä, jolla pyörä ne maalaa"
 "The other colors the church allows, and the lower half's where the wheel splits a cell (in the feasts list too)","Muut värit, jotka kirkko sallii, ja alapuoliskon väri, kun pyörä jakaa solun (myös juhlaluettelossa)"
@@ -503,3 +502,16 @@ Hymnal topics,Virsikirjan aiheet
 "After the day's name, a hymnal mark for each section of the hymnal's index the day has (Advent, Reformation, a saint), opening its hymns","Päivän nimen jälkeen virsikirjamerkki jokaiselle virsikirjan hakemiston osalle, joka päivällä on (adventti, uskonpuhdistus, pyhimys), ja se avaa sen virret"
 The color of the words on these days,Näiden päivien tekstin väri
 No color appointed: drawn in stripes,Väriä ei ole määrätty: piirretty raidallisena
+Hymn of the Day,Päivän virsi
+Choose at least one kind of reading for the readings list.,Valitse lukukappaleiden luetteloon vähintään yksi lukukappaleen laji.
+"Each day's readings, of the kinds chosen below, as the Feasts setting keeps the feasts","Kunkin päivän lukukappaleet alla valituista lajeista, juhlat sen mukaan kuin Juhlat-asetus ne pitää"
+Hymn of the Day and suggestions,Päivän virsi ja ehdotukset
+with propers,propriumin kanssa
+Which hymns,Mitkä virret
+propers,proprium
+hymns,virret
+Listing the propers…,Propriumia luetellaan…
+Listing the hymns…,Virsiä luetellaan…
+"The parts of the service the church lists with its readings (Introit, Gradual ...), after each set's readings","Jumalanpalveluksen osat, jotka kirkko luettelee lukukappaleidensa kanssa (introitus, graduale ...), kunkin sarjan lukukappaleiden jälkeen"
+"The propers alone (Introit, Gradual ...), without the readings, for the day's propers and the feasts' (and other dated days')","Pelkkä proprium (introitus, graduale ...), ilman lukukappaleita, päivän ja juhlien (ja muiden päivättyjen päivien) propriumille"
+"The hymns alone, for the day's propers and the feasts': the Hymn of the Day the LSB Hymn Selection Guide appoints, or that and the year's list of LCMS Worship's Hymn Suggestions (the one the readings show for the year)","Pelkät virret, päivän ja juhlien propriumille: päivän virsi, jonka LSB Hymn Selection Guide määrää, tai se ja LCMS Worshipin vuoden virsiehdotusten luettelo (se, jonka lukukappaleet näyttävät vuodelle)"

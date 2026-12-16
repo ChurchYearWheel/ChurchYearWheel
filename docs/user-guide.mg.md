@@ -248,6 +248,14 @@ hatramin'ny 101:
     Famakiana sy ny fandrindrana Fety azy; *misy rohy*, samy misokatra amin'izay
     lazain'ny Baiboly sy ny Sokafy ao amin'ny, ary ny lohatenin'ny andiany
     tsirairay dia manokatra ny famakiany rehetra.
+    Ireo boaty eo ambanin'ny Vakiteny no misafidy ny karazana vakiteny
+    (amin'ny voalohany toy ny boatin'ny Vakiteny), ary ny *miaraka amin'ireo
+    fizarana fanompoam-pivavahana* dia manampy ny Introit, Gradual sns.; ny
+    fanamarihana boaty eo ambaniny dia manamarika ny Vakiteny koa. Ny
+    **Fizarana fanompoam-pivavahana** dia manome azy ireo ihany, ary ny
+    **Hira**, raha manana hira ny fiangonana (LSB), ny hira ihany: ny
+    hiran'ny andro, na izany sy ny soso-kevitra hiran'ny LCMS Worship ho
+    an'ny taona.
   - **Loko**: ny Alahady sy ny andro lehibe (na ny andro rehetra misy anarana,
     na ny andro rehetra) ary ny loko andokoan'ny kodiarana ny tsirairay; ny
     *loko hafa* dia manampy ny loko hafa avelan'ny fiangonana sy ny lokon'ny

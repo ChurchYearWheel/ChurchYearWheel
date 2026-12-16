@@ -222,9 +222,20 @@ with nothing to install, for the church year on the wheel or a run of up to 101:
   (5,000 unless the page was made with another `png_width`), on a clear or
   white background.
 - **Lists**, the files `lectionary.py`, `colors.py` and `feasts.py` write:
-  - **Readings**: each day's, as the Readings boxes and the Feasts setting
-    choose them; *with links*, each opens where Bible and Open in say, and
-    each set's heading opens all of its readings together.
+  - **Readings**: each day's, with the feasts the Feasts setting keeps. The
+    boxes under it choose the kinds of reading (the day's propers, feasts,
+    the daily lectionary, the psalm table, the reading plan ...), starting as
+    the Readings boxes are; *with propers* adds the Introit, Gradual and the
+    rest after each set's readings; *with links*, each reading opens where
+    Bible and Open in say, and each set's heading opens all of its readings
+    together. Ticking a box under it ticks Readings too.
+  - **Propers**: the Introit, Gradual and the rest alone, without the
+    readings, for the day's propers and the feasts', where the church lists
+    them (the LCMS's, LCC's ...).
+  - **Hymns**: the hymns alone, where the church has them (LSB): the Hymn of
+    the Day the LSB Hymn Selection Guide appoints, or that and the year's
+    list of LCMS Worship's Hymn Suggestions, the one the readings show for
+    that year, each hymn after the part of the service it is for.
   - **Colors**: the Sundays and principal days (or every named day, or every
     day) and the color the wheel paints each; *other colors* adds the others
     the church allows and the lower half's color.

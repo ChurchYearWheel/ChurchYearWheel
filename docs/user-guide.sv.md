@@ -225,6 +225,12 @@ av upp till 101:
   - **Läsningar**: varje dags, som rutorna under Läsningar och inställningen
     Helgdagar väljer dem; *med länkar* öppnas var och en där Bibel och Öppna i
     säger, och varje series rubrik öppnar alla dess läsningar.
+    Rutorna under Läsningar väljer sorterna av läsning (först som rutorna
+    Läsningar står), och *med propriet* lägger till introitus, graduale osv.;
+    att kryssa en ruta under kryssar även Läsningar. **Propriet** ger
+    propriet ensamt och **Psalmer**, där kyrkan har psalmer (LSB), psalmerna
+    ensamma: dagens psalm, eller den och årets psalmförslag från LCMS
+    Worship.
   - **Färger**: söndagarna och huvuddagarna (eller varje namngiven dag, eller
     varje dag) och färgen hjulet målar var och en med; *andra färger* lägger
     till de andra färger kyrkan tillåter och färgen på den nedre halvan.

@@ -181,7 +181,6 @@ Put every color back to the page's own,Sæt hver farve tilbage til sidens egen
 Print the whole wheel on one page,Udskriv hele hjulet på én side
 "Download the wheel (SVG, PNG) and lists of its readings, colors and feasts, for this year or a run of years","Hent hjulet (SVG, PNG) og lister over dets læsninger, farver og helligdage, for dette år eller en række år"
 "The wheel and its lists as they are here, with these settings: the church, calendars, feasts, readings, rings, colors and artwork.","Hjulet og dets lister som de er her, med disse indstillinger: kirken, kalenderne, helligdagene, læsningerne, ringene, farverne og billedet."
-"Each day's readings, as the Readings boxes and the Feasts setting choose them","Hver dags læsninger, som felterne under Læsninger og indstillingen Helligdage vælger dem"
 Each reading opens where Open in and Bible say; each set's heading opens all its readings,Hver læsning åbnes hvor Åbn i og Bibel siger; hver rækkes overskrift åbner alle dens læsninger
 The Sundays and principal days (or every day) with the color the wheel paints them,Søndagene og hovedhelligdagene (eller hver dag) med den farve hjulet maler dem i
 "The other colors the church allows, and the lower half's where the wheel splits a cell (in the feasts list too)","De andre farver kirken tillader, og den nederste halvdels hvor hjulet deler en celle (også i listen over helligdage)"
@@ -503,3 +502,16 @@ Hymnal topics,Salmebogens emner
 "After the day's name, a hymnal mark for each section of the hymnal's index the day has (Advent, Reformation, a saint), opening its hymns","Efter dagens navn et salmebogsmærke for hvert afsnit i salmebogens register, som dagen har (advent, reformation, en helgen), der åbner dets salmer"
 The color of the words on these days,Farven på ordene på disse dage
 No color appointed: drawn in stripes,Ingen farve fastsat: tegnet med striber
+Hymn of the Day,Dagens salme
+Choose at least one kind of reading for the readings list.,Vælg mindst én slags læsning til listen over læsninger.
+"Each day's readings, of the kinds chosen below, as the Feasts setting keeps the feasts","Hver dags læsninger, af de slags, der er valgt nedenfor, med de fester, som indstillingen Fester beholder"
+Hymn of the Day and suggestions,Dagens salme og forslag
+with propers,med proprium
+Which hymns,Hvilke salmer
+propers,proprium
+hymns,salmer
+Listing the propers…,Propriet listes…
+Listing the hymns…,Salmerne listes…
+"The parts of the service the church lists with its readings (Introit, Gradual ...), after each set's readings","De dele af gudstjenesten, som kirken angiver med sine læsninger (introitus, graduale ...), efter hvert sæts læsninger"
+"The propers alone (Introit, Gradual ...), without the readings, for the day's propers and the feasts' (and other dated days')","Propriet alene (introitus, graduale ...), uden læsningerne, for dagens proprium og festernes (og andre daterede dages)"
+"The hymns alone, for the day's propers and the feasts': the Hymn of the Day the LSB Hymn Selection Guide appoints, or that and the year's list of LCMS Worship's Hymn Suggestions (the one the readings show for the year)","Salmerne alene, for dagens proprium og festernes: dagens salme, som LSB Hymn Selection Guide fastsætter, eller den og årets liste over LCMS Worships salmeforslag (den, som læsningerne viser for året)"
