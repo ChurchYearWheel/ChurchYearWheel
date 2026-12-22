@@ -18,7 +18,7 @@ import re
 from typing import Optional
 from urllib.parse import quote
 
-from versification import convert, numbering_books, psalter_citation  # noqa: F401
+from versification import SHARED_PSALTERS, convert, numbering_books, psalter_citation  # noqa: F401
 
 # Versions that number the verses the Hebrew way, as the Bible sites show them;
 # every other version there uses the English numbering (docs/versification.md).

@@ -281,12 +281,15 @@ python3 lectionary.py --list
 python3 lectionary.py example-church 2025
 python3 web/verify_readings.py
 python3 web/verify_links.py --church example-church
+python3 web/verify_citations.py --church example-church
 ```
 
 `--list` shows which churches have readings; the third command lists the
 year's readings for you to compare with the source (look for Sundays left
 without any); `verify_readings.py` checks that the page and `lectionary.py`
-agree, and `verify_links.py` that they link each citation alike. Then open the page, choose the church and look at a few days.
+agree, and `verify_links.py` that they link each citation alike;
+`verify_citations.py` finds citations of chapters and verses the Bible does not
+have, the usual sign of a slip in the source or in copying it. Then open the page, choose the church and look at a few days.
 
 ### 7f. Which box a set goes under
 

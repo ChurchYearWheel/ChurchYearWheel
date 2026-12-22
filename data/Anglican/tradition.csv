@@ -20,7 +20,7 @@ reading_cycle,I II 2024,bcp-1962
 # The books that keep the Revised Common Lectionary year read it (Year A from Advent 2025).,,
 "# The books whose own readings cite the psalms in their Prayer Book psalter's verses; links open the same verses in English Bibles (lib/versification.py: PSALTERS).",,
 psalter,acna-2019,acna-2019
-psalter,american-1928,bcp-1928 rec-2005
+psalter,american-1928,bcp-1928 rec-2005 divine-worship-2021
 psalter,canada-1962,bcp-1962
 readings,rcl rcl-daily,ieab-2015 iab-2021 iecb-1987 locb-2008 lusitana-1991 reb-2027
 reading_cycle,abc,acna-2019 ieab-2015 iab-2021 iecb-1987 locb-2008 lusitana-1991 reb-2027

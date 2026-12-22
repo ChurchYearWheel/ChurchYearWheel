@@ -495,12 +495,15 @@ const LECTIONARY = {
  */
 function readingsList(data, o, fmt, links) {
   o = Object.assign({ site: 'none', version: 'ESV' }, o);
-  let recs = [], cal = null;
+  let recs = [], cal = null, found = false;
   for (let y = o.first; y <= o.last; y++) {
     cal = calendarOf(data, o, y);
     if (!(cal.source.readings || []).length) throw new Error(cal.tradition.label + ' has no readings yet');
+    // Some churches' readings are those of the years their book prints (KKKT's 2013-17).
+    found = found || Object.keys(CY.readingsIndex(cal)).length > 0;
     recs = recs.concat(readingRecords(cal, o, links));
   }
+  if (!found) throw new Error(cal.tradition.label + ' has no readings for these years');
   // A list without the readings is named for what it holds: propers, or hymns.
   const what = o.readings !== false ? 'readings' : o.propers !== false ? 'propers' : 'hymns';
   const h = heading(cal.tradition.label, what, o.first, o.last);

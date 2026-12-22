@@ -1,5 +1,115 @@
 # Changelog
 
+## 2026-12 (163) — BCP 1962's lessons checked against the 1961 table
+
+### Fixed
+
+- **BCP 1962, Morning and Evening Prayer.** The whole Table of Lessons was
+  compared with the 1961 Table of Lessons, its near relative. Five more
+  misprints, hidden because the verses exist: *Ruth 1:1–18* (printed 1–8) on 29
+  December, *Mark 1:1–13* (11–13) on Trinity Sunday, *Jeremiah 7:1–16* (1–6) on
+  Trinity 12, *Ezekiel 13:1–16* (1–6) in the week of Trinity 17 and *Wisdom
+  5:1–16* (1–6) on St Simon and St Jude.
+- **Epiphany 1, Year I, Morning Prayer** is *Matthew 17:1–13*. The misprint
+  *17. 31–13* had been corrected wrongly, to Matthew 3:13–17.
+- **Malankara, Easter Day**: *Joel 2:21–32* is restored; the guide's citation is
+  cut off (*2: 21-3*).
+- docs/source-errors.csv: related lectionaries now confirm the other
+  corrections to BCP 1962, among them *Job 39:1–40:4*, and six to BCP 1979.
+- docs/provenance.csv: GKLI's daily readings are those of *Reading the Word of
+  God*.
+
+## 2026-12 (162) — Church in Wales 2026–27; the prayer-book psalters redone
+
+### Added
+
+- **The Church in Wales's services of 2026–27** (3,099 rows) from its *Lectionary
+  Year B*: Second and Third Services on Sundays and holy days, the Daily
+  Eucharist, Morning and Evening Prayer, and Evening Prayer on the eves of holy
+  days, from Advent 2026 to the end of the Kingdom season 2027.
+- Its **Year B Sundays of the Kingdom** (Deuteronomy 6, Jonah 3 with Mark
+  1:14–20, Daniel 12, Daniel 7: one series, not the RCL's two) and Year B's
+  **Bible Sunday**. The rest of its Year B is the RCL as it was.
+
+### Fixed
+
+- **Psalm links of BCP 1928, REC 2005, Divine Worship, BCP 1962, ACNA 2019 and
+  BCP 1979.** The tables took a psalm with as many verses as the King James
+  Version's to divide them alike; some 20 in each book do not (Psalms 44, 88,
+  139 and 146 among them). All were redone from the books' own text, which also
+  mended verses elsewhere: *Psalm 44:1–8* in the 1928 psalter opens 44:1–7, and
+  the Canadian *Psalm 109:5–15* opens 109:21–31.
+- Common Worship's Psalm 16:1 opens 16:1–2. The rest of its table agrees with
+  the Church of England's own list of the differences.
+- The page's link for the Ambrosian *Nehemiah 13:23–32* opens 13:23–31 in the
+  other Bibles, as the script's did since 161.
+- Church in Wales 2025–26: Morning and Evening Prayer on 26 and 27 December, the
+  lessons *Jude* (20 December) and *Philemon* (14 February), and the second
+  lessons of Good Friday were missing or misplaced.
+- Fourteen misprints of the 2026–27 booklet (*Mark 18:9–14* for Luke,
+  *Isaiah 45:22–45*), listed in docs/source-errors.csv.
+
+## 2026-12 (161) — Common Worship's psalter; Armenian readings to 2030
+
+### Added
+
+- **Armenian readings from 7 January 2027 to November 2030**, worked out by
+  [armenian-lectionary](https://github.com/andylitalo/armenian-lectionary)
+  from the church's directory (the Tonatsooyts). The Prelacy's calendars reach
+  only to 6 January 2027; where both have a day they agree closely.
+- **Common Worship's psalter** (`common-worship` in lib/versification.py and
+  web/church_year.js: 78 psalms). The Church of England's psalm links now open
+  the verses its lectionary means: *Psalm 80:1–8, 18–20* opens 80:1–7, 17–19.
+- GKLI: Psalm 139 on Pentakosta II.
+
+### Fixed
+
+- **Divine Worship's psalm links** go by the 1928 American psalter it prints
+  (`american-1928`): *Psalm 98:1–5* opens 98:1–4.
+- A psalm in brackets at the head of a list (*Psalms (59:1–6, 18–20); 60*) is
+  read by the verse numbering too.
+- The Ambrosian *Nehemiah 13:23–32* is right in the Italian Bible, which has a
+  verse 32, and is back as it was (160 had shortened it).
+- Six more misprints of the Armenian Prelacy's calendar (*Exodus 13:24* for
+  14:24, *Matthew 3:6–12* for Mark ...), and in the Church in Wales's the second
+  *Psalm 79:40–end* (78:40) and four psalms with Common Worship's verse numbers
+  where the booklet gives scripture's.
+- `verify_citations.py` now checks every church's psalms, with none excepted.
+
+## 2026-12 (160) — Review: every citation checked against the Bible
+
+### Fixed
+
+- **Citations of verses that do not exist.** Every reading and psalm of all 69
+  churches was checked against the chapters and verses of the Bible, and some
+  seventy corrected: slips of ours in copying (*Song of Solomon of Songs*,
+  *Acts 12, 24*, a stray bracket), and misprints of the sources, each listed
+  in docs/source-errors.csv (39 new rows). Among them, in the LCMS, LCC and
+  NALC plan *Reading the Word of God*: John 13 (*13:21–55*), Judges 2, 1 John 4
+  (printed as 2 John), Isaiah 19 and 37, Luke 13, Zephaniah 2, Hebrews 3, and
+  Psalms 116, 119:121–128 and 134; in REC 2005 six lessons; in BCP 1928 Ezekiel
+  14:12–20 (printed 4:12–20).
+- **The Ambrosian Rite's links** opened the wrong verses outside the Psalms
+  where the Italian Bible numbers them the Hebrew way (Isaiah 9 on Christmas,
+  Joel 3, Malachi 3, Hosea 2, Zechariah 2 ...): its `verse_numbering` is now
+  `hebrew`. *Song of Songs* is converted like *Song of Solomon*, and 1 Samuel
+  20:43 opens 20:42.
+- **Lists of psalms after a part of one** (*Psalms 22:23–end, 99*) are written
+  with a semicolon in BCP 1928, REC 2005 and Divine Worship, so the links open
+  Psalm 99 and not verse 99.
+- **Hymn suggestions**: LSB 482 is *This Joyful Eastertide* and 638 *Eat This
+  Bread* throughout; a line of page heading dropped from Advent 2's 515; two
+  misspelled first lines.
+- `lectionary.py` and Download, for a church whose readings are only those of
+  certain years (KKKT, HKBP), say it "has no readings for these years", and a
+  span that takes in years with and without readings gives those there are.
+  The script stopped at the first year without; the page wrote an empty list.
+
+### Added
+
+- **`web/verify_citations.py`** makes that check: chapters and verses that do
+  not exist, ranges that run backward, brackets left open, hyphens for dashes.
+
 ## 2026-12 (159) — Download: Propers and Hymns lists of their own
 
 ### Changed

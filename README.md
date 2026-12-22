@@ -329,6 +329,7 @@ python web/verify_bc.py                   # the years before AD 1
 python web/verify_readings.py             # the page's readings against lectionary.py
 python web/verify_readings.py --church elca --from 2025 --to 2040   # one church
 python web/verify_links.py                # the page's Bible and feast links against lib/links.py
+python web/verify_citations.py            # every citation names verses the Bible has
 python web/verify_lists.py                # the page's downloaded lists against the three scripts
 python web/verify_pages.py                # Make a page against church_year.py (needs Playwright)
 ```
@@ -353,6 +354,8 @@ keeps and which readings it appoints, as a reference to them, and
 them, the *Revised Common Lectionary* is copyright © 1992 Consultation on
 Common Texts and its *Daily Readings* copyright © 2005 Consultation on Common
 Texts, and *Lutheran Service Book* is copyright © 2006 Concordia Publishing
-House. Three of the crosses were already in the public domain
+House. The Armenian Church's readings from 2027 on were worked out with
+[armenian-lectionary](https://github.com/andylitalo/armenian-lectionary) by
+Andy Ylitalo (Apache License 2.0). Three of the crosses were already in the public domain
 ([artwork/CREDITS.md](artwork/CREDITS.md)). The churches' names are their
 own, and none of them has reviewed or endorsed this project.

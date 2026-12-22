@@ -9,7 +9,7 @@ day,offset,when,cycle,variant,title,kind,reading
 "# Sundays and feasts: three years, cycle A, B, C (A = the year beginning in November 2025). Weekdays: two years, cycle I and II",,,,,,,
 "#   (I = the year beginning in November 2024, as the Archdiocese reads it: Geremia in Advent, I settimana).",,,,,,,
 "# Citations in English book names; the Lectionary's psalms, numbered as in the Greek and Latin Bible (Salmo 50), are given their",,,,,,,
-"#   Hebrew number (Psalm 51), their verses as it gives them (verse_numbering Psalms). 'Cfr.' is left out; 'op' (oppure) is 'or'.",,,,,,,
+"#   Hebrew number (Psalm 51), their verses as it gives them (verse_numbering). 'Cfr.' is left out; 'op' (oppure) is 'or'.",,,,,,,
 "# kind: ot (Lettura, and Geremia, Genesi ... of the weekdays), ot2 (Profeti, Proverbi), psalm (Salmo, Salmello), epistle",,,,,,,
 "#   (Epistola), verse (Canto al Vangelo), gospel, resurrection (the Sunday's Vangelo della Risurrezione), vigil (Lent's Lettura vigiliare).",,,,,,,
 # ===========================================================================,,,,,,,
@@ -3280,11 +3280,11 @@ after_pentecost:14,3,,II,,,verse,Romans 8:38–39
 after_pentecost:14,3,,II,,,gospel,Luke 14:25–33
 after_pentecost:14,4,,I,,,ot,Judith 12:10–13:10c
 after_pentecost:14,4,,I,,,psalm,"Psalm 57:2–5, 8–11"
-after_pentecost:14,4,,I,,,verse,Matthew 9:50b
+after_pentecost:14,4,,I,,,verse,Mark 9:50b
 after_pentecost:14,4,,I,,,gospel,Luke 14:34–35
 after_pentecost:14,4,,II,,,ot,1 Maccabees 2:49–70
 after_pentecost:14,4,,II,,,psalm,Psalm 11:1–7
-after_pentecost:14,4,,II,,,verse,Matthew 9:50b
+after_pentecost:14,4,,II,,,verse,Mark 9:50b
 after_pentecost:14,4,,II,,,gospel,Luke 14:34–35
 after_pentecost:14,5,,I,,,ot,Judith 13:10d–20; 15:8–10
 after_pentecost:14,5,,I,,,psalm,Psalm 96:2–8

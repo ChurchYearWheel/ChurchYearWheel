@@ -1958,13 +1958,13 @@ const VERSE_SHIFTS = {
   Numbers: [[17, 1, 15, 16, 35], [17, 16, 28, 17, -15], [30, 1, 1, 29, 39], [30, 2, 17, 30, -1]],
   Deuteronomy: [[13, 1, 1, 12, 31], [13, 2, 19, 13, -1], [23, 1, 1, 22, 29], [23, 2, 26, 23, -1],
                 [28, 69, 69, 29, -68], [29, 1, 28, 29, 1]],
-  '1 Samuel': [[21, 1, 1, 20, 41], [21, 2, 16, 21, -1], [24, 1, 1, 23, 28], [24, 2, 23, 24, -1]],
+  '1 Samuel': [[20, 43, 43, 20, -1], [21, 1, 1, 20, 41], [21, 2, 16, 21, -1], [24, 1, 1, 23, 28], [24, 2, 23, 24, -1]],
   '2 Samuel': [[19, 1, 1, 18, 32], [19, 2, 44, 19, -1]],
   '1 Kings': [[5, 1, 14, 4, 20], [5, 15, 32, 5, -14], [22, 44, 54, 22, -1]],
   '2 Kings': [[12, 1, 1, 11, 20], [12, 2, 22, 12, -1]],
   '1 Chronicles': [[5, 27, 41, 6, -26], [6, 1, 66, 6, 15]],
   '2 Chronicles': [[1, 18, 18, 2, -17], [2, 1, 17, 2, 1], [13, 23, 23, 14, -22], [14, 1, 14, 14, 1]],
-  Nehemiah: [[3, 33, 38, 4, -32], [4, 1, 17, 4, 6], [10, 1, 1, 9, 37], [10, 2, 40, 10, -1]],
+  Nehemiah: [[3, 33, 38, 4, -32], [4, 1, 17, 4, 6], [10, 1, 1, 9, 37], [10, 2, 40, 10, -1], [13, 32, 32, 13, -1]],
   Job: [[40, 25, 32, 41, -24], [41, 1, 26, 41, 8]],
   Ecclesiastes: [[4, 17, 17, 5, -16], [5, 1, 19, 5, 1]],
   'Song of Solomon': [[7, 1, 1, 6, 12], [7, 2, 14, 7, -1]],
@@ -1995,7 +1995,7 @@ function numberingBooks(setting) {
 /** The English chapter and verse of a Hebrew one. */
 function englishVerse(book, chapter, verse) {
   if (book === 'Psalm' || book === 'Psalms') return [chapter, Math.max(1, verse - (PSALM_HEADING[chapter] || 0))];
-  for (const [ch, lo, hi, ech, shift] of (VERSE_SHIFTS[book] || [])) {
+  for (const [ch, lo, hi, ech, shift] of (VERSE_SHIFTS[book === 'Song of Songs' ? 'Song of Solomon' : book] || [])) {
     if (chapter === ch && lo <= verse && verse <= hi) return [ech, verse + shift];
   }
   return [chapter, verse];
@@ -2004,7 +2004,7 @@ function englishVerse(book, chapter, verse) {
 /** A citation in the Hebrew numbering, in the English one (lib/versification.py: convert). */
 function englishCitation(citation, books) {
   if (/^\s*(Psalm|Psalms)\s+(\d+)\s*$/.test(citation)) return citation;
-  const token = /((?:[1-4] )?(?:Song of Solomon|Wisdom of Solomon|[A-Z][a-z]+)) (?=\d)|(\d+)([a-c]?)(:)?/g;
+  const token = /((?:[1-4] )?(?:Song of S(?:olomon|ongs)|Wisdom of Solomon|[A-Z][a-z]+)) (?=\(?\d)|(\d+)([a-c]?)(:)?/g;
   const out = [];
   let pos = 0, book = null, chapter = null, cur = null, active = true, m;
   while ((m = token.exec(citation)) !== null) {

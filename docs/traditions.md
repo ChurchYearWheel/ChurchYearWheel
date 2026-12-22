@@ -523,7 +523,7 @@ The Prayer book menu also offers:
   3 July, the Visit of the Virgin Mary on 31 May, Thanksgiving for Holy
   Communion and the newer Welsh and other commemorations. The 1984 book's year
   (Septuagesima, Thomas on 21 December, the Visitation on 2 July) holds before. For
-  2025-26 it also has the booklet's Second and Third Services, Daily
+  2025-26 and 2026-27 it also has the booklets' Second and Third Services, Daily
   Eucharist and Morning and Evening Prayer.
 - ***Divine Worship* (2021)**, the Personal Ordinariates' book: the Anglican
   year with Septuagesima and the Sundays after Trinity, plus the Holy Family,
@@ -929,7 +929,9 @@ The **Oriental Orthodox** tradition lists these churches.
   set weekday counted from them are included: St Sarkis, Vartanants, St
   Gregory, the Holy Translators. Most saints' days move each year to a day
   that is not a fast, so only the fixed feasts are listed. Its readings, by
-  date, are the Armenian Prelacy's for Advent 2025 to 6 January 2027.
+  date, are the Armenian Prelacy's for Advent 2025 to 6 January 2027, and from then to
+  November 2030 those armenian-lectionary works out from the church's directory
+  (the Tonatsooyts).
 - **Coptic:** dated in the Coptic calendar. The Great Fast's Sundays run from
   the Preparation Sunday to the Sunday of the Man Born Blind and Palm Sunday.
   Other Sundays outside the Fifty Days are named by their Coptic month. The

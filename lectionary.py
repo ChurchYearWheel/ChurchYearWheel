@@ -163,7 +163,7 @@ def source_readings(source: T.Source) -> list[dict]:
 
     def swapped(r: dict) -> dict:
         waiting = swaps.get(key(r, r.get("kind", "")))
-        return dict(r, reading=waiting.pop(0)["reading"]) if waiting else r
+        return dict(r, reading=waiting.pop(0)["reading"], _own="1") if waiting else r
 
     out = [r for r in own if r.get("kind") != "omit" and not r.get("kind", "").startswith("=")]
     for name, rows in zip(names, shared):
@@ -568,8 +568,10 @@ def readings_index(year: T.Year, rows: list[dict],
             # The church's own psalms cited in its Prayer Book psalter's
             # verses (`psalter`): `cite` is the citation in the English ones,
             # for the links.
-            if psalter and not row.get("_file") and "Psalm" in item["reading"]:
-                cited = bible.psalter_citation(item["reading"], psalter)
+            file = row.get("_file")
+            verses = psalter if not file or row.get("_own") else bible.SHARED_PSALTERS.get(file)
+            if verses and "Psalm" in item["reading"]:
+                cited = bible.psalter_citation(item["reading"], verses)
                 if cited != item["reading"]:
                     item["cite"] = cited
             group["items"].append(item)
@@ -1071,14 +1073,18 @@ def main(argv: Optional[list[str]] = None) -> int:
     except ValueError as exc:
         print(f"✗ {exc}", file=sys.stderr)
         return 2
-    recs = []
+    recs, found = [], False
     for y in range(first, last + 1):
         year, index = build(y)
-        if not index:
-            print(f"✗ {year.tradition.label} has no readings yet", file=sys.stderr)
-            return 1
+        # Some churches' readings are those of the years their book prints (KKKT's 2013-17).
+        found = found or bool(index)
         recs += records(year, index, start, end, kinds, a.links, version, feasts, a.propers, a.hymns,
                         a.readings_too)
+    if not found:
+        have = source_readings(T.Source(data, tradition))
+        print(f"✗ {year.tradition.label} has no readings " + ("for these years" if have else "yet"),
+              file=sys.stderr)
+        return 1
     # A list without the readings is named for what it holds: propers, or hymns.
     what = "readings" if a.readings_too else "propers" if a.propers else "hymns"
     heading = out.heading(year.tradition.label, what, first, last)

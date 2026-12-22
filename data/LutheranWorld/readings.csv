@@ -1826,6 +1826,7 @@ easter_monday,,,,gkli,,psalm,Psalm 90
 easter_monday,,,,gkli,,epistle,1 Corinthians 5:6b–8
 easter_monday,,,,gkli,,gospel,Luke 24:36–49
 whit_monday,,,,gkli,,ot,Isaiah 57:15–21
+whit_monday,,,,gkli,,psalm,Psalm 139
 whit_monday,,,,gkli,,epistle,"Acts 10:34a, 42–48"
 whit_monday,,,,gkli,,gospel,John 3:16–21
 # ------------------------------------------- HKBP (variant hkbp)
@@ -2757,7 +2758,7 @@ epiphany,,,C,latvia,Three-year series,epistle,Ephesians 3:1–12
 epiphany,,,C,latvia,Three-year series,gospel,Matthew 2:1–12
 estomihi,,,A,latvia,Three-year series,psalm,Psalm 2 or Psalm 99
 estomihi,,,A,latvia,Three-year series,ot,Exodus 24:12–18
-estomihi,,,A,latvia,Three-year series,epistle,2 Peter 1:16–25
+estomihi,,,A,latvia,Three-year series,epistle,2 Peter 1:16–21
 estomihi,,,A,latvia,Three-year series,gospel,Matthew 17:1–9
 estomihi,,,B,latvia,Three-year series,psalm,Psalm 50:1–6
 estomihi,,,B,latvia,Three-year series,ot,2 Kings 2:1–12
@@ -4981,7 +4982,7 @@ after_easter:4,,,2013,elct,,reading,Luke 10:21–24
 after_easter:4,,,2013,elct,,sermon,1 Chronicles 16:7–11
 after_easter:5,,,2013,elct,,psalm,Psalm 71:1–11
 after_easter:5,,,2013,elct,,reading,1 Thessalonians 5:16–17
-after_easter:5,,,2013,elct,,sermon,Mark 11:24–46
+after_easter:5,,,2013,elct,,sermon,Mark 11:24–26
 ascension,,,2013,elct,,psalm,Psalm 68:1–6
 ascension,,,2013,elct,,reading,Luke 24:50–53
 ascension,,,2013,elct,,sermon,1 Timothy 3:14–16
@@ -5076,7 +5077,7 @@ new_year,,,2014,elct,,reading,Hebrews 13:8
 new_year,,,2014,elct,,sermon,Luke 12:22–24
 after_christmas_2,,,2014,elct,,psalm,Psalm 87
 after_christmas_2,,,2014,elct,,reading,1 Peter 1:10–15
-after_christmas_2,,,2014,elct,,sermon,Luke 2:42:–51
+after_christmas_2,,,2014,elct,,sermon,Luke 2:42–51
 epiphany,,,2014,elct,,psalm,Psalm 97:1–6
 epiphany,,,2014,elct,,reading,John 8:12
 epiphany,,,2014,elct,,sermon,Isaiah 60:1–6
@@ -5128,7 +5129,7 @@ good_friday,,,2014,elct,,sermon,Mark 15:16–37
 easter,,,2014,elct,,psalm,Psalm 147:1–11
 easter,,,2014,elct,,reading,1 Peter 1:18–23
 easter,,,2014,elct,,sermon,Mark 16:1–8
-easter_monday,,,2014,elct,,psalm,Psalm 145:10–27
+easter_monday,,,2014,elct,,psalm,Psalm 145:10–21
 easter_monday,,,2014,elct,,reading,1 Corinthians 15:54–58
 easter_monday,,,2014,elct,,sermon,John 20:11–18
 after_easter:1,,,2014,elct,,psalm,Psalm 119:132–144
@@ -5251,7 +5252,7 @@ christmas_eve,,,2015,elct,,sermon,John 3:16–18
 christmas,,,2015,elct,,psalm,Psalm 131:1–3
 christmas,,,2015,elct,,reading,Revelation 3:20–22
 christmas,,,2015,elct,,sermon,Luke 2:1–14
-martyrs,,,2015,elct,,psalm,Psalm 110:1–8
+martyrs,,,2015,elct,,psalm,Psalm 110:1–7
 martyrs,,,2015,elct,,reading,Acts 6:8–15
 martyrs,,,2015,elct,,sermon,Matthew 10:26–28
 after_christmas,,,2015,elct,,psalm,Psalm 102:23–28
@@ -5259,7 +5260,7 @@ after_christmas,,,2015,elct,,reading,James 5:10–11
 after_christmas,,,2015,elct,,sermon,Luke 2:25–32
 new_years_eve,,,2015,elct,,psalm,Psalm 18:46–50
 new_years_eve,,,2015,elct,,reading,Luke 1:37
-new_years_eve,,,2015,elct,,sermon,Revelation 4:9–14
+new_years_eve,,,2015,elct,,sermon,Revelation 4:9–11
 new_year,,,2015,elct,,psalm,Psalm 132:8–12
 new_year,,,2015,elct,,reading,Matthew 7:24–28
 new_year,,,2015,elct,,sermon,Job 8:8–22
@@ -5329,7 +5330,7 @@ after_easter:4,,,2015,elct,,psalm,Psalm 145:1–9
 after_easter:4,,,2015,elct,,reading,Mark 14:26
 after_easter:4,,,2015,elct,,sermon,Psalm 104:33–35
 after_easter:5,,,2015,elct,,psalm,Psalm 107:1–8
-after_easter:5,,,2015,elct,,reading,2 Peter 5:6–11
+after_easter:5,,,2015,elct,,reading,1 Peter 5:6–11
 after_easter:5,,,2015,elct,,sermon,Matthew 7:7–12
 ascension,,,2015,elct,,psalm,Psalm 110
 ascension,,,2015,elct,,reading,John 16:28–33
@@ -5608,7 +5609,7 @@ christmas,,,2017,elct,,reading,Titus 2:11–14
 christmas,,,2017,elct,,sermon,John 1:14
 martyrs,,,2017,elct,,psalm,Psalm 119:153–156
 martyrs,,,2017,elct,,reading,Acts 7:54–60
-martyrs,,,2017,elct,,sermon,Matthew 23:3436
+martyrs,,,2017,elct,,sermon,Matthew 23:34–36
 new_years_eve,,,2017,elct,,psalm,Psalm 124
 new_years_eve,,,2017,elct,,reading,John 6:15–21
 new_years_eve,,,2017,elct,,sermon,1 Samuel 7:12–17
@@ -6431,8 +6432,8 @@ israel,,,VI,poland,,sermon,Zechariah 8:20–23
 israel,,,,poland,Izrael,psalm,"Psalm 74:1–3, 8–11, 20–21"
 israel,,,,poland,Izrael,ot,Isaiah 27:2–9
 israel,,,,poland,Izrael,epistle,Romans 9:1–5
-israel,,,,poland,Izrael,gospel,Luke 19:41–49
-israel,,,I,poland,Izrael,sermon,Luke 19:41–49
+israel,,,,poland,Izrael,gospel,Luke 19:41–48
+israel,,,I,poland,Izrael,sermon,Luke 19:41–48
 israel,,,II,poland,Izrael,sermon,Romans 9:1–5
 israel,,,III,poland,Izrael,sermon,Isaiah 27:2–9
 israel,,,IV,poland,Izrael,sermon,Lamentations 5:1–22

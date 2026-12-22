@@ -630,7 +630,7 @@ easter-6,,,,malankara,Matins and the Hours,gospel,Luke 9:43–45
 easter-6,,,,malankara,Matins and the Hours,gospel,Matthew 22:41–23:12
 easter-5,,,,malankara,Vespers,gospel,Matthew 22:15–33
 easter-5,,,,malankara,Midnight Office,gospel,Matthew 12:38–45
-easter-5,,,,malankara,Midnight Office,gospel,Luke 11:53–55
+easter-5,,,,malankara,Midnight Office,gospel,Luke 11:53–54
 easter-5,,,,malankara,Midnight Office,gospel,John 2:12–25; 3:13–21
 easter-5,,,,malankara,Midnight Office,gospel,John 5:30–6:4
 easter-5,,,,malankara,Matins and the Hours,ot,Deuteronomy 31:14–21
@@ -732,6 +732,7 @@ easter,,,,malankara,Celebration of the Cross,epistle,Romans 16:1–16
 easter,,,,malankara,Celebration of the Cross,gospel,"John 14:27; 15:11–15, 17–19"
 easter,,,,malankara,,ot,Leviticus 23:26–32
 easter,,,,malankara,,ot,"Isaiah 60:1–7, 11–16; 61:10–62:5"
+easter,,,,malankara,,ot,Joel 2:21–32
 easter,,,,malankara,,acts,Acts 2:22–36
 easter,,,,malankara,,epistle,1 Corinthians 15:1–19
 easter,,,,malankara,,gospel,Matthew 28:1–20
@@ -910,7 +911,7 @@ easter+77,,date lt 08-06,,malankara,,acts,Acts 6:1–7
 easter+77,,date lt 08-06,,malankara,,epistle,1 Corinthians 16:14–22
 easter+77,,date lt 08-06,,malankara,,gospel,Luke 10:1–16
 easter+84,,date lt 08-06,,malankara,Vespers,gospel,Luke 9:10–17
-easter+84,,date lt 08-06,,malankara,Matins,gospel,Matthew 17:20–28
+easter+84,,date lt 08-06,,malankara,Matins,gospel,Matthew 17:20–27
 easter+84,,date lt 08-06,,malankara,,ot,Exodus 23:14–19
 easter+84,,date lt 08-06,,malankara,,ot,Psalm 16
 easter+84,,date lt 08-06,,malankara,,ot,Isaiah 40:27–31
@@ -1159,7 +1160,7 @@ sun>06-30,,,,malankara,Mission Sunday,gospel,Matthew 28:16–20
 # ===========================================================================
 qudosh_idto,,,,syriac,,ot,Exodus 40:1–11
 qudosh_idto,,,,syriac,,ot,1 Kings 8:1–11
-qudosh_idto,,,,syriac,,ot,Ezekiel 43:21–31; 44:1–4
+qudosh_idto,,,,syriac,,ot,Ezekiel 43:21–27; 44:1–4
 qudosh_idto,,,,syriac,,acts,Acts 8:1–13
 qudosh_idto,,,,syriac,,epistle,Hebrews 8:1–13; 9:1–10
 qudosh_idto,,,,syriac,,gospel,Matthew 16:13–20
@@ -1679,7 +1680,7 @@ fortieth_friday,,,,syriac,,gospel,Matthew 4:1–11
 lazarus,,,,syriac,,ot,Genesis 50:22–26
 lazarus,,,,syriac,,ot,2 Kings 4:32–37
 lazarus,,,,syriac,,acts,Acts 5:1–11
-lazarus,,,,syriac,,epistle,1 Timothy 6:13–22
+lazarus,,,,syriac,,epistle,1 Timothy 6:13–21
 lazarus,,,,syriac,,gospel,John 11:1–27
 lazarus,,,,syriac,,gospel,John 11:28–46
 lazarus,,,,syriac,,gospel,Matthew 20:17–28
@@ -1872,7 +1873,7 @@ easter+14,,,,syriac,,epistle,Ephesians 4:25–32
 easter+14,,,,syriac,,gospel,John 21:1–14
 easter+14,,,,syriac,,gospel,John 21:15–19
 easter+14,,,,syriac,,gospel,John 21:20–25
-easter+21,,,,syriac,,ot,Exodus 17:8–18
+easter+21,,,,syriac,,ot,Exodus 17:8–16
 easter+21,,,,syriac,,ot,Isaiah 49:8–14
 easter+21,,,,syriac,,acts,Acts 8:3–13
 easter+21,,,,syriac,,epistle,Hebrews 10:1–14
@@ -2100,7 +2101,7 @@ after_cross:1,,,,syriac,,epistle,2 Timothy 2:20–26
 after_cross:1,,,,syriac,,gospel,Luke 17:20–37
 after_cross:1,,,,syriac,,gospel,Matthew 24:36–50
 after_cross:1,,,,syriac,,gospel,Mark 13:32–36
-after_cross:2,,,,syriac,,acts,Acts 13:43–53
+after_cross:2,,,,syriac,,acts,Acts 13:43–52
 after_cross:2,,,,syriac,,epistle,1 Corinthians 5:1–5
 after_cross:2,,,,syriac,,gospel,Matthew 15:1–11
 after_cross:2,,,,syriac,,gospel,Matthew 15:12–20

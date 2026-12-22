@@ -40,6 +40,7 @@ translated.
 |---|---|
 | EKD (Germany, Austria), Poland, Norway, Denmark, Finland, Estonia, Iceland, Hungary | `hebrew` |
 | Sweden | `Psalms` |
+| Ambrosian Rite (the Italian Bible, CEI 2008) | `hebrew` |
 | Slovakia | `Psalms Joel` |
 | HKBP | `Psalms Isaiah Joel Micah` |
 | Roman Catholic (the NABRE) | `hebrew` |
@@ -54,6 +55,9 @@ A whole psalm ("Psalm 24") is the same in both numberings. A citation of a
 psalm's heading in the Hebrew numbering ("Psalm 51:1–14") opens at verse 1 in
 an English Bible, where the heading belongs to verse 1.
 
+`web/verify_citations.py` checks that every citation, as its link opens it, names
+chapters and verses English Bibles have.
+
 ## Prayer Book psalters
 
 A Prayer Book psalter can divide a psalm's verses its own way. Coverdale's
@@ -63,26 +67,31 @@ Bible. A church whose own readings (its folder's readings.csv) cite such a
 psalter names it in its `psalter` setting; each of those psalm citations is
 shown as the church gives it, and its link opens the same verses in the
 English numbering. The shared lectionaries it also reads (the RCL and its
-Daily Readings) are in the English numbering already and are left alone.
+Daily Readings) are in the English numbering already and are left alone, but a
+shared lectionary can cite a psalter too: Common Worship's (cofe-cw.csv and
+cofe-cw-weekday.csv) cite Common Worship's own (SHARED_PSALTERS).
 
 | Church | psalter | Psalms that differ |
 |---|---|---|
-| ACNA 2019 | `acna-2019` (its revised Coverdale) | 66 |
-| BCP 1928, REC 2005 | `american-1928` (the American Coverdale, from REC 2005's text) | 69 |
-| BCP 1962 (Canada) | `canada-1962` | 65 |
-| BCP 1979 (`episcopal`) | `bcp-1979` | 62 |
+| ACNA 2019 | `acna-2019` (its revised Coverdale) | 80 |
+| BCP 1928, REC 2005, Divine Worship | `american-1928` (the American Coverdale, from REC 2005's text) | 78 |
+| Common Worship (Church of England) | `common-worship` | 78 |
+| BCP 1962 (Canada) | `canada-1962` | 78 |
+| BCP 1979 (`episcopal`) | `bcp-1979` | 79 |
 
-Each table (lib/versification.py and web/church_year.js: PSALTERS) covers the
-psalms whose verse count in that psalter differs from the King James
-Version's, each aligned verse by verse by their words and lengths. The psalms
-with as many verses as the King James Version's are taken to divide them
-alike, and Psalm 119 is left alone. A psalter verse that holds two English
+Each table (lib/versification.py and web/church_year.js: PSALTERS) lists
+every psalm whose verses fall otherwise than the King James Version's, also
+those with as many verses (Psalm 44 has 26 in the American Coverdale too, but
+its verses 4–20 are the Bible's 3–19). The psalter's text was aligned verse by
+verse with the King James Version and the World English Bible, and the close
+calls read by eye. Psalm 119 is left alone. A psalter verse that holds two English
 verses opens both ("Psalm 33:13" opens 33:13–14). Where a psalter leaves
 verses out (the Canadian book omits Psalm 58 and some verses of others), the
 verses it keeps still open their English places. After "; " or "–end" the
 next bare number is another psalm ("Psalms 21:1–6; 24"), so BCP 1928's and REC
 2005's lists of psalms are written with a semicolon after a part of a psalm.
 
-The Church of England's table of differences between Coverdale and Common
-Worship could not serve: Common Worship's psalter numbers some psalms
-differently from English Bibles too (its Psalm 8 has ten verses).
+Common Worship's table agrees with the Church of England's own list of where
+its psalter's verses differ from the Prayer Book's (*The Psalter: verse
+numbering differences from the BCP*). The Church in Wales needs none:
+its booklet gives its psalms' verses "as they appear in scripture".
