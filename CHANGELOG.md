@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12 (164) — A README for the example church
+
+### Added
+
+- `docs/example-church/README.md`, which GitHub shows to anyone who opens the
+  folder: what it is for, the guide to follow, and how to ask for a church
+  with the Feedback button instead.
+
 ## 2026-12 (163) — BCP 1962's lessons checked against the 1961 table
 
 ### Fixed

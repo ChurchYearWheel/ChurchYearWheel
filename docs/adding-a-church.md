@@ -31,7 +31,8 @@ are a good test that the rules you write are right.
 ## 2. Make the folder
 
 Copy `docs/example-church/` to `data/<YourFolder>/` (a short name without
-spaces, such as `Moravian` or `ChurchOfX`). It holds five files:
+spaces, such as `Moravian` or `ChurchOfX`), without its `README.md`, which is
+only about the example. It holds five files:
 
 | File | What it says |
 |---|---|
